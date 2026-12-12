@@ -9,5 +9,5 @@ As buscas ficam em [`config/queries.yaml`](config/queries.yaml).
 ## Oportunidades abertas
 
 <!-- OPPORTUNITIES:START -->
-_Nenhuma oportunidade aberta no momento._
+- [Edital de Abertura de PSS Professor Substituto - Área/Subárea: Ciência da Computação/Metodologia e Técnicas da Computação | Portal de editais da UNILA](/go/v1/AQo0t1r5glXUaxzFWAEdHbFYVkgstNS5LUQltHhYjmsMQMX9cKmdEL-b-21T61qdrul1lLG_2QbhvtSwPjOlWdbg0x8R-TRSTVhRrJBpeFpg35MvIwnBtwsDeG2lDLh85yUn1fTC5iIrdN1_hTtUXCLNJnhlHEj0nQOvqISZubgIfpJ81WwpNdC43-UoJc1AD8YrHvCCB7PYYNglJvFDAavMDusL) - unila.edu.br, visto desde 2026-12-12
 <!-- OPPORTUNITIES:END -->
