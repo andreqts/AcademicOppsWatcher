@@ -1,12 +1,32 @@
 {
   "opportunities": {
+    "00d519eb67e1d9c99ee51c73c5fd6fc5814a2394dc6ae0ed9b9179878d0aca4b": {
+      "title": "Processo Seletivo Simplificado para Professor Substituto na área de Ciências Exatas e da Terra — Universidade Federal da Integração Latino-Americana",
+      "url": "/go/v1/ASb6w8fYUac4ax9RnAG6_jeagRlsK4NpsY-KtCr9jKUuMsao57RN8qmKt-00PV7Yy9hbgfsGJ16GarpMJNFv3YI_eIlpTzvSoJISmqkQEYwYDK5y1SLF8VvWYsljErVd7SXqVmb9hE-RzC42Whl5vTvttS62gHdr-1I22z6AJ9VtN3ckyXibeSrdyGHGiN9LJkGtMFNm5HfAYI6Tzx8CTvKk7B8vVfIsTOzHP3ANjbUXnl9z68vA2oeTbZd02MmU9h8fioI7WDHo0AqBccd-E95ooNmlr-6ZsvOovQ4wnIU5Jsa0LRBcsCImkZcHBonrCztEPl9ZAyjTpqCCISGrBw-LZBQYPN9xwws",
+      "source_site": "unila.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "01319ebfa6b6287a77c523cd86075100e64d844b28a240ab9641b53a84c847c5": {
+      "title": "Edital nº117 – Processo Seletivo Simplificado para Professor Substituto – Áreas Matemática e Turismo – Campus Curitiba",
+      "url": "/go/v1/AbH8niIjGYldax9RnAFdbe4jY_EmID558__lDMd-jRGE2IbXX4Zey-Rpa1naM3jIz1IfcquoOa9xjcN-fnD3eY4K4N8b6r4rwtyNpcWKc_qnLKZUpW62NvsejF1nJHu8BGXEicL6nDusM7TgrrS3wa3HdQVt2nvqz6i_tGkAsyBi0OdwdntBQcKs7wqddXJt4CJBBBkuB-CduKMxdhmK8LsuDQTf83oMsNj2GhME1Rk-18SE2DKpb-P9V3pYSimzblHh1L2SAYE3kuvW0sieofuo-WcKK80e9E-WI-Oqku33Dt8_c_Hs1XZZDw",
+      "source_site": "ifpr.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
+      "verdict": "false_positive",
+      "notified": false
+    },
     "01c86615fd5116687ef6b5140e684b680e81f6f1b91bd4fe769f0589452568ae": {
       "title": "CONVOCADOS PARA ENTREVISTA – Campus Foz do Iguaçu",
       "url": "/go/v1/Adv4wjQgBvGWaxdLyAHuhuZgoTl5V3rY9RaFqLSHjZRUIAe7yQQh6KCswGMqTZdEUHHnGq8CtisW7bjaodgPdyCnOa0OSkPOeN5pNxuMsoJwJN0wm6VbhpciLZGQN2mxbgsGs8g-RBOf9G3mBDSasDQnNMd3oJQSEdynTe4sCP0-x7dsjP2jajqo43QqDj_BUcpPaYKmyjYJMrtaSmbSNyi2EVirBw",
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -16,7 +36,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -26,7 +46,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-24",
-      "miss_count": 16,
+      "miss_count": 17,
       "verdict": "false_positive",
       "notified": false
     },
@@ -36,7 +56,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -46,7 +66,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -56,7 +76,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -66,7 +86,17 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 14,
+      "miss_count": 15,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "03910db1216bf3e49d9b106a5b0148934dc4dd4be3aba12ad5eb0853394c2e34": {
+      "title": "Edital de Abertura de PSS Professor Substituto - Área: Direito; Subárea: Direito público | Portal de editais da UNILA",
+      "url": "/go/v1/ASb6w8fYUac4ax9RnAG6_jeagRlsK4NpsY-KtCr9g0lbsOZ3_t7frXUtnLZRcXyHcen9QZ0xqQBEGmNtIt4klNnaU3fKuTXOA2NRRKVEDWhyzpuDKZjx5I5kLFkzKWe_OH-2jzr6bd7UsQ6oLKx9ROKsz2RUGwiOU9cOttc6R26oJM4qpMVjadmPwTwkEMSnRiKQwrvPDue8o2RWdBLKhSmIrW8M",
+      "source_site": "unila.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -76,7 +106,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -86,7 +116,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -96,7 +126,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-29",
       "last_seen": "2026-11-29",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -106,7 +136,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -116,7 +146,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-29",
       "last_seen": "2026-11-30",
-      "miss_count": 11,
+      "miss_count": 12,
       "verdict": "false_positive",
       "notified": false
     },
@@ -126,7 +156,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "genuine",
       "notified": true
     },
@@ -136,7 +166,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -146,7 +176,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -156,7 +186,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 14,
+      "miss_count": 15,
       "verdict": "false_positive",
       "notified": false
     },
@@ -166,7 +196,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -176,7 +206,17 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "0b04b4a40588270694ea1f44c9636f0369180be1b68fa3cebf4aa9d2e603edb8": {
+      "title": "Processo Seletivo Simplificado - Professor (a) Substituto ...",
+      "url": "https://documentos.unila.edu.br/concursos/97-2026",
+      "source_site": "unila.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -186,7 +226,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -196,7 +236,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -206,7 +246,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 14,
+      "miss_count": 15,
       "verdict": "false_positive",
       "notified": false
     },
@@ -216,7 +256,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -226,7 +266,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -236,7 +276,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 14,
+      "miss_count": 15,
       "verdict": "false_positive",
       "notified": false
     },
@@ -246,7 +286,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -256,7 +296,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -266,7 +306,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -276,7 +316,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-06",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -286,7 +326,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -296,7 +336,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -306,7 +346,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -316,7 +356,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -326,7 +366,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 14,
+      "miss_count": 15,
       "verdict": "false_positive",
       "notified": false
     },
@@ -336,7 +376,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -346,7 +386,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -356,7 +396,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -366,7 +406,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-11-21",
-      "miss_count": 19,
+      "miss_count": 20,
       "verdict": "false_positive",
       "notified": false
     },
@@ -376,7 +416,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -386,7 +426,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -396,7 +436,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-11-21",
-      "miss_count": 19,
+      "miss_count": 20,
       "verdict": "false_positive",
       "notified": false
     },
@@ -406,7 +446,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -415,7 +455,7 @@
       "url": "https://concursos.unioeste.br/?action=andamento",
       "source_site": "unioeste.br",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -426,7 +466,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -436,7 +476,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -446,7 +486,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -456,7 +496,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -465,8 +505,18 @@
       "url": "https://portal.unila.edu.br/concursos/informes-concursos/processo-seletivo-simplificado-professor-a-substituto-area-saude-coletiva-subarea-saude-coletiva",
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "1e402eadd9e6c7d5bf5c597d81ef29456286a156db8c69d623f94985e957fde4": {
+      "title": "Processo Seletivo Simplificado para Estagiário – Campus Jacarezinho",
+      "url": "/go/v1/AbH8niIjGYldax9RnAFdbe4jY_EmID558__lDMd-jrnVNTSeijcDS-2qdNCFjChjOR8gIk_84_lrpWv6yJcp3hE4GhV5GxGaq2_ClPtiiEJs-cfVIi-kSrx075CWT0I0MTQz-5UFQO_X_Jdw6pg6nmCmIoIOQhozLMw0j9WcgcxGecPqzpCCRCsclVycyW0dSdjFyJJ_2TPF102gbs1_vM5U0qYBBilfPYB9cajIQPLs3msEsEQIDQ",
+      "source_site": "ifpr.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -476,7 +526,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -485,8 +535,8 @@
       "url": "https://documentos.unila.edu.br/concursos/359-2023",
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
-      "miss_count": 11,
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -496,7 +546,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -506,7 +556,17 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-29",
       "last_seen": "2026-11-29",
-      "miss_count": 12,
+      "miss_count": 13,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "20b292162e0fac9118310e3a976dffea5424f6f8b6c34f5b6f2879c53624bb1d": {
+      "title": "Edital de Abertura de PSS Professor Substituto - Área/subárea: Linguística, Letras e Artes/Espanhol Língua Adicional | Portal de editais da UNILA",
+      "url": "/go/v1/ASb6w8fYUac4ax9RnAG6_jeagRlsK4NpsY-KtCr9igE_ZjG1OB8-iTHut543RyX6aUJAlrO4_KIzOynMuPExBeK1N0NBLoABr2mBfC5QggujJd9a9KSrQmIIfs-TMo6KsouFJs4HZPAHMJU0tsGCjsn9K-M3jUPCaX30dwY4_tAJDWw_2s9PlF5pN9VrVZTEpLsOThoFDuzgR9gxm2yqWIF7CA",
+      "source_site": "unila.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -516,7 +576,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -526,7 +586,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 14,
+      "miss_count": 15,
       "verdict": "false_positive",
       "notified": false
     },
@@ -536,7 +596,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -546,7 +606,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -556,7 +616,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -566,7 +626,17 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "24a679cc7e7b13619048ba932543b7f5bce4dcb25fa0cc6b4fe2eedc2a724d32": {
+      "title": "Processo Seletivo Simplificado (PSS) – Campus Jaguariaíva",
+      "url": "/go/v1/AbH8niIjGYldax9RnAFdbe4jY_EmID558__lDMd-ilLD1y38CU9-8ZuTsbbmvzJMiDp3WCgV4BPBwn1H5rw4pC3VR1m-zRQhvNa1xjfz1gfslieyuy3Af_WQV6PvT7npM5jv98I5cNZZsWGup2X8QGY0-fdd3Opv0Hq4Y3BLm0Up7yPSnHEqtakK_UEobE5ov8VxdB35s9Xgl5_amUpU46MfkqDNnB-o7EsxIzb0y1mOrwacOww",
+      "source_site": "ifpr.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -576,7 +646,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 14,
+      "miss_count": 15,
       "verdict": "false_positive",
       "notified": false
     },
@@ -586,7 +656,17 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "26b3bf7cf7318aff5d2e58a693f7d9d426355d362f594ffd96a2108487e968ee": {
+      "title": "MANUAL DO CANDIDATO PARA CONCURSO DOCENTE Versão 2022",
+      "url": "/go/v1/AX3d_f_O-_VUax9RnAHNGfpxbzskIM4L29W8u3_vgvRdS1jOpDnYtOV2E_E-aCKX0TN-xq3o2RusjNvVW3V83gzcj6b9jEq6nLgLeHwbrmg0d_3AWDhzGEfhTQ6a7-1loh7ZY56AqtPzC9H3BY15WqdGFkvWGswMeXSOfWWHmlQIFOmjO9Bqcp0XZK6Gii7wmyzkbI4xUVwpUhIvxn_wUiOEUekYRln81jxtfIxwcfyrB3vh2UgN",
+      "source_site": "unila.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -596,7 +676,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -606,7 +686,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -616,7 +696,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -626,7 +706,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 14,
+      "miss_count": 15,
       "verdict": "false_positive",
       "notified": false
     },
@@ -636,7 +716,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -646,7 +726,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -656,7 +736,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -666,7 +746,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -675,7 +755,7 @@
       "url": "https://concursos.unioeste.br/concursos/publicacoes/UNIVERSIDADE+ESTADUAL+DO+OESTE+DO+PARANÁ+-++UNIOESTE/130",
       "source_site": "unioeste.br",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -685,7 +765,7 @@
       "url": "https://concursos.unioeste.br/concursos/publicacoes/UNIVERSIDADE+ESTADUAL+DO+OESTE+DO+PARANÁ+-++UNIOESTE/164",
       "source_site": "unioeste.br",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -696,7 +776,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -706,7 +786,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-11-21",
-      "miss_count": 19,
+      "miss_count": 20,
       "verdict": "false_positive",
       "notified": false
     },
@@ -715,8 +795,8 @@
       "url": "https://atos.unila.edu.br/atos/portaria-n-ordm-59-2026-gr-21314",
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
-      "miss_count": 12,
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -726,7 +806,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -736,7 +816,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -746,7 +826,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -756,7 +836,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -766,7 +846,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -776,7 +856,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-11-29",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -786,7 +866,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -796,7 +876,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -805,8 +885,8 @@
       "url": "https://ifpr.edu.br/jaguariaiva/processo-seletivo-simplificado-pss/",
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -816,7 +896,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -826,7 +906,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -836,7 +916,27 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "31b37dfaae90d672e4258886f2441217eb546cf0752a4368210e70d0767dbbb4": {
+      "title": "Concursos e Processos Seletivos – Campus Curitiba",
+      "url": "/go/v1/AbH8niIjGYldax9RnAFdbe4jY_EmID558__lDMd-htF9hxcg4ulMoz35_ExpoOSWjY-GkABKjRB0H7Cpxn68QI4N2s-dxulbKXukWNddjLNNEVPTSkcmWLauciDL5uz4nioxlIqiUmL66Noy7RAQJ-daR1eSufIIzIUvoPc8rZyNt7AOa4elRngEnsJMyrMj50jsxFFYiCfnKaK016wGabZt1OMhJSiwrFXilCzLAQ0",
+      "source_site": "ifpr.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "31c98a0c3efc546f85428a3f0504f3e7322b55a8c611a9149004160372d58121": {
+      "title": "Professor substituto 2024 – Campus Foz do Iguaçu",
+      "url": "/go/v1/AU0NY_waOOMwax9RnAE8Pva0Uh4HjBAT_mSUoPZUhEQ6GrGq5qCSq4fnm3_9g--j5aLmf9vjm3gC8uMGPa-ctPFdXm_9tUFLrfFL7ryHDs5HmgvP_UjQMe_nOkLDVcglvUxLvXsN_Q5-32HfY8lBiDuem_QDEZb877kloDTR8QVMF5Ov6Z1pDFCfY2mNEFb7yVPYdBeEREcHawcSVOBTo6-FNaYgVXNmv76HghzcHpMSjRyIB4OoyhA9gxc5vQSR6kR-ifpo5Q4",
+      "source_site": "ifpr.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -846,7 +946,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -856,7 +956,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -866,7 +966,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -876,6 +976,16 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
+      "miss_count": 1,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "34ccf97d6a2215ab0a8ed48a98bf229bf2d33d5ca7838cf16819118c9ed7a76f": {
+      "title": "Concursos Públicos — Universidade Federal da Integração Latino-Americana",
+      "url": "/go/v1/AX3d_f_O-_VUax9RnAHNGfpxbzskIM4L29W8u3_vhBw-OkI3Ags2cN4vsHpj7-CtL_9uRQLCnMf6K2CUPQajjGbj4k6cJf1guMZq7OF7z4AxFD7vOKyF3pXRq31SjO2RRzwUiVys6L167NSCMp5bumLVSCeX0fI5X_UlkaDNKejpju4G7mpPAUCI_SSzGUY3K6jji0yPbgg",
+      "source_site": "unila.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -885,7 +995,7 @@
       "url": "https://portal.unila.edu.br/progepe/areas-da-gestao-de-pessoas/pessoal/contratacao-professor-substituto-e-visitante",
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -896,7 +1006,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -906,7 +1016,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -916,7 +1026,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -926,7 +1036,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -936,7 +1046,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 14,
+      "miss_count": 15,
       "verdict": "false_positive",
       "notified": false
     },
@@ -946,7 +1056,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -956,7 +1066,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -966,7 +1076,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -976,7 +1086,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -986,7 +1096,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -996,7 +1106,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1006,7 +1116,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1016,7 +1126,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1026,7 +1136,37 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 14,
+      "miss_count": 15,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "3d62fbbffe80ae5aa10c317ac3e1af140d8a965598e00446b0ee02b3387f1baa": {
+      "title": "UNILA | INSTRUÇÃO NORMATIVA Nº 2, DE 25 DE MAIO DE 2023",
+      "url": "/go/v1/ASb6w8fYUac4ax9RnAG6_jeagRlsK4NpsY-KtCr9gl-xnZ9jlWEgGN9P97GfGI9hLEjuNKe_xq0J1X6W6v2gzv0-_lh-5ZpWaQICdbG9uwJhthxa69ht60fX5XTsjU13RuNVAIFTqP3Lfde_jHK6xRKqf5LunDZ1DGsMERLULYw-vFH1eYQlafxMoI_99lwHym_2m6-_r8PWYJBNKc0MnyGFcyTCU3Mu3miclyUaSapnhAyVTliz0eCMCXKJjyjGAQ",
+      "source_site": "unila.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "3ebbbf86ae26207b787f798746c5fe496e4736f7c513a813185bc70fd4ad993d": {
+      "title": "Anais – Campus Foz do Iguaçu",
+      "url": "/go/v1/AU0NY_waOOMwax9RnAE8Pva0Uh4HjBAT_mSUoPZUiuPAJV7YwyGWvZS7x6JstFBZuapHi5T1TCBlnYzJB8gKxyWv97A31BelppaBoepkfVNEes6ap7DrtRPjPfeaQTiqUH72onwJJlYAYZ60uDv5hpie7SVHM2Ufd_DTZTky27GdIOMAMdEeaekVUO_eqa1BBw",
+      "source_site": "ifpr.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "3f76f7816011be77680816d562a60c6c4b7bbccfac1df8713806c0520509be75": {
+      "title": "Concursos públicos - Portal de editais da UNILA |",
+      "url": "/go/v1/ASb6w8fYUac4ax9RnAG6_jeagRlsK4NpsY-KtCr9h2vFWTgA3z-Kd5L30zvMquJTASEdR8WDzqj4bgXLez6Smmll1qikeqqwW0WZSh72pIsMM39-GITa-eo-QKhji8MghBp5znQKy7KsVBFsk1tA7_fAcABUPnMERWvMjMit_6rCfcwW3nuZhllhkkpDoQLSN8BF5m6K5KD3WobevzzgSjEBacMjm7rVBBU0iwQqUMnRG-TYxQ8",
+      "source_site": "unila.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1036,7 +1176,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1046,7 +1186,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1056,7 +1196,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1065,7 +1205,7 @@
       "url": "https://concursos.unioeste.br/concursos/publicacoes/UNIVERSIDADE+ESTADUAL+DO+OESTE+DO+PARANÁ+-++UNIOESTE/148",
       "source_site": "unioeste.br",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -1076,7 +1216,17 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "43993c739c6c5028f60dd7f783234ce6438c4cf16f988162bfc8394faefdcf95": {
+      "title": "Física – Campus Foz do Iguaçu",
+      "url": "/go/v1/AU0NY_waOOMwax9RnAE8Pva0Uh4HjBAT_mSUoPZUjjjk7gIGfOWyQn1xRRZdQdaPsCgCuxpYZQrffx2NAt6q40BA0aR7j1j8_9nbRidg3lZQ8Z2PQIR1fT83N_iElJ2uJggAxDHOPV-qSQ3nD-5Tq9m_EpU-mt9AfdEvN0g14iTrCf1jzBHDHZtulWjREgyOO3V2Tpfj-xj6EhOSe-aHSGFzpA3KSRbfHwyMUXzOREIBPwAYaNXLzY0Lo4_CZf_O6ZamX4_AanU2y95lYfga_K4gCKLzUwU",
+      "source_site": "ifpr.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1086,7 +1236,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1096,7 +1246,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-30",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1106,7 +1256,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1116,7 +1266,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1126,7 +1276,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 14,
+      "miss_count": 15,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1136,7 +1286,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 14,
+      "miss_count": 15,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1146,7 +1296,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1156,7 +1306,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1166,7 +1316,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1176,7 +1326,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1186,7 +1336,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1196,7 +1346,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1205,7 +1355,7 @@
       "url": "https://tede.unioeste.br/bitstream/tede/8207/2/Andréa_Carolina_Bernal_Mazacotte_2025.pdf",
       "source_site": "unioeste.br",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -1216,7 +1366,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1226,7 +1376,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1236,7 +1386,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 14,
+      "miss_count": 15,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1246,7 +1396,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1256,7 +1406,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1266,7 +1416,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1275,7 +1425,7 @@
       "url": "https://ifpr.edu.br/foz-do-iguacu/ifpr-abre-concurso-publico-com-mais-de-180-vagas-para-tecnicos-e-docentes/",
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -1286,7 +1436,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1296,7 +1446,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1306,7 +1456,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1316,7 +1466,17 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "55dcf612e1971c9d9bda8646231ebf66d0c4a77dba847b8ad5af6a6033f63901": {
+      "title": "Professor Substituto – Instituto Federal do Paraná",
+      "url": "/go/v1/AU0NY_waOOMwax9RnAE8Pva0Uh4HjBAT_mSUoPZUgV_rnvQs6NilOjPgtsB553rfGG7-x0_FyjiIhWoKj70q-yBnVDpM9dqdbFUBqimaGWlG-SyBCSU7xY8wwHHqXlSeUAoqZ9wRpkxW0vI5PMaGegLrP2nqmUQJetT8DxQlOH8xYXYW22mkzX2vskNH_R8PBKazFG7_5haIN8uUOLLxtErVorJRow-WS2lsRc7DnYSXzfqR58dTt_50oLMtdhUTbLzE18DKMwdybhfS_MNsaw9sLPrmAw",
+      "source_site": "ifpr.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1326,7 +1486,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1335,7 +1495,17 @@
       "url": "https://portal.unila.edu.br/concursos/informes-concursos/concurso-publico-magisterio-superior-professor-efetivo-administracao",
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "56f32df4dd800f4f96c59eebbcf935f67b8c394b0e898667bcb2d768bb30fe8b": {
+      "title": "Docentes – Campus Foz do Iguaçu",
+      "url": "/go/v1/AU0NY_waOOMwax9RnAE8Pva0Uh4HjBAT_mSUoPZUiU7r-Re6kWJu_2rl51vwVcL1tiBZDSw8Ejtz0XiwLxwFjxxJFkYtrmq2H4ltnYb7I2HYaUqEHaCKNEQ-Q12xfgKanyEnUyHXdyXydHy9ALp7Y0ztDx_JyDfQaDA4BqvZWiqrlzoS-XZxbSNveSdDy87w15Rl_NXzpIUULQ0_1eJrto33QT5A2IyVIwE-v68LvxAepsDvMM8DrqQhhjQ6Lwj9xH589qpxawg",
+      "source_site": "ifpr.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -1346,7 +1516,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1355,8 +1525,8 @@
       "url": "https://ifpr.edu.br/trabalhe-no-ifpr/processo-seletivo-simplificado/pss-agentes-de-cuidados/",
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-02",
-      "miss_count": 10,
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1366,7 +1536,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1376,7 +1546,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1386,7 +1556,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-24",
-      "miss_count": 16,
+      "miss_count": 17,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1396,7 +1566,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1406,7 +1576,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1416,7 +1586,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1426,7 +1596,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-28",
       "last_seen": "2026-11-28",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1436,7 +1606,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1446,7 +1616,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1456,7 +1626,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1466,7 +1636,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1476,7 +1646,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1486,7 +1656,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1496,7 +1666,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 14,
+      "miss_count": 15,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1506,7 +1676,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 14,
+      "miss_count": 15,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1516,7 +1686,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1526,7 +1696,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1536,7 +1706,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1546,7 +1716,17 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "5fcf38acbc21544527ac54d475e30103a47d8fec1213d6ab6077842125ce5c2d": {
+      "title": "Processo Seletivo Simplificado Para Professor Substituto na Área de Ciências Sociais /Ciências Humanas — Universidade Federal da Integração Latino-Americana",
+      "url": "/go/v1/ASb6w8fYUac4ax9RnAG6_jeagRlsK4NpsY-KtCr9j84XW6xntup0H6secswSQNZ0qHQ8UgswG65ZeVLsvy6BEaP0601RAtUQAXUx91p0UP3ulPdDxj-jdV4bs2OV3D1h1KYszCPXFPmBdx17pC7_zUjUXFgM536lR4jjP0SqFVts2OilptqorCEVqvTHPRLxtn5i0tUVWe9XtN5_MMoUGPGGP_iLKB04w8qT7seGZdEnIqScyEyXoi7_QY8wz4hsmxKWhf02u9bnVmqb7e7T44Gigp-zhOt6oHti15wGKbBgakYPpXDbLfEKRt7cAwgLxyH4bWcxGYKD6HdKaXiWeQy8mW6IctuQGvYT6me0aw0D",
+      "source_site": "unila.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1556,7 +1736,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1566,7 +1746,17 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "60ccd7023ed11f47ba4bf011bbf5cc0a5ae3b37a99da8c60a4ad03a2389364a2": {
+      "title": "Processo Seletivo Simplificado – Professor – Inglês, Matemática, Geografia, Mecânica e Eletrônica – Campus Curitiba",
+      "url": "/go/v1/AbH8niIjGYldax9RnAFdbe4jY_EmID558__lDMd-gTGL2fSAr9mM0QLa4xZ-aL5fCf8sbxyvaln78DqGyJPt1KzQ_79fnSVUz5VLAke9wVeifyW-0_WgkwAI0yvGTCMAQbNw26V4PVmzHldbJRHonH1y0Q5qLEQcfPA6sTDLQ2xrErCmx6agT5LRc9gnrktQ23mHQRFnBDnMLy56EESVUOJfuQWK2wvmKu8WGHX4Zrlj2UTA9EbO6UyGbJJ8XCk_yEQiTvQ1DjAMDJoB0nqV4HU1YfjDRFdjXvzxX1_bu38YWlJJs56owkMeCw",
+      "source_site": "ifpr.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1575,7 +1765,7 @@
       "url": "https://portal.unila.edu.br/concursos",
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -1586,7 +1776,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1596,7 +1786,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1606,7 +1796,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1616,7 +1806,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1626,7 +1816,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1636,7 +1826,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1646,7 +1836,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1656,7 +1846,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-11-29",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1666,7 +1856,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1676,7 +1866,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1686,7 +1876,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1696,7 +1886,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1706,7 +1896,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 14,
+      "miss_count": 15,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1715,8 +1905,8 @@
       "url": "https://portaldocandidato.ifpr.edu.br/",
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1726,7 +1916,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1736,7 +1926,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1746,7 +1936,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1756,7 +1946,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1766,7 +1956,17 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "691d28adecb625af45bb58fe51dd8f3a5a8455426f7dd5703ccab4a2c8c837e2": {
+      "title": "Processo Seletivo Simplificado – Instituto Federal do Paraná",
+      "url": "/go/v1/AbH8niIjGYldax9RnAFdbe4jY_EmID558__lDMd-hEDcmwuycbmLCO7me4-u8jl8rTnC4zbKFYsIgkE1qIqmNgMe7lUDT1O46NVQeezdLUJPA9DkRxWRszOyTOCeLKEVs4GJOUr1boODH5BSejckwh1OLY7Qdm2I0QyiyRDo1Mlc-97G3Z7oJbq7r3kjLsIYzkhgd36-l5enSXPUhMRwk-IPywrcurWIadcGBt029-bcbg_zqKqVb-zbkWqLMqHL4DHToNQD",
+      "source_site": "ifpr.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1776,7 +1976,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1786,7 +1986,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1796,6 +1996,16 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
+      "miss_count": 1,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "6b13e4697d3785db798e824af758b08742070f33f9901ddc6b82f1e07c66e984": {
+      "title": "Guia para cadastro de solicitação de Concurso Público ...",
+      "url": "/go/v1/AX3d_f_O-_VUax9RnAHNGfpxbzskIM4L29W8u3_vhSzw7yEcfbzH8PyTDAADR8IkKiM6DIH0gm__Mjejyw-TvNy-p473CxFyZ2KjHr1WU3Jg5jVd-Kdo5dVOuM7V3Cv3NQJio6mWtAxIvoSaZHpbc1jBctxOxbiunoBbo3_b93vSGlHqnmVlPiiz6zY4SQfDz-X_KXS3I3bmL7c-ZxYgZnITDrbvLBDdcDhL6a982_VMcoG37E56W3OBt70rjIdi04Y97jOLQNgrIySEqicHVH7vvI8cNfME",
+      "source_site": "unila.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -1806,7 +2016,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1816,7 +2026,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1826,7 +2036,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1836,7 +2046,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1846,7 +2056,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 14,
+      "miss_count": 15,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1856,7 +2066,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1866,7 +2076,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1876,7 +2086,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1885,7 +2095,7 @@
       "url": "https://documentos.unila.edu.br/concursos/223-2026",
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -1896,7 +2106,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-24",
-      "miss_count": 16,
+      "miss_count": 17,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1906,7 +2116,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1916,7 +2126,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 14,
+      "miss_count": 15,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1926,7 +2136,17 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "7301bfce577d36c494b6bc9ee187351b405c3c5863135a28a44e9d0a6f519c2b": {
+      "title": "Concurso Público para contratação de Professores e Técnicos Administrativos – Campus Foz do Iguaçu",
+      "url": "/go/v1/AU0NY_waOOMwax9RnAE8Pva0Uh4HjBAT_mSUoPZUj85jyVC2NtSWkvWLtnPdvkygOT8_HZGWQox806voG99TaZMI0laGlakSslcsdzkNhCZ1w0hNIRECOOpvJasD3ZP6dRx0aD8vxEqFbHqUg4PLudFJgcmoFyQNjFNaa6ATpngzEXQn9-e5szJNl-ObiL9Dj6tH74Gu1qitRoUG",
+      "source_site": "ifpr.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1936,7 +2156,17 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "742305a7cdeb17790a33ef512c0b59a9ffd568f4cde36491bee39361c50560ce": {
+      "title": "MINISTÉRIO DA EDUCAÇÃO UNIVERSIDADE FEDERAL DA INTEGRAÇÃO LATINO-AMERICANA",
+      "url": "/go/v1/AX3d_f_O-_VUax9RnAHNGfpxbzskIM4L29W8u3_vi2uO0ScnCXppcE6LhRE12Z-apdTAIK0r2VMJ6PT_JbU5m_uOZt6mZKqV4aTMHNw5_S0Kze_Qk4jEbgTtWV4H59BVoMwIgMrJtXEN5_hVbR_rL9wuvLIUaBJoktM1asSy1nzuRAfDdOdy71NSgRXMwfIZmc2DRCXT8ZZ2FF1SMTxSQCbC3etRRGMtZNCsq8tmcqLyz6MTthPtR6mveM885yRTUtp4G6lLRw4yTWXR47_KL29FNdHBTLb6xSTBvvr0qXKvXRls50k1MrCmdV_1mMS83yNhGLD7lRIeVuZfW8xM3Vfh8Rz7b3PyVmt0MXdj9B2IMprWNWIRFQk",
+      "source_site": "unila.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1946,7 +2176,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1956,7 +2186,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1966,7 +2196,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1976,7 +2206,17 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "78d9a1e87bfd4831ce171b50a8802067cd5637a6fd5c77685de2df22fd061a7a": {
+      "title": "Professor substituto 2025 – Campus Foz do Iguaçu",
+      "url": "/go/v1/AU0NY_waOOMwax9RnAE8Pva0Uh4HjBAT_mSUoPZUg1rzxpy-BYzscoVE43WQVB-7HDmNamkuQLvtM7k_g-2j5D8ULnEN-lJf42esDLftRpPfwqimU11xYZJ_plmu36gp2po-06wfZFmr4mtdjDsjFbRmZ0Bkp0oOV6B1xfBjzk2o5L713CCrBuWQRBLnlSL2DHrb9NAcToZzr196mklHm3CWd6Qy5mFM9f-Ckl_VyCaj8WqTiJ5M8bvVTSXT7xaj8ZfPNwsYCgc",
+      "source_site": "ifpr.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1986,7 +2226,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1996,7 +2236,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2006,7 +2246,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2015,7 +2255,7 @@
       "url": "https://ifpr.edu.br/foz-do-iguacu/pss-professor-substituto/",
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -2025,7 +2265,7 @@
       "url": "https://concursos.unioeste.br/",
       "source_site": "unioeste.br",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -2036,7 +2276,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2046,7 +2286,17 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "7e5514a93c558fb953c1f482ffd0edc18d143d07de2933a5f539f96b6bae2988": {
+      "title": "Professores da Educação Básica podem ingressar nos cursos de Licenciatura do IFPR; saiba como – Instituto Federal do Paraná",
+      "url": "/go/v1/AbH8niIjGYldax9RnAFdbe4jY_EmID558__lDMd-j1eZQok-vQdAdTH_Yh32aP-eYXcx4Bnl0RShRpQfjKuk65cfzVVw5V2Q9gT3vb7zhwAYBocJpFggOuJuUWbr0s0iZniHgOdj65CnX25pa0HPc-3UOABeZx81R75yRebv4QZAXjyXeeJ0KD3jgtiCdv4BNawb0DUBzfC58r1XqotacuQubdxUc90SnwP_m1i7IIdnbKdpvPTKi8zmCu33Ui9lXCPgZFmzJ3xtUm6PJN3_XMtFKi1Y8Isdy15YEVj_CJYxc40E_Ify2SbCMpwH",
+      "source_site": "ifpr.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2056,7 +2306,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2066,7 +2316,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2076,7 +2326,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2086,7 +2336,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 14,
+      "miss_count": 15,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2096,7 +2346,17 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "83a3c08f6988238663243fb741202e69a36e7cba2e50475067d43791abce458e": {
+      "title": "PSS – Estagiários – Campus Foz do Iguaçu",
+      "url": "/go/v1/AU0NY_waOOMwax9RnAE8Pva0Uh4HjBAT_mSUoPZUjFiDNV9hYSia5WEPjfBN0fEdlKgpEWrmbZd8Y9azYMbKcAUQDVxulKkWnAMxTjqTA2x_gLF-oIU5kZKcOSOlcW8Jleqy8BVsbN034_9A5_CU8eiUwSbMpjUDnlhT3h1bi_Co5pLRL3hFgu_EFjOXtnhWmXDU1nj1Tlf0UQM",
+      "source_site": "ifpr.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2106,7 +2366,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 14,
+      "miss_count": 15,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2116,7 +2376,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2126,7 +2386,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2136,7 +2396,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2146,7 +2406,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 14,
+      "miss_count": 15,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2155,7 +2415,7 @@
       "url": "https://documentos.unila.edu.br/concursos/193-2026",
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -2166,7 +2426,17 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "8755013adb68aa94bf8dff507513c442f671078353c6c7fbab5765679225517c": {
+      "title": "Edital de Abertura de PSS Professor Substituto - Área: Serviço Social; Subárea: Questão social e Serviço Social. | Portal de editais da UNILA",
+      "url": "/go/v1/ASb6w8fYUac4ax9RnAG6_jeagRlsK4NpsY-KtCr9hH6lXAiLZW_lCWBVBemebhRJUPKgesIdC_lsrVKCrqlepJR14KWbFcxYcsTpPx76Z0n5K1yE5P3plX9HBtLqsIDD2sThV1Zzuc4_iBazV2HgnBQQvUzJt2J_WaTxJjG4bE7jRaa2vFdoqjUbgYrbkJvu3INj-Sh-IS9pEOrtKpEwhLjv-KML",
+      "source_site": "unila.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2176,7 +2446,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2186,7 +2456,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2196,7 +2466,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2206,7 +2476,17 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "893c0f4e4e4c17605ea931edda22f656b51158d1924577a3841892ba195a8a52": {
+      "title": "Concurso Público Unificado para Professor Efetivo - Área: Educação; Subárea: Política, gestão, avaliação educacional e organização do trabalho pedagógico — Universidade Federal da Integração Latino-Americana",
+      "url": "/go/v1/AX3d_f_O-_VUax9RnAHNGfpxbzskIM4L29W8u3_vgeFBwfYmBf2KzuDuv8UiBf_bcbU140Dr9AkkVjg4jpf_391PxqXHgNVydx4Y-i_Ur_tdX-HKl50ZQIP3yzm9uE_YyytCyXHFO1KJTYl_1icAymuCIp2MN4CIiRiCgps0dhvsEY14dmCDufixYcOOB7EiCKnx70r4Aph9_yduSrOYhexRen7xxvDMqnuIUVrf8Asg7mkMwJo8_NxIHRHV0W0h6JGfnDfGdKFtyonTpAbO_NhO1xWhY-D1HlF86wOTuuw4Kx4DH-6rr0gdfCVfZHPj2jS2ksDIBUvt9v45s3q5bGDh2Pasif6Yo7giPboQ-VS-jQ7EjgFOYv5KvRlucp8oYf4Xg6g1dDPrafwNbeNzz_8DM13rZGv7_SX16L0H",
+      "source_site": "unila.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2216,7 +2496,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2226,7 +2506,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2236,7 +2516,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 14,
+      "miss_count": 15,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2246,7 +2526,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2256,7 +2536,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-11-29",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2266,7 +2546,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2276,7 +2556,17 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "8d76c1d9302b918d8cc9e02aa42523668bd11e0baf1dc28ee2f00cfa02537bbd": {
+      "title": "MINISTÉRIO DA EDUCAÇÃO UNIVERSIDADE FEDERAL DA INTEGRAÇÃO LATINO-AMERICANA",
+      "url": "/go/v1/AX3d_f_O-_VUax9RnAHNGfpxbzskIM4L29W8u3_vitt5y92tIlBOYkwdz49ExRG4uc0eMw-cL9fiRmMD8LKetFsJScA-z9Ob3tpbKWr33i2xdGbdU8zL47CVcNs3_0Ijcz8DE7n-OEuRYQalZ62wVWUOng4JVolHzNPhlyzcv2vKDgSb1Pfw5hX1TPd2f90nTaLB0xpkzkS1CoRvxtGUlWbYFHgMQzYTvOS931xwkm3H16YO1DyysYxeXdmauzlPDm9XQ9b81UynLh6ZMKrzREPPa5Xuns-cqBaUPZ3H4Bg4qgHyCtiDCWyz1TAdGXx1GMM5jr4qT1GAv5I7lA65tEII",
+      "source_site": "unila.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2286,7 +2576,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-29",
       "last_seen": "2026-12-02",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2296,7 +2586,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2306,7 +2596,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2316,7 +2606,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2325,7 +2615,7 @@
       "url": "https://www.unioeste.br:8443/portal/interno/docentes-concursos",
       "source_site": "unioeste.br",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -2336,7 +2626,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2346,7 +2636,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 14,
+      "miss_count": 15,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2355,7 +2645,7 @@
       "url": "https://www.unioeste.br/portal/central-de-noticias/77795-unioeste-abre-inscricoes-para-processo-seletivo-simplificado",
       "source_site": "unioeste.br",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -2366,7 +2656,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2376,7 +2666,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2386,7 +2676,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2396,7 +2686,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2406,7 +2696,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2416,7 +2706,27 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "933eda58ccc455e138f324e52d4b380dcdd840a8bd9c3b54bd65be2f2c804b13": {
+      "title": "Concursos públicos | Portal de editais da UNILA",
+      "url": "/go/v1/AX3d_f_O-_VUax9RnAHNGfpxbzskIM4L29W8u3_vhz6VZdSQNH8-fAPTXp0Z4-0qF_Zb5X6k2tD5K7MxPdybBY9rubhbZmApL3_yeuqRFFznaABYJVT75N1iFZqFGUGc1lWAN7faDBehXOo5AhJYVRsbzbmS8o06W3PGaAVEWUHXYiUUM0_hyPAhsc8_dTSeAR8MKm1Lb4OhqjK17_6qT2kXRebimA7JWkWDYtChPwFXPB_iG-vh5NvnBQ",
+      "source_site": "unila.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "9517c955714a5632bb4f5e1d2f5819b67de80d86631c5169177cd76cb979e08b": {
+      "title": "Professor Substituto – 2023 – Instituto Federal do Paraná",
+      "url": "/go/v1/AU0NY_waOOMwax9RnAE8Pva0Uh4HjBAT_mSUoPZUhqkp52nDE7OyuDgffKvuVsWTgpInOBzFTwwsouo2ZWGcDLsx3OM0eAFev6jdixhvRlbXT4qjfDIvG7uMky-PVqM_4iG4eL5thjlGuEbavVKVuPmt0WCkI6pgrWbXije-N60-KphmZLi2EFAeqVEPKNqxWml3jJpzLTSPwbaLTOlbFA-RZPbOuXaYZS9BYHlFAbMySYKnQp1ndaQ85TgX8D48xaJ4vRw4Dj4EHkamXunXpJwtkKTr5ZiRtL69R1umYoHpbQJj7Qc",
+      "source_site": "ifpr.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2426,7 +2736,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2436,6 +2746,16 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-12",
+      "miss_count": 1,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "962eab2852978566ce3adadc08bdf59f04d085d4efeb975c73a20b225bef7b04": {
+      "title": "Processo Seletivo Simplificado – Engenharia Mecânica – Campus Paranaguá",
+      "url": "/go/v1/AbH8niIjGYldax9RnAFdbe4jY_EmID558__lDMd-k5Cj0AuBf3tRZe9UkxKnCFUQ4I_WeVy7Y3su3jbYD6tCu8SFBsVmSgW5zz_lD8LyAFk5Erq7zFzqFhiFL1ZpZt8cAR82wCTvhqgfUz22JSI9B7e28gzossVDJEYnx5EkloEwiROtmnHJg0VDCW2EBp54IGJcCbsHK2W4IiBK1mV3uJEtV3CXzsB8KrreJ0A1brpB0m4vbHIm3qWmW7FGQIKwmwEMlMSJiPru3NuYna8G",
+      "source_site": "ifpr.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -2446,7 +2766,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-24",
-      "miss_count": 16,
+      "miss_count": 17,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2456,7 +2776,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2466,7 +2786,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 14,
+      "miss_count": 15,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2476,7 +2796,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2486,7 +2806,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2496,7 +2816,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2506,7 +2826,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2516,7 +2836,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2526,7 +2846,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2536,7 +2856,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2546,7 +2866,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2556,7 +2876,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2566,7 +2886,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2575,8 +2895,8 @@
       "url": "https://ifpr.edu.br/foz-do-iguacu/tag/pss-professor-substituto/",
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2585,7 +2905,7 @@
       "url": "https://documentos.unila.edu.br/concursos/74-2023",
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -2596,7 +2916,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2606,7 +2926,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2616,7 +2936,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2625,7 +2945,7 @@
       "url": "https://www.unioeste.br/portal/pos-pgeec/comunidade-pgeec/docentes",
       "source_site": "unioeste.br",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -2636,7 +2956,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2646,7 +2966,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2656,7 +2976,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2666,7 +2986,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "genuine",
       "notified": true
     },
@@ -2676,7 +2996,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-02",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2685,7 +3005,7 @@
       "url": "https://riperc.unioeste.br/VIWorkshop",
       "source_site": "unioeste.br",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -2696,7 +3016,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2706,7 +3026,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2716,7 +3036,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2725,7 +3045,7 @@
       "url": "https://www.unioeste.br/portal/cogeps/concursos/docentes/734-internos/735-correntes/736-pss-processo-seletivo",
       "source_site": "unioeste.br",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -2736,7 +3056,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2746,6 +3066,16 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
+      "miss_count": 1,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "a70b9788d03c1c40ae78ce1512db24b0d01db875d97fa50fe7c7d4fc0c45fee7": {
+      "title": "Illegal waste disposal in Foz do Iguaçu: initial findings and ...",
+      "url": "https://e-revista.unioeste.br/index.php/ijerrs/en/article/view/36861",
+      "source_site": "unioeste.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -2756,7 +3086,17 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "a89e9b651b6e37db5a54577d4226297e367a36af35522ff672633e0af5d4d566": {
+      "title": "Edital de Abertura de PSS Professor Substituto - Área/Subárea: Ciências Sociais Aplicadas - Arquitetura e Urbanismo/Projeto de Arquitetura e Urbanismo, Tecnologia de Arquitetura e Urbanismo e Instalações Prediais. | Portal de editais da UNILA",
+      "url": "/go/v1/ASb6w8fYUac4ax9RnAG6_jeagRlsK4NpsY-KtCr9gVve3ii8onQASOOiN6fXv8CL_OVmvKHMGlEsQXlhDdWap9rz_5atqN-J3zIMYux2rS2bdmL8tLhAo9xXJqu6n0r3tMz46RqTTyzigmHiFYGyNnqSGEWG4RaLIq9GOFGYPNv7xWjhhL8NJc6YOPf9jxs5SvRZLUTqaAWzAP-A_xVvyyDpAgI",
+      "source_site": "unila.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2766,7 +3106,17 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 14,
+      "miss_count": 15,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "a939b681d3c0ab1a2552d15f660329fdbdfde772522b434c45261865da3b8fe6": {
+      "title": "Edital de Abertura de PSS Professor Substituto - Área/Subárea: Ciências Exatas e da Terra/Química-Química Analítica | Portal de editais da UNILA",
+      "url": "/go/v1/ASb6w8fYUac4ax9RnAG6_jeagRlsK4NpsY-KtCr9jeNgLj55oEY0P0xBPMCc-5oc6AuzUN7zn_THkvuu1Ct-qaDI1KGVbRWv-eQC_H5gXf2TQRxpPDak7of_kHxZXvCvDyvlQdNYRUp5OrLWo7A_hKgdV2jz9WYSYtgdY9uz9VYMoUZGUreCkrFvBoLzEkcNEaiAHNwktkcFN13ldO1WJSJQ7Ac",
+      "source_site": "unila.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2776,7 +3126,17 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "a95a0e5b9f1c6fdd5542dd3610fc3f03e4798d95f7a98f3004f2f1aa4d2756e5": {
+      "title": "Concurso Público Magistério Superior - Professor Efetivo - Área de Educação e Subárea Ensino-Aprendizagem | Portal de editais da UNILA",
+      "url": "/go/v1/AX3d_f_O-_VUax9RnAHNGfpxbzskIM4L29W8u3_vhuEmwqybEIlToZmny4RAtwfljm_AGBgLSXlEURruMy1vHncY9ADXV7yJ-u0DB6OdGly73TpGSMD2yjwffOG_QHgiPqtKV-z4dDK_-_62nvL6tWhABKYqJxULhIWmVe5sBB02WDfR52lZsflZupgDPAmRqIjFMt0mbKU-AHpvZCua7dEMTgo",
+      "source_site": "unila.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2786,7 +3146,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 14,
+      "miss_count": 15,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2795,7 +3155,7 @@
       "url": "https://www.unioeste.br:8443/portal/cogeps/concursos/docentes",
       "source_site": "unioeste.br",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -2806,7 +3166,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2816,6 +3176,46 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
+      "miss_count": 1,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "ae45f6b385862f11b5655b0b07f6c86ea3d3da925e46bc6978b0171711f809ad": {
+      "title": "Organização – Campus Foz do Iguaçu",
+      "url": "/go/v1/AU0NY_waOOMwax9RnAE8Pva0Uh4HjBAT_mSUoPZUiL1csKxa0XdCbjg06y4SiQvoVsLIVygCUI7gc06lj-UPEQoHYro3qRhxXlXDfTlWQGLWc4Ps3HtUgkSnrhd4kH88GYqEBVDofwEqITwi2eQeLvwBoEq8kQsGcxH_XgDlmC0Pg822WNjPBiEoQHqhUBooxOJ2nGSXAw",
+      "source_site": "ifpr.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "ae53ce0076e84f2b5a0d7ee9d2d7f24f470b69d66c2415f12dbde5297fe41857": {
+      "title": "MINISTÉRIO DA EDUCAÇÃO UNIVERSIDADE FEDERAL DA INTEGRAÇÃO LATINO-AMERICANA",
+      "url": "/go/v1/AX3d_f_O-_VUax9RnAHNGfpxbzskIM4L29W8u3_vgGC-vmOt84r3St1G8P6YYcoQ4jefMUIKtJt6579TOtPwzbf8Ix4ReNMJ62GX6xkjyK3aPo3rlxrg3PUMN7Ik5z5HESBRJ9rQXyMRFhMx3ixsUXH4VrSIrggyHrriM7mHspXnNpDtuxbB3cKVTpiehNM2POGDZEHNScsvS74T6LQVJIYFd2VkZt65AtmFCQFPeaAwssK1aRFHvKkCnXOQ5TG0S7O2MTVD-QTWWhBpTUWMYZlv5zghA8XKOM7hTcE1JQs",
+      "source_site": "unila.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "aeefc069143f693db38a23914b2f5fded23fb98f56ebc9d00a164abf46c21e45": {
+      "title": "PSS PROFESSOR SUBSTITUTO – Campus Foz do Iguaçu",
+      "url": "/go/v1/AU0NY_waOOMwax9RnAE8Pva0Uh4HjBAT_mSUoPZUgtnMfm-allnZSL86Cxhq5YMCzwDp0T1uz8EQHtn5_JSOE4QXCYRutUYjmsn3n1J4ju4XK7BIjbAML8VsNRnngMop8-4xJFrjPA95cdMOZgHFStDG0E6hWrwRDSgR7C9TUSEJDKEsnGu2My7LIGfYjWhhCSFhX-Es_mjUC7ggHONLfvP67ISBZ3VQmlPt3se6LYR0Bg",
+      "source_site": "ifpr.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "b00010aee93e2b24b91dc4d94b4183b72959be7a0efb6a839426c17a4859364d": {
+      "title": "Concurso Público Unificado para Professor Efetivo - Área: Ciências Humanas; Subárea: Ciência Política, Sociologia, Políticas Públicas — Universidade Federal da Integração Latino-Americana",
+      "url": "/go/v1/AX3d_f_O-_VUax9RnAHNGfpxbzskIM4L29W8u3_vg0H0OmuoqblUkqt693_HQxqnz-9Yc3a02YSOhHLn66VoN2QCQz0wdVH4Wfqd17-sBmDzZEaWL_F02fxRiAr_bSiEbrpeR77dh4fCuMTUV4waQ1ndpAaF_XXpvfZoQ93CCIaagj829GiqNQsi_tXKwXUEkSGmk5GLVsJ8YezZBjoSfflbwsAGRyW-hNKg0WNim_Iq_KYcoUkk3UVHhuZimuBINhMLuhEQMKDUmgYarbqjEB6AhYD96C3sRjtXIQkXFenAcYqegJkkRgk-wZEJX6LbVOUgY_eZjWsaB_6AOSehOEOwehbtXSkLE4-XBL6QhIOidax_4gwbENe_qzNVIvYI_1r3eupmrIOQAg",
+      "source_site": "unila.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -2826,7 +3226,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2836,7 +3236,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2846,7 +3246,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-05",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2856,7 +3256,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2866,7 +3266,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2875,7 +3275,7 @@
       "url": "https://ifpr.edu.br/",
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -2885,8 +3285,8 @@
       "url": "https://ifpr.edu.br/cascavel/pss/",
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-05",
-      "miss_count": 7,
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2896,7 +3296,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2906,7 +3306,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2915,8 +3315,8 @@
       "url": "https://ifpr.edu.br/foz-do-iguacu/pss-professor-substituto/professor-substituto-2024/",
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2926,7 +3326,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2936,7 +3336,27 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "b697c538dc7ef87a3fe1f7b38dc14952722b9ca5e5bbe7efa4a647997f820177": {
+      "title": "Concurso Público para Professor Efetivo do Magistério Superior na área de Linguística, Letras e Artes — Universidade Federal da Integração Latino-Americana",
+      "url": "/go/v1/AX3d_f_O-_VUax9RnAHNGfpxbzskIM4L29W8u3_viMluqr8MhwJRni2vrIWXtuudrxkrQgiwN8_0_BSecvvXE6rYgwh8n-vCufDCZxGxW7IiHD3f_vfpW-_RipMB7twQQkKPyyZBtbXjUrycsktEb5p3IRsbRjeQxdw17zoCndUjHdUo39EUJ8HKfgDlVYUDJzpRZGcDNQ-UjKn27yXinblvTbxuPsBx6eM0ThWV35_uS1vF5XVmag1kGR7mMTBAKYFe5YNJt9GALW5_22X-7_L4ptVM1BtQy8-H1K3Rr8llUxO0r_aUV9E7lJ8KclxXq2Q4OgInNhT_zxl-yOUKhdzFE6ncj5yQCLVNOMhAYgk",
+      "source_site": "unila.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "b6eb2c0ccd91eed69cb73aa06743debfc1044498e2ce35e3fd179b9ed15bda8b": {
+      "title": "09/02/2024, 18:26 | SEI/IFPR - 2847402 - Edital",
+      "url": "/go/v1/AbH8niIjGYldax9RnAFdbe4jY_EmID558__lDMd-gxLh1SO-WZnvof1uv8jZbCFHSub1xmLB0cmcL5vgP-ipz2obrm1fEsQM7HFjnsQlJzubuT8wcDX6wc15hh1dkCJL3ooPOvh4TZXFRyCPbGWK5Dv1i5vpVcO_uZnDAktrnsGhiVWvQdO2lX00PHHyavIv1XjGajKXOX78wrFvBW8DE3z7m9fNfblFla3qKP-G1x5s6E-PD3QfIPXaLtJ8DPpvBw_wInmjvBIukBZ1NVkdi6whBg",
+      "source_site": "ifpr.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2946,7 +3366,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2956,7 +3376,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2965,7 +3385,7 @@
       "url": "https://www5.unioeste.br/portalunioeste/pos/ppg-bcs/568-portal-pos/agronomia/editais-agronomia/43533-edital-abertura-de-inscricao-para-credenciamento-de-professor-colaborador",
       "source_site": "unioeste.br",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -2976,7 +3396,17 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "b92030746dc8551666e4afc5e9b5686026519b9a5464c09104ceecebe6142d1b": {
+      "title": "Contratação de Professor Temporário - Substituto e/ou Visitante — Universidade Federal da Integração Latino-Americana",
+      "url": "/go/v1/ASb6w8fYUac4ax9RnAG6_jeagRlsK4NpsY-KtCr9gPifCWqCPnG9Lx_IDThX4w_MLo3D_yPAIws33AKICfhO8OdeiyX-x5qefsA1oMwE9lKxlM-2DH8ANXaOA8yRvyDdPaqE4CTEU0so3B_0PQBIEj7d5gaao8XBmMMB8TRIjd2naB5vdSYt99eKuKYuOkivaDjFg5jmCCkt8n1qL9oac5ppuVDCMlJUdnpfG84bsyH56CLa7sf7DHSRgDKQUorE-MulidL-cxn6jbaUv2_93uDmshVJdPh6Dz5-5pi-tjxIHJxg9Qs",
+      "source_site": "unila.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2986,7 +3416,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2995,7 +3425,7 @@
       "url": "https://ifpr.edu.br/foz-do-iguacu/pss-professor-substituto/professor-substituto-2025/",
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -3006,7 +3436,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3016,7 +3446,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3026,7 +3456,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3036,7 +3466,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3046,7 +3476,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3056,7 +3486,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3066,7 +3496,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3076,7 +3506,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3086,7 +3516,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 14,
+      "miss_count": 15,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3096,7 +3526,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3106,7 +3536,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3116,7 +3546,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3126,7 +3556,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3136,7 +3566,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-11-21",
-      "miss_count": 19,
+      "miss_count": 20,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3146,7 +3576,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 14,
+      "miss_count": 15,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3156,7 +3586,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3166,7 +3596,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "genuine",
       "notified": true
     },
@@ -3176,7 +3606,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3186,7 +3616,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3195,7 +3625,7 @@
       "url": "https://tede.unioeste.br/bitstream/tede/3396/5/Valter_Leite2017.pdf",
       "source_site": "unioeste.br",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -3205,7 +3635,7 @@
       "url": "http://foz.unioeste.br/",
       "source_site": "unioeste.br",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -3216,7 +3646,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3226,7 +3656,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 14,
+      "miss_count": 15,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3236,7 +3666,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3246,7 +3676,17 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "c6cd7dc367887ffe6b4db16f53d333d618cf207f1562c85d2f497c004faa44d5": {
+      "title": "Processo Seletivo Simplificado para Professor Substituto – Campus Umuarama",
+      "url": "/go/v1/AbH8niIjGYldax9RnAFdbe4jY_EmID558__lDMd-kIjTYsXlbLFjGk_cKTFioi4zeAgOh5Z96caawdz_AkO9CpwwIDTE3dkB9gHkXH5Mdq-AS0ZHXuAg-SHDO4psDOKtkziUXqdBoSLPHEcCCjzeBYDuYxzNIjkk1HdlfzXgbwdJzg82w3cmnTzYAF2DZ5kvOqweCda924KRo_kJyFXQ0m_cj3UlUb_e5pDJax-QCg",
+      "source_site": "ifpr.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3256,7 +3696,17 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "c7f44ddcfacf67ce146caefc8816c2ea0bcb0c9478d12c3853c833202ec11b20": {
+      "title": "Edital nº 139/2021/PROGEPE - Concurso Público Magistério Superior - Professor Efetivo - áreas: Ciência Política e Sociologia; Serviço Social; Engenharia Civil de Infraestrutura | Portal de editais da UNILA",
+      "url": "/go/v1/AX3d_f_O-_VUax9RnAHNGfpxbzskIM4L29W8u3_vjKWTPhqXQi5_fVL9kODztXaZZEkg6-4q15Pme91acuZB56v74qZFbb5TES4X4uyr7-aOWbtCjmc30kmjEdv9ittsmprwq6692iu3uNFhBOEvTqC499O6f-eUwhxyWpxr7bBZOaeHL_90Q2lcUCvGrWBkIRrTVd2MCwcxX5OeXsZx-8xlHQoN",
+      "source_site": "unila.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3266,7 +3716,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3276,7 +3726,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-11-21",
-      "miss_count": 19,
+      "miss_count": 20,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3286,7 +3736,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3296,7 +3746,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3306,7 +3756,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3316,7 +3766,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3326,7 +3776,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3336,7 +3786,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3346,7 +3796,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 14,
+      "miss_count": 15,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3356,7 +3806,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 14,
+      "miss_count": 15,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3366,7 +3816,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3376,7 +3826,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3386,7 +3836,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3396,7 +3846,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3406,7 +3856,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3416,7 +3866,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3426,7 +3876,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3436,7 +3886,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3445,7 +3895,27 @@
       "url": "https://ifpr.edu.br/foz-do-iguacu/ifpr-foz-abre-inscricoes-para-processo-seletivo-para-professor-substituto-na-area-de-sociologia/",
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "d0ca1b5992b0fa68b5080c30a7e6490c5206c0d09c4a9388d349bd4556a69b36": {
+      "title": "Processo seletivo simplificado para contratação de professores substitutos – Campus Curitiba",
+      "url": "/go/v1/AbH8niIjGYldax9RnAFdbe4jY_EmID558__lDMd-iw0RkRrhBBI6Q3Rvr3fQ2l44UmvoKPq9GpTWy92gp11qihmp_8eXy_b85I4mQDwtllfs6F_7-N1oZUN5jnkJBTeP-UH8TGQUsgGa4GvfTiCHg6wyP76T1P-toXxzp-sux2nB5vu2iw1Yv3AaWp077T6vrYJrXusY8efc4DRD61AM",
+      "source_site": "ifpr.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "d10c410ccdd3dc563bb210c7743b05fcb70f1937ae30882830f8f87d7d8003ca": {
+      "title": "O IFPR – Campus Foz do Iguaçu",
+      "url": "/go/v1/AU0NY_waOOMwax9RnAE8Pva0Uh4HjBAT_mSUoPZUjUkngnwVuUX_uZkPMsCAcWrntEOeLyt7qIFasvwyfWmAzRFJf4ptrbJQoX1JgaBTocAOOElMIVDOUcVwevWgiKnqdVPl6GuTyruZuk_v_2A8-HVyFz9evXghZWfMFDy69Neht69SiQNQx6_XdkkINxV3OzcCphxAt_OTDGo4NTuFAQ9DBQ",
+      "source_site": "ifpr.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -3456,7 +3926,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3466,7 +3936,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3476,7 +3946,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3486,7 +3956,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 14,
+      "miss_count": 15,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3496,7 +3966,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3506,7 +3976,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3515,7 +3985,7 @@
       "url": "https://ifpr.edu.br/foz-do-iguacu/wp-content/uploads/sites/12/2026/04/SEI_4178036_Edital_76.pdf",
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -3526,7 +3996,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3536,7 +4006,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3546,7 +4016,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3556,7 +4026,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3566,7 +4036,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3576,7 +4046,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3586,7 +4056,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3596,7 +4066,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3606,7 +4076,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 14,
+      "miss_count": 15,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3616,7 +4086,17 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "dc9096df55d36bc62e05aebd5d099c87842c1f5c4bc25617e0002582874167b4": {
+      "title": "CONVOCADOS PARA ENTREVISTA – Campus Foz do Iguaçu",
+      "url": "/go/v1/AU0NY_waOOMwax9RnAE8Pva0Uh4HjBAT_mSUoPZUi1vdFOvabpT5ueVMrn6mYyxb1UoAJ3Wrh9rE5C_MCyMSzpb8ZfXIAvvS6icWtsqiTkN3kuQ2GcB3aYATpYNqpObxi1qG_9HDvpKUXgui61Z0othhwG0B0J5ksnlo3w6p2CvvZejenHVxcjBokcZy4lVLZ_cJ6AyTTltSrCDaezfX3zGKLm_5Dg",
+      "source_site": "ifpr.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3626,7 +4106,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3636,7 +4116,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3646,7 +4126,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 14,
+      "miss_count": 15,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3655,8 +4135,8 @@
       "url": "https://www.unioeste.br/portal/cogeps/concursos/docentes/52933-34-concurso-publico-para-docentes",
       "source_site": "unioeste.br",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3665,7 +4145,17 @@
       "url": "https://sig.unila.edu.br/public/jsp/processos/documento_visualizacao.jsf?idDoc=1215965",
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "deffc0580a7251111bc5ec3d0428eefec41becb13d756438628c864e9855fe6c": {
+      "title": "Processos Seletivos - IFPR - Campus Cascavel",
+      "url": "/go/v1/AbH8niIjGYldax9RnAFdbe4jY_EmID558__lDMd-iW4v_a3kYb02rUaDjJWKt9UuRIe4cwVk_pSV7SzF8MjHXKof8UX4AK4vB6GVUSqoLWEQZJHfSTHpPvbkvDs3DaHu5e2c4tduRQthjK_UlEFYKDD-K4OJqbWuK55oXRgOJWuaRf9mOiytgNBQS3Nj0jo5UqK_CQ",
+      "source_site": "ifpr.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -3675,8 +4165,8 @@
       "url": "https://ifpr.edu.br/cascavel/pss-4/",
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3686,7 +4176,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 14,
+      "miss_count": 15,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3696,7 +4186,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3706,7 +4196,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3716,7 +4206,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3726,7 +4216,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3736,7 +4226,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3746,7 +4236,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3756,7 +4246,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3766,7 +4256,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3776,7 +4266,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3786,7 +4276,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3796,7 +4286,17 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "e5582b011e0393037dd69c57d9cc06b97de42442cb48578406af7490254b2a96": {
+      "title": "Processo Seletivo Simplificado Para Professor Substituto na Área de Serviço Social — Universidade Federal da Integração Latino-Americana",
+      "url": "/go/v1/ASb6w8fYUac4ax9RnAG6_jeagRlsK4NpsY-KtCr9i_hFkhbzBdZyDwiB8y0kWKy_v27AQQLPFaQiOG5mPH7SaL2tO4GinmFCPN1brLZ2H9Ob8sd6XYm1gl3lB48PIwUt527K40jYyjK7JzqaNVgNH37d-T8aoCDjabhMZ3xUASzTtDuXUtWRJi0jE-mdJpOm3qlmyE_m6CTWixZ_nbID3h7jq7In21Cwiqy0WmhkHhxRLvI8Vpb6wnlEiioHx7BwAuyNO8NwxHbm3EgHYZQbetm0q3Lwu56NYx2i3GqO2MPn1uTBoo23HuQjPo8Vs6WO5OIrxsPwbGjQx4dJlfniAA",
+      "source_site": "unila.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3806,7 +4306,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-04",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3816,7 +4316,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3826,6 +4326,16 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-12",
+      "miss_count": 1,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "e71b1f7c38d2ef83f5c5584bfeb3c5a0b082ae88ffd9629782bcb9920cb5b4c6": {
+      "title": "Processo seletivo simplificado para contratação de professor substituto – ADMINISTRAÇÃO – Campus Assis Chateaubriand",
+      "url": "/go/v1/AbH8niIjGYldax9RnAFdbe4jY_EmID558__lDMd-kboh1jOl55bTTpGddtczVT_okHOEU9NJKEgwRh1Zfc9-kjjTRszYT8vhvTgjISQVBBYnlTvpgE0qH9S7EOLH2DSHnwyE6KSw7dMyh_XeOWFkPNNOMp_cokSUVIzuheckcUIUKnq5Yv8GJUlYR5qJW1HpKjS-N3j-nkgctNKqKGFyaUOSoU7vnoMsP7XwMBc0CxcPYgEOBT4EV3PXqJRxCe6cfhKgeNzrHJprtjmJ12r9Ft0R0sf7LqLCCsS4vzoW_htwcNJB8SvRKpJqtwy4inoFl1sC",
+      "source_site": "ifpr.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -3835,7 +4345,7 @@
       "url": "https://atos.unila.edu.br/atos/portaria-n-ordm-297-2026-gr-22392.pdf",
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -3846,7 +4356,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3855,7 +4365,7 @@
       "url": "https://atos.unila.edu.br/atos/instrucao-normativa-n-ordm-2-2023-progepe-11157",
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -3866,7 +4376,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-28",
       "last_seen": "2026-11-30",
-      "miss_count": 11,
+      "miss_count": 12,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3876,7 +4386,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3886,7 +4396,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 14,
+      "miss_count": 15,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3896,7 +4406,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3906,7 +4416,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3916,7 +4426,17 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "ebd20cc902e4dde9f453e6b72edd062b2f1df673001c8d68036d3e81b4aac491": {
+      "title": "Concursos públicos - Portal de editais da UNILA |",
+      "url": "/go/v1/AX3d_f_O-_VUax9RnAHNGfpxbzskIM4L29W8u3_viS_Mjh-oR2EeTmmhTx68G7OX4Cad_QBECTxYh7tJdhCS-ME8iOpQtMnmX3o0euH18rGYl5Sm0Wz-lzQQMF1je-6fUNmHXt4LR3cqaJtbTUxYJVerPk36COoKMqR2nvi1afomT75Z078dxXuk-13UtXrnQ6F1uLbingXpnCl4ax2lCoZr2Ob2i_vh6609-8IwrWZF2syNPlo4-qsNd6LjdlERlVChFohzAg",
+      "source_site": "unila.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3926,7 +4446,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3936,6 +4456,16 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-29",
       "last_seen": "2026-12-12",
+      "miss_count": 1,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "eda38ee5f14aea0e3b2859a179ddce984c1661929c47fd7ad759afb1750bf06c": {
+      "title": "Processo Seletivo Simplificado para Professor Substituto na área de Matemática — Universidade Federal da Integração Latino-Americana",
+      "url": "/go/v1/ASb6w8fYUac4ax9RnAG6_jeagRlsK4NpsY-KtCr9hqJxBOSdUrBpLe_PiH3MWvVxwOoZY3T5F_-WeEZah9PzCER_60hXrYs-FxzKQjLhZ8MmpUe7Ark7_XSwB3OZwwjrFSqFfoYmcgrTFyuYW9UdYkHiQ0vA5jq_Xe1UTCElF2UnaNrhb7Z-lFn4Z4xkaTij5IK4tWEmlcfr_cxmRvbR_hveOyZeHjrUZrunZzAhwTtu6Em69vWDM9HKpJK7iaAR_-vNd0s600brrOHSnmUBX0YFyI99Mg81AwUWTBPSMv8c4FGvgP1r02r1Xu3PdvfdtzJOCxIEBCHOoaUH",
+      "source_site": "unila.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -3946,7 +4476,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3956,7 +4486,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3966,7 +4496,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3976,7 +4506,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3985,7 +4515,7 @@
       "url": "https://ifpr.edu.br/trabalhe-no-ifpr/concursos-publicos/",
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -3996,7 +4526,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4005,7 +4535,7 @@
       "url": "https://ifpr.edu.br/foz-do-iguacu/wp-content/uploads/sites/12/2025/09/edital-120.pdf",
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -4015,7 +4545,7 @@
       "url": "https://ifpr.edu.br/foz-do-iguacu/tag/professor-substituto/",
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -4025,7 +4555,7 @@
       "url": "https://ifpr.edu.br/foz-do-iguacu/pss-professor-substituto/professor-substituto-2026/",
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -4036,7 +4566,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4046,7 +4576,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4056,7 +4586,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4065,8 +4595,8 @@
       "url": "https://ifpr.edu.br/trabalhe-no-ifpr/processo-seletivo-simplificado/",
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4076,7 +4606,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4085,8 +4615,8 @@
       "url": "https://ifpr.edu.br/assis-chateaubriand/menu-institucional/gt-pessoas/editais/concursos/editais-de-concurso-2025/edital-110-2025-administracao-processo-seletivo-simplificado/",
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4096,7 +4626,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4105,7 +4635,7 @@
       "url": "https://ifpr.edu.br/foz-do-iguacu/wp-content/uploads/sites/12/2025/06/SEI_3640152_Edital_87.pdf",
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -4116,7 +4646,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4126,7 +4656,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4136,7 +4666,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4146,7 +4676,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-11-21",
-      "miss_count": 19,
+      "miss_count": 20,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4156,7 +4686,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4165,7 +4695,7 @@
       "url": "https://www.unioeste.br/portal/central-de-noticias/58742-cientista-da-unioeste-eric-gustavo-cardin",
       "source_site": "unioeste.br",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -4175,7 +4705,7 @@
       "url": "https://www.unioeste.br/portal/cogeps/concursos/docentes",
       "source_site": "unioeste.br",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -4185,7 +4715,7 @@
       "url": "https://atos.unila.edu.br/atos/instrucao-normativa-n-ordm-2-2024-progepe-15231",
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
@@ -4196,7 +4726,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4206,7 +4736,17 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 14,
+      "miss_count": 15,
+      "verdict": "false_positive",
+      "notified": false
+    },
+    "fd9a389b91e74112ff5b9aa039702ee78ef92dfd100aba28ec98f5f9a3cc6985": {
+      "title": "Concursos Públicos — Universidade Federal da Integração Latino-Americana",
+      "url": "/go/v1/ASb6w8fYUac4ax9RnAG6_jeagRlsK4NpsY-KtCr9hVhcL48ZFZ8WsPI8DuK6Ss7AmyOJfsOdn1jJFiI6CD8NHCn8z_bFroIhM8zreC2p6Svk5Db5wVE55zA2KoU2n3uXKnB-iIQtuc3zKunFvvvGLmwJnyIa5PCsIr5SUkISvyg0uQPicxMD4aC_pUFu2xI5O7S0O6xf6Qc",
+      "source_site": "unila.edu.br",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "miss_count": 0,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4216,7 +4756,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4226,7 +4766,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30",
-      "miss_count": 11,
+      "miss_count": 12,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4236,7 +4776,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4246,7 +4786,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 2,
+      "miss_count": 3,
       "verdict": "false_positive",
       "notified": false
     }
