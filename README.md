@@ -9,6 +9,5 @@ As buscas ficam em [`config/queries.yaml`](config/queries.yaml).
 ## Oportunidades abertas
 
 <!-- OPPORTUNITIES:START -->
-- [Processo Seletivo Simplificado - Professor (a) Substituto ...](https://portal.unila.edu.br/concursos/informes-concursos/processo-seletivo-simplificado-professor-a-substituto-area-ciencia-da-computacao-subarea-metodologia-e-tecnicas-da-computacao-1) - unila.edu.br, visto desde 2026-12-12
-- [Edital de Abertura de PSS Professor Substituto - Área/Subárea: Ciência da Computação/Metodologia e Técnicas da Computação | Portal de editais da UNILA](/go/v1/AdC4yL9yCDatax4DZAEL8Pg0PapV409-9BDRhkkpjoGg_R3ir3urK6cuCGCkn8gaqtTK2wC8POGC3qGflLjXPJRtg675yvSf8dTBac3AIBOrybMLKofKAIAlcXYmH0FjGBjkwehq8FdPUNSvWm6xCmz9erJ4r0yitcyvmH0wOQUDep85UV3ZezIzwkBFVDuslbCZENxBjKGjJpib19ha0r5wSyEE) - unila.edu.br, visto desde 2026-12-12
+- [Edital de Abertura de PSS Professor Substituto - Área/Subárea: Ciência da Computação/Metodologia e Técnicas da Computação | Portal de editais da UNILA](/go/v1/ATWXGwhuj67WayIZaAG_ra20hmLHOgBVy6vFa3RBiyhrr2SOTKQBgJssgsjc0lJ2M7AGXrR8sviztqxkZ2O3nusM7-9RY0f5Ci4r_wihh-YBVTiriYtBmYNP46D_ZKb6pQMMLZ8fMANNrbmnWbkGjZ2c0xcLMMTHS00903Hy6BlMFWZYvtXWA1hiYZCTcda7iXu5KaLM1jj-4_sbax9yQKFgAXkH) - unila.edu.br, visto desde 2026-12-16
 <!-- OPPORTUNITIES:END -->
