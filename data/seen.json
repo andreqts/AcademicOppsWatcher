@@ -6,7 +6,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -16,7 +16,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -26,7 +26,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -36,7 +36,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -46,7 +46,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "genuine",
       "notified": true
     },
@@ -56,7 +56,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -66,7 +66,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -76,7 +76,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -86,7 +86,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-24",
-      "miss_count": 24,
+      "miss_count": 25,
       "verdict": "false_positive",
       "notified": false
     },
@@ -96,7 +96,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -106,7 +106,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -116,7 +116,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -126,7 +126,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -136,7 +136,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 22,
+      "miss_count": 23,
       "verdict": "false_positive",
       "notified": false
     },
@@ -146,7 +146,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -156,7 +156,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -166,7 +166,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -176,7 +176,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -186,7 +186,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-29",
       "last_seen": "2026-11-29",
-      "miss_count": 20,
+      "miss_count": 21,
       "verdict": "false_positive",
       "notified": false
     },
@@ -196,7 +196,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -206,7 +206,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -216,7 +216,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -226,7 +226,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -236,7 +236,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-29",
       "last_seen": "2026-11-30",
-      "miss_count": 19,
+      "miss_count": 20,
       "verdict": "false_positive",
       "notified": false
     },
@@ -246,7 +246,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -256,7 +256,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -266,7 +266,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "genuine",
       "notified": true
     },
@@ -276,7 +276,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -286,7 +286,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -296,7 +296,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -306,7 +306,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -316,7 +316,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -326,7 +326,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -336,7 +336,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -346,7 +346,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -356,7 +356,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -366,7 +366,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -376,7 +376,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 22,
+      "miss_count": 23,
       "verdict": "false_positive",
       "notified": false
     },
@@ -386,7 +386,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -396,7 +396,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -406,7 +406,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -416,7 +416,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -426,7 +426,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -436,7 +436,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -446,7 +446,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -456,7 +456,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 22,
+      "miss_count": 23,
       "verdict": "false_positive",
       "notified": false
     },
@@ -466,7 +466,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -476,7 +476,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -486,7 +486,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -496,7 +496,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 22,
+      "miss_count": 23,
       "verdict": "false_positive",
       "notified": false
     },
@@ -506,7 +506,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -516,7 +516,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -526,7 +526,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -536,7 +536,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-06",
-      "miss_count": 14,
+      "miss_count": 15,
       "verdict": "false_positive",
       "notified": false
     },
@@ -546,7 +546,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -556,7 +556,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -566,7 +566,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -576,7 +576,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -586,7 +586,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -596,7 +596,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -606,7 +606,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -616,7 +616,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -626,7 +626,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -636,7 +636,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -646,7 +646,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -656,7 +656,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 22,
+      "miss_count": 23,
       "verdict": "false_positive",
       "notified": false
     },
@@ -666,7 +666,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -676,7 +676,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -686,7 +686,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -696,7 +696,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -706,7 +706,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -716,7 +716,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-11-21",
-      "miss_count": 27,
+      "miss_count": 28,
       "verdict": "false_positive",
       "notified": false
     },
@@ -726,7 +726,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -736,7 +736,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -746,7 +746,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -756,7 +756,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -766,7 +766,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-11-21",
-      "miss_count": 27,
+      "miss_count": 28,
       "verdict": "false_positive",
       "notified": false
     },
@@ -776,7 +776,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -786,7 +786,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -796,7 +796,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -806,7 +806,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -816,7 +816,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -826,7 +826,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -836,7 +836,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -846,7 +846,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -856,7 +856,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -866,7 +866,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -876,7 +876,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -886,7 +886,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -896,7 +896,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -906,7 +906,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -916,7 +916,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -926,7 +926,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -936,7 +936,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -946,7 +946,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -956,7 +956,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -966,7 +966,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -976,7 +976,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -986,7 +986,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -996,7 +996,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1006,7 +1006,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1016,7 +1016,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-30",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1026,7 +1026,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1036,7 +1036,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-29",
       "last_seen": "2026-11-29",
-      "miss_count": 20,
+      "miss_count": 21,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1046,7 +1046,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1056,7 +1056,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1066,7 +1066,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 22,
+      "miss_count": 23,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1076,7 +1076,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1086,7 +1086,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1096,7 +1096,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1106,7 +1106,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1116,7 +1116,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1126,7 +1126,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1136,7 +1136,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1146,7 +1146,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 22,
+      "miss_count": 23,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1156,7 +1156,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1166,7 +1166,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1176,7 +1176,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1186,7 +1186,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1196,7 +1196,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1206,7 +1206,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1216,7 +1216,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1226,7 +1226,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1236,7 +1236,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1246,7 +1246,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1256,7 +1256,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 22,
+      "miss_count": 23,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1266,7 +1266,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1276,7 +1276,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1286,7 +1286,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1296,7 +1296,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1306,7 +1306,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1316,7 +1316,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1326,7 +1326,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1336,7 +1336,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1346,7 +1346,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1356,7 +1356,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1366,7 +1366,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1376,7 +1376,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1386,7 +1386,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1396,7 +1396,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1406,7 +1406,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-11-21",
-      "miss_count": 27,
+      "miss_count": 28,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1416,7 +1416,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-29",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1426,7 +1426,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1436,7 +1436,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1446,7 +1446,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1456,7 +1456,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1466,7 +1466,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1476,7 +1476,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1486,7 +1486,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1496,7 +1496,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-11-29",
-      "miss_count": 20,
+      "miss_count": 21,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1506,7 +1506,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1516,7 +1516,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1526,7 +1526,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1536,7 +1536,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1546,7 +1546,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1556,7 +1556,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1566,7 +1566,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1576,7 +1576,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1586,7 +1586,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1596,7 +1596,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1606,7 +1606,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1616,7 +1616,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1626,7 +1626,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1636,7 +1636,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1646,7 +1646,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1656,7 +1656,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1666,7 +1666,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1676,7 +1676,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1686,7 +1686,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1696,7 +1696,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1706,7 +1706,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1716,7 +1716,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1726,7 +1726,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1736,7 +1736,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1746,7 +1746,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1756,7 +1756,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1766,7 +1766,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1776,7 +1776,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1786,7 +1786,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1796,7 +1796,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1806,7 +1806,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1816,7 +1816,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1826,7 +1826,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1836,7 +1836,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 22,
+      "miss_count": 23,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1846,7 +1846,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1856,7 +1856,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1866,7 +1866,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1876,7 +1876,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1886,7 +1886,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1896,7 +1896,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1906,7 +1906,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1916,7 +1916,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1926,7 +1926,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1936,7 +1936,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1946,7 +1946,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1956,7 +1956,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1966,7 +1966,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1976,7 +1976,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1986,7 +1986,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -1996,7 +1996,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2006,7 +2006,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 22,
+      "miss_count": 23,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2016,7 +2016,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2026,7 +2026,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2036,7 +2036,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2046,7 +2046,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2056,7 +2056,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2066,7 +2066,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2076,7 +2076,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2086,7 +2086,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2096,7 +2096,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2106,7 +2106,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2116,7 +2116,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2126,7 +2126,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2136,7 +2136,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2146,7 +2146,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2156,7 +2156,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2166,7 +2166,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2176,7 +2176,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2186,7 +2186,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2196,7 +2196,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2206,7 +2206,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2216,7 +2216,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2226,7 +2226,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2236,7 +2236,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-30",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2246,7 +2246,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2256,7 +2256,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2266,7 +2266,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 22,
+      "miss_count": 23,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2276,7 +2276,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 22,
+      "miss_count": 23,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2286,7 +2286,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2296,7 +2296,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2306,7 +2306,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2316,7 +2316,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2326,7 +2326,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2336,7 +2336,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2346,7 +2346,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2356,7 +2356,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2366,7 +2366,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2376,7 +2376,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2386,7 +2386,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2396,7 +2396,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2406,7 +2406,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2416,7 +2416,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2426,7 +2426,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2436,7 +2436,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2446,7 +2446,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2456,7 +2456,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 22,
+      "miss_count": 23,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2466,7 +2466,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2476,7 +2476,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2486,7 +2486,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "genuine",
       "notified": true
     },
@@ -2496,7 +2496,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2506,7 +2506,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2516,7 +2516,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2526,7 +2526,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2536,7 +2536,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2546,7 +2546,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2556,7 +2556,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2566,7 +2566,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2576,7 +2576,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2586,7 +2586,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2596,7 +2596,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2606,7 +2606,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2616,7 +2616,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2626,7 +2626,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2636,7 +2636,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2646,7 +2646,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2656,7 +2656,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-29",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2666,7 +2666,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2676,7 +2676,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2686,7 +2686,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-24",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2696,7 +2696,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2706,7 +2706,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2716,7 +2716,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-24",
-      "miss_count": 24,
+      "miss_count": 25,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2726,7 +2726,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2736,7 +2736,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2746,7 +2746,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2756,7 +2756,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2766,7 +2766,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2776,7 +2776,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2786,7 +2786,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-28",
       "last_seen": "2026-11-28",
-      "miss_count": 21,
+      "miss_count": 22,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2796,7 +2796,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2806,7 +2806,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2816,7 +2816,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2826,7 +2826,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2836,7 +2836,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2846,7 +2846,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2856,7 +2856,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2866,7 +2866,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2876,7 +2876,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2886,7 +2886,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 22,
+      "miss_count": 23,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2896,7 +2896,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 22,
+      "miss_count": 23,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2906,7 +2906,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2916,7 +2916,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2926,7 +2926,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2936,7 +2936,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2946,7 +2946,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2956,7 +2956,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2966,7 +2966,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2976,7 +2976,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2986,7 +2986,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -2996,7 +2996,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3006,7 +3006,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3016,7 +3016,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3026,7 +3026,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3036,7 +3036,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3046,7 +3046,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3056,7 +3056,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3066,7 +3066,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3076,7 +3076,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3086,7 +3086,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3096,7 +3096,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3106,7 +3106,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3116,7 +3116,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3126,7 +3126,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3136,7 +3136,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
-      "miss_count": 18,
+      "miss_count": 19,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3146,7 +3146,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-11-29",
-      "miss_count": 20,
+      "miss_count": 21,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3156,7 +3156,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "genuine",
       "notified": true
     },
@@ -3166,7 +3166,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3176,7 +3176,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3186,7 +3186,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3196,7 +3196,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3206,7 +3206,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3216,7 +3216,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3226,7 +3226,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3236,7 +3236,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3246,7 +3246,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3256,7 +3256,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 22,
+      "miss_count": 23,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3266,7 +3266,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3276,7 +3276,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3286,7 +3286,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3296,7 +3296,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3306,7 +3306,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3316,7 +3316,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3326,7 +3326,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3336,7 +3336,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3346,7 +3346,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3356,7 +3356,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3366,7 +3366,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3376,7 +3376,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3386,7 +3386,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3396,7 +3396,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3406,7 +3406,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3416,7 +3416,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3426,7 +3426,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3436,7 +3436,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3446,7 +3446,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3456,7 +3456,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3466,7 +3466,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3476,7 +3476,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3486,7 +3486,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3496,7 +3496,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3506,7 +3506,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3516,7 +3516,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3526,7 +3526,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3536,7 +3536,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 22,
+      "miss_count": 23,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3546,7 +3546,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3556,7 +3556,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3566,7 +3566,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3576,7 +3576,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3586,7 +3586,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3596,7 +3596,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3606,7 +3606,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3616,7 +3616,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-24",
-      "miss_count": 24,
+      "miss_count": 25,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3626,7 +3626,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3636,7 +3636,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3646,7 +3646,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 22,
+      "miss_count": 23,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3656,7 +3656,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3666,7 +3666,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3676,7 +3676,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3686,7 +3686,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3696,7 +3696,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3706,7 +3706,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3716,7 +3716,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3726,7 +3726,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3736,7 +3736,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3746,7 +3746,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3756,7 +3756,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3766,7 +3766,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3776,7 +3776,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3786,7 +3786,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3796,7 +3796,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3806,7 +3806,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3816,7 +3816,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3826,7 +3826,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3836,7 +3836,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3846,7 +3846,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3856,7 +3856,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3866,7 +3866,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3876,7 +3876,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3886,7 +3886,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3896,7 +3896,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3906,7 +3906,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3916,7 +3916,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3926,7 +3926,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3936,7 +3936,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3946,7 +3946,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3956,7 +3956,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3966,7 +3966,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3976,7 +3976,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3986,7 +3986,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -3996,7 +3996,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4006,7 +4006,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4016,7 +4016,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4026,7 +4026,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4036,7 +4036,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 22,
+      "miss_count": 23,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4046,7 +4046,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4056,7 +4056,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4066,7 +4066,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4076,7 +4076,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4086,7 +4086,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 22,
+      "miss_count": 23,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4096,7 +4096,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4106,7 +4106,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4116,7 +4116,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4126,7 +4126,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4136,7 +4136,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4146,7 +4146,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 22,
+      "miss_count": 23,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4156,7 +4156,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4166,7 +4166,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4176,7 +4176,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4186,7 +4186,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4196,7 +4196,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4206,7 +4206,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4216,7 +4216,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4226,7 +4226,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4236,7 +4236,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4246,7 +4246,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4256,7 +4256,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4266,7 +4266,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4276,7 +4276,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4286,7 +4286,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4296,7 +4296,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 22,
+      "miss_count": 23,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4306,7 +4306,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4316,7 +4316,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4326,7 +4326,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-11-29",
-      "miss_count": 20,
+      "miss_count": 21,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4336,7 +4336,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4346,7 +4346,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4356,7 +4356,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4366,7 +4366,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4376,7 +4376,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-29",
       "last_seen": "2026-12-02",
-      "miss_count": 18,
+      "miss_count": 19,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4386,7 +4386,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4396,7 +4396,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4406,7 +4406,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4416,7 +4416,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-30",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4426,7 +4426,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4436,7 +4436,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 22,
+      "miss_count": 23,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4446,7 +4446,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4456,7 +4456,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4466,7 +4466,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4476,7 +4476,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4486,7 +4486,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4496,7 +4496,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4506,7 +4506,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4516,7 +4516,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4526,7 +4526,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4536,7 +4536,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4546,7 +4546,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4556,7 +4556,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4566,7 +4566,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4576,7 +4576,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4586,7 +4586,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4596,7 +4596,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4606,7 +4606,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4616,7 +4616,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4626,7 +4626,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4636,7 +4636,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4646,7 +4646,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4656,7 +4656,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4666,7 +4666,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
-      "miss_count": 18,
+      "miss_count": 19,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4676,7 +4676,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4686,7 +4686,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4696,7 +4696,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "genuine",
       "notified": true
     },
@@ -4706,7 +4706,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4716,7 +4716,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4726,7 +4726,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-24",
-      "miss_count": 24,
+      "miss_count": 25,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4736,7 +4736,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4746,7 +4746,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 22,
+      "miss_count": 23,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4756,7 +4756,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4766,7 +4766,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4776,7 +4776,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
-      "miss_count": 18,
+      "miss_count": 19,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4786,7 +4786,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4796,7 +4796,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4806,7 +4806,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4816,7 +4816,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4826,7 +4826,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4836,7 +4836,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4846,7 +4846,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4856,7 +4856,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4866,7 +4866,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4876,7 +4876,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4886,7 +4886,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4896,7 +4896,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4906,7 +4906,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4916,7 +4916,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4926,7 +4926,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-29",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4936,7 +4936,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4946,7 +4946,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4956,7 +4956,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4966,7 +4966,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4976,7 +4976,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4986,7 +4986,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -4996,7 +4996,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5006,7 +5006,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5016,7 +5016,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5026,7 +5026,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5036,7 +5036,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5046,7 +5046,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "genuine",
       "notified": true
     },
@@ -5056,7 +5056,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5066,7 +5066,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5076,7 +5076,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5086,7 +5086,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5096,7 +5096,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-02",
-      "miss_count": 18,
+      "miss_count": 19,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5106,7 +5106,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5116,7 +5116,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5126,7 +5126,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5136,7 +5136,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5146,7 +5146,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5156,7 +5156,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5166,7 +5166,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5176,7 +5176,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5186,7 +5186,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5196,7 +5196,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5206,7 +5206,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5216,7 +5216,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5226,7 +5226,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5236,7 +5236,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5246,7 +5246,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5256,7 +5256,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5266,7 +5266,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5276,7 +5276,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 22,
+      "miss_count": 23,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5286,7 +5286,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5296,7 +5296,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5306,7 +5306,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5316,7 +5316,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5326,7 +5326,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 22,
+      "miss_count": 23,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5336,7 +5336,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5346,7 +5346,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5356,7 +5356,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5366,7 +5366,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5376,7 +5376,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5386,7 +5386,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5396,7 +5396,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5406,7 +5406,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5416,7 +5416,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5426,7 +5426,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5436,7 +5436,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5446,7 +5446,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5456,7 +5456,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5466,7 +5466,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5476,7 +5476,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5486,7 +5486,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5496,7 +5496,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5506,7 +5506,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5516,7 +5516,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5526,7 +5526,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5536,7 +5536,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5546,7 +5546,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5556,7 +5556,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5566,7 +5566,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5576,7 +5576,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5586,7 +5586,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5596,7 +5596,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-28",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5606,7 +5606,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5616,7 +5616,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5626,7 +5626,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5636,7 +5636,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5646,7 +5646,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5656,7 +5656,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5666,7 +5666,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5676,7 +5676,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5686,7 +5686,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5696,7 +5696,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5706,7 +5706,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5716,7 +5716,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5726,7 +5726,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5736,7 +5736,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5746,7 +5746,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5756,7 +5756,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5766,7 +5766,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5776,7 +5776,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5786,7 +5786,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5796,7 +5796,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5806,7 +5806,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5816,7 +5816,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "genuine",
       "notified": true
     },
@@ -5826,7 +5826,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5836,7 +5836,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5846,7 +5846,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5856,7 +5856,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5866,7 +5866,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5876,7 +5876,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5886,7 +5886,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5896,7 +5896,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5906,7 +5906,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5916,7 +5916,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5926,7 +5926,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5936,7 +5936,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5946,7 +5946,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5956,7 +5956,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5966,7 +5966,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5976,7 +5976,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5986,7 +5986,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 22,
+      "miss_count": 23,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5996,7 +5996,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6006,7 +6006,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6016,7 +6016,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6026,7 +6026,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6036,7 +6036,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-11-21",
-      "miss_count": 27,
+      "miss_count": 28,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6046,7 +6046,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 22,
+      "miss_count": 23,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6056,7 +6056,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6066,7 +6066,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6076,7 +6076,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "genuine",
       "notified": true
     },
@@ -6086,7 +6086,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6096,7 +6096,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6106,7 +6106,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6116,7 +6116,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6126,7 +6126,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6136,7 +6136,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 22,
+      "miss_count": 23,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6146,7 +6146,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6156,7 +6156,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6166,7 +6166,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6176,7 +6176,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6186,7 +6186,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6196,7 +6196,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6206,7 +6206,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6216,7 +6216,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6226,7 +6226,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6236,7 +6236,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6246,7 +6246,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-11-21",
-      "miss_count": 27,
+      "miss_count": 28,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6256,7 +6256,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6266,7 +6266,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6276,7 +6276,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6286,7 +6286,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6296,7 +6296,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6306,7 +6306,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6316,7 +6316,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6326,7 +6326,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6336,7 +6336,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6346,7 +6346,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 22,
+      "miss_count": 23,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6356,7 +6356,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6366,7 +6366,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6376,7 +6376,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6386,7 +6386,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 22,
+      "miss_count": 23,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6396,7 +6396,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6406,7 +6406,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6416,7 +6416,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6426,7 +6426,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6436,7 +6436,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6446,7 +6446,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6456,7 +6456,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6466,7 +6466,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6476,7 +6476,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6486,7 +6486,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6496,7 +6496,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6506,7 +6506,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6516,7 +6516,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6526,7 +6526,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6536,7 +6536,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6546,7 +6546,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6556,7 +6556,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6566,7 +6566,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6576,7 +6576,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6586,7 +6586,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6596,7 +6596,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6606,7 +6606,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6616,7 +6616,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 22,
+      "miss_count": 23,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6626,7 +6626,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6636,7 +6636,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6646,7 +6646,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-24",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6656,7 +6656,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6666,7 +6666,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6676,7 +6676,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6686,7 +6686,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6696,7 +6696,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6706,7 +6706,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6716,7 +6716,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6726,7 +6726,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6736,7 +6736,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6746,7 +6746,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6756,7 +6756,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6766,7 +6766,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6776,7 +6776,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6786,7 +6786,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6796,7 +6796,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6806,7 +6806,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6816,7 +6816,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 22,
+      "miss_count": 23,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6826,7 +6826,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6836,7 +6836,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6846,7 +6846,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6856,7 +6856,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6866,7 +6866,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6876,7 +6876,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 22,
+      "miss_count": 23,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6886,7 +6886,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6896,7 +6896,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-29",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6906,7 +6906,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6916,7 +6916,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6926,7 +6926,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6936,7 +6936,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6946,7 +6946,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6956,7 +6956,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-24",
       "last_seen": "2026-12-16",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6966,7 +6966,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 22,
+      "miss_count": 23,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6976,7 +6976,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6986,7 +6986,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -6996,7 +6996,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7006,7 +7006,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7016,7 +7016,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7026,7 +7026,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7036,7 +7036,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7046,7 +7046,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7056,7 +7056,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7066,7 +7066,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7076,7 +7076,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7086,7 +7086,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7096,7 +7096,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7106,7 +7106,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7116,7 +7116,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7126,7 +7126,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7136,7 +7136,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7146,7 +7146,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7156,7 +7156,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7166,7 +7166,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-04",
-      "miss_count": 16,
+      "miss_count": 17,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7176,7 +7176,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7186,7 +7186,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7196,7 +7196,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7206,7 +7206,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7216,7 +7216,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-16",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7226,7 +7226,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7236,7 +7236,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7246,7 +7246,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7256,7 +7256,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7266,7 +7266,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7276,7 +7276,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7286,7 +7286,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-28",
       "last_seen": "2026-11-30",
-      "miss_count": 19,
+      "miss_count": 20,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7296,7 +7296,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7306,7 +7306,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7316,7 +7316,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7326,7 +7326,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7336,7 +7336,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 22,
+      "miss_count": 23,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7346,7 +7346,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7356,7 +7356,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7366,7 +7366,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7376,7 +7376,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7386,7 +7386,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7396,7 +7396,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7406,7 +7406,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7416,7 +7416,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-29",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7426,7 +7426,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7436,7 +7436,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7446,7 +7446,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7456,7 +7456,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7466,7 +7466,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7476,7 +7476,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7486,7 +7486,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 5,
+      "miss_count": 6,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7496,7 +7496,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7506,7 +7506,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7516,7 +7516,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7526,7 +7526,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7536,7 +7536,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7546,7 +7546,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7556,7 +7556,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7566,7 +7566,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7576,7 +7576,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",
-      "miss_count": 13,
+      "miss_count": 14,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7586,7 +7586,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7596,7 +7596,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7606,7 +7606,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7616,7 +7616,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7626,7 +7626,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 8,
+      "miss_count": 9,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7636,7 +7636,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7646,7 +7646,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7656,7 +7656,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7666,7 +7666,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7676,7 +7676,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7686,7 +7686,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7696,7 +7696,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7706,7 +7706,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7716,7 +7716,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7726,7 +7726,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7736,7 +7736,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7746,7 +7746,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7756,7 +7756,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7766,7 +7766,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7776,7 +7776,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7786,7 +7786,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7796,7 +7796,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7806,7 +7806,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "miss_count": 1,
+      "miss_count": 2,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7816,7 +7816,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
-      "miss_count": 9,
+      "miss_count": 10,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7826,7 +7826,7 @@
       "source_site": "unioeste.br",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
-      "miss_count": 22,
+      "miss_count": 23,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7836,7 +7836,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "miss_count": 7,
+      "miss_count": 8,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7846,7 +7846,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7856,7 +7856,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7866,7 +7866,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "miss_count": 4,
+      "miss_count": 5,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7876,7 +7876,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "miss_count": 6,
+      "miss_count": 7,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7886,7 +7886,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-11-30",
       "last_seen": "2026-12-17",
-      "miss_count": 3,
+      "miss_count": 4,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7896,7 +7896,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
-      "miss_count": 12,
+      "miss_count": 13,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7906,7 +7906,7 @@
       "source_site": "ifpr.edu.br",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
-      "miss_count": 10,
+      "miss_count": 11,
       "verdict": "false_positive",
       "notified": false
     },
@@ -7916,7 +7916,7 @@
       "source_site": "unila.edu.br",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "miss_count": 0,
+      "miss_count": 1,
       "verdict": "false_positive",
       "notified": false
     }
