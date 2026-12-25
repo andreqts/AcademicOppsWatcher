@@ -90,16 +90,6 @@
       "verdict": "false_positive",
       "notified": false
     },
-    "022b8617d577d05487a554f0cfc260efdac0021b0f31283ffe6b1a0d2d5418b0": {
-      "title": "Professor Substituto 2023 – Campus Foz do Iguaçu",
-      "url": "https://ifpr.edu.br/foz-do-iguacu/pss-professor-substituto/professor-substituto-2023/",
-      "source_site": "ifpr.edu.br",
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24",
-      "miss_count": 28,
-      "verdict": "false_positive",
-      "notified": false
-    },
     "023fee665c16b71962ef64bfeefef59a55019689a9e4b09b9aca5cbf907e91bc": {
       "title": "Concursos públicos - Portal de editais da UNILA |",
       "url": "/go/v1/AdC4yL9yCDatax4DZAEL8Pg0PapV409-9BDRhkkphYKWgAiHot4pIzs3E3rbGG1nPAei5twGxWDxnTZGJ5_7A1d-YlfykpfbSdp5Mfwmx8XPUyfUcoBrXW0okYCP7CW5r_Xh_rOPBitsU8lHEo0xoaJE2Ck8ad5qHSil1vWRzFQL6yomqfbRzBqwMDiFmVzg4QOO2urGQtb2PV69qigVoWeKBssbGLII3UCV_XZ9eTevOHsZ5AM",
@@ -3010,16 +3000,6 @@
       "verdict": "false_positive",
       "notified": false
     },
-    "57c8ed5e0539a484e02a4d1a143b98df975533a13a9cd5f3b08875010bbb5784": {
-      "title": "Correntes Externos - Unioeste",
-      "url": "https://webcon.unioeste.br/portal/cogeps/correntes",
-      "source_site": "unioeste.br",
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24",
-      "miss_count": 28,
-      "verdict": "false_positive",
-      "notified": false
-    },
     "585620c1eee7f1c5045d75e83627cd07fcd4ea5e3d49cb95f83f3d219ec0e235": {
       "title": "Tipos de Ingresso – Instituto Federal do Paraná",
       "url": "/go/v1/AX1ChpvJQnQ5ayLvZAFlQPTW4fcjPNvG-hA2c-pSirM0_ynk-PQX3k9m7oP01ziKrJj-ALYg-dE7nWGYFzi-scKleWGE8Wj441W7L-OMHkFptkCRqScDtGZ-wpE-NIK4MPxLA7Ifwwj-kKi-iHEBqreyfQRDQxRSI-GSP0Uy0nKdJzxutwy8jdfpO-HsD6_GDCa4G9ENwgZUYCRlEj8tgMs4reyBB5EnR5UgOMin2pOLtbcJIDJLAlVtskJ9rfzvdPf6g7Xx47vKb20zHQz6xFvaTCXG80wbCA",
@@ -4007,16 +3987,6 @@
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-24",
       "miss_count": 0,
-      "verdict": "false_positive",
-      "notified": false
-    },
-    "7043304ea7b14c4ce12777a2e84523f2c3203491014c774332c2a01d478f6517": {
-      "title": "UNIVERSIDADE ESTADUAL DO OESTE DO PARANÁ - UNIOESTE-PARANÁ",
-      "url": "https://concursos.unioeste.br/concursos/publicacoes/UNIVERSIDADE+ESTADUAL+DO+OESTE+DO+PARANÁ+-++UNIOESTE/3",
-      "source_site": "unioeste.br",
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24",
-      "miss_count": 28,
       "verdict": "false_positive",
       "notified": false
     },
@@ -5377,16 +5347,6 @@
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
       "miss_count": 11,
-      "verdict": "false_positive",
-      "notified": false
-    },
-    "9649ea1359050acf78468315aad3f3e3e66b92c629ca7c58be662d11c9589672": {
-      "title": "Unioeste abre Processo Seletivo para contratação de ...",
-      "url": "https://www.unioeste.br/portal/central-de-noticias/59208-unioeste-abre-processo-seletivo-para-contratacao-de-professores-em-foz-do-iguacu-e-francisco-beltrao",
-      "source_site": "unioeste.br",
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24",
-      "miss_count": 28,
       "verdict": "false_positive",
       "notified": false
     },
