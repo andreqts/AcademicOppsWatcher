@@ -7,8 +7,13 @@ HANDOFF.md
 # local testing files
 recipients.txt
 
+# local helpers scripts and tools
+.local/
+
 # python
 .venv/
 __pycache__/
 .pytest_cache/
 .ruff_cache/
+
+
