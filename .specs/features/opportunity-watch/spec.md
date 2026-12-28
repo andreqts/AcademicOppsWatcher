@@ -191,13 +191,13 @@ Every ambiguity is resolved or recorded here - nothing is left silently unclear.
 | OPW-09 | P2a: Recipient list from secret | P2a-AC2 | Design | Pending |
 | OPW-10 | P2b: Failure-report email alerting | P2b-AC1 to AC8 | Design | Pending |
 | OPW-11 | P3: Run observability | P3-AC1, AC2 | Design | Pending |
-| OPW-12 | P1: Redirect link resolution (issue #1) | P1-AC24 to AC32 | Design | Pending |
+| OPW-12 | P1: Redirect link resolution (issue #1) | P1-AC24 to AC32 | Execute | Implementing |
 
 **ID format:** `OPW-[NUMBER]` (Opportunity Watch)
 
 **Status values:** Pending → In Design → In Tasks → Implementing → Verified
 
-**Coverage:** 12 requirement groups total (covering 45 acceptance criteria: P1 32, P2a 3, P2b 8, P3 2), OPW-01 to OPW-11 mapped in `tasks.md`, OPW-12 unmapped ⚠️ (expected until its Tasks phase)
+**Coverage:** 12 requirement groups total (covering 45 acceptance criteria: P1 32, P2a 3, P2b 8, P3 2), all mapped in `tasks.md`
 
 ---
 

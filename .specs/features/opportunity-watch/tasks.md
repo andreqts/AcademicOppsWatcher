@@ -10,7 +10,7 @@ Implement these tasks with the `tlc-spec-driven` skill: **activate it by name an
 
 **Spec**: `.specs/features/opportunity-watch/spec.md`
 **Design**: `.specs/features/opportunity-watch/design.md`
-**Status**: Approved (2026-09-30; user commits manually after each phase)
+**Status**: T1-T19 Approved (2026-09-30); T20-T29 (OPW-12, issue #1) Approved (2026-12-28). The user commits manually after each phase
 
 **Layout (decided 2026-09-22)**: every module lives in `src/opportunity_watch/` (`design.md` component locations match); tests live in `tests/test_<module>.py`; dependencies and tool config live in `pyproject.toml`, managed with `uv`.
 
@@ -25,8 +25,8 @@ Implement these tasks with the `tlc-spec-driven` skill: **activate it by name an
 | Code Layer | Required Test Type | Coverage Expectation | Location Pattern | Run Command |
 | ---------- | ------------------ | -------------------- | ---------------- | ----------- |
 | Domain logic (`state`, `report`, `validate.classify`, `config` parsing) | unit | All branches; 1:1 to spec ACs; every listed edge case has a test | `tests/test_<module>.py` | `uv run pytest -q` |
-| External adapters (`search`, `validate._call_jev` / `_call_free_fallback`, `notify` SMTP) | unit, I/O faked via monkeypatch | Happy path + every failure path the design's error table names; request/response shape asserted against the verified API contract; AD-001 asserted (no address in captured stdout/stderr) | `tests/test_<module>.py` | `uv run pytest -q` |
-| Orchestrator (`run.main`) | integration, all I/O faked, real files in `tmp_path` | Every branch of the design diagram: clean run, per-query failure, Jev degraded, both validators fail, email failure, empty lists, unhandled exception after secrets, missing secret; exit codes and summary line asserted | `tests/test_run.py` | `uv run pytest -q` |
+| External adapters (`search`, `resolve`, `validate._call_jev` / `_call_free_fallback`, `notify` SMTP) | unit, I/O faked via monkeypatch | Happy path + every failure path the design's error table names; request/response shape asserted against the verified API contract; AD-001 asserted (no address in captured stdout/stderr) | `tests/test_<module>.py` | `uv run pytest -q` |
+| Orchestrator (`run.main`) | integration, all I/O faked, real files in `tmp_path` | Every branch of the design diagram: clean run, per-query failure, Jev degraded, both validators fail, email failure, empty lists, unhandled exception after secrets, missing secret; exit codes and summary line asserted; every branch of the redirect flow diagram | `tests/test_run.py` | `uv run pytest -q` |
 | Entity / scaffold / config data / workflow YAML | none | - (build gate only) | - | build gate only |
 | Live end-to-end | manual e2e via `workflow_dispatch` | The spec's P1 and P2b Independent Tests, with evidence captured | GitHub Actions run log | manual |
 
@@ -85,6 +85,29 @@ T16 → T17 → T18
 
 ```
 T19
+```
+
+T19 waits on the user and does not block the phases below.
+
+### Phase 7: Redirect building blocks (issue #1)
+
+```
+T20 → T21
+T22
+T23 → T24
+```
+
+### Phase 8: Redirect flow (issue #1)
+
+```
+T25 → T26
+```
+
+### Phase 9: Redirect rollout (issue #1)
+
+```
+T27 → T29
+T28 → T29
 ```
 
 ---
@@ -563,10 +586,265 @@ T19
 
 ---
 
+### Phase 7: Redirect building blocks (issue #1)
+
+#### T20: Extend the data models for redirects
+
+**What**: `Candidate.redirect_ids: list[str]` (default empty list) and the `"resolve"` type in `FailureRecord`, as in `design.md` Data Models; add the missing module docstring.
+**Where**: `src/opportunity_watch/models.py`
+**Depends on**: T2
+**Reuses**: `Candidate`, `FailureRecord` (T2)
+**Requirement**: OPW-12
+
+**Tools**:
+
+- MCP: NONE
+- Skill: NONE
+
+**Done when**:
+
+- [x] Unit tests in `tests/test_state.py`: a `seen.json` entry without `redirect_ids` loads with an empty list; save/load keeps a filled list; the JSON shape test expects `redirect_ids`
+- [x] Quick gate passes; test count only grows (baseline: 88)
+
+**Tests**: unit
+**Gate**: quick
+**Commit**: `feat(models): add redirect ids and resolve failure type`
+
+---
+
+#### T21: Implement SeenStore.find and SeenStore.link
+
+**What**: `find(id_)` returning the id of the entry stored under `id_` or linked to it through `redirect_ids`, else `None`; `link(id_, redirect_id)` adding a redirect id to a stored entry; add the missing module docstring.
+**Where**: `src/opportunity_watch/state.py`
+**Depends on**: T20
+**Reuses**: `SeenStore` (T6)
+**Requirement**: OPW-12
+
+**Tools**:
+
+- MCP: NONE
+- Skill: NONE
+
+**Done when**:
+
+- [x] Unit tests: `find` returns the entry's own id, the linked entry's id, and `None` when unknown (P1-AC31); `link` changes neither `verdict` nor `notified` and adds the same redirect id only once (P1-AC28); a purged entry's redirect ids are no longer found
+- [x] Quick gate passes; test count only grows (baseline: 88)
+
+**Tests**: unit
+**Gate**: quick
+**Commit**: `feat(state): find and link entries by redirect id`
+
+---
+
+#### T22: Implement redirect_id
+
+**What**: `redirect_id(raw)` = SHA-256 of source site, title and snippet, whitespace-collapsed and case-folded, adding the URL only when the snippet is empty.
+**Where**: `src/opportunity_watch/state.py`
+**Depends on**: T5
+**Reuses**: stdlib `hashlib`
+**Requirement**: OPW-12
+
+**Tools**:
+
+- MCP: NONE
+- Skill: NONE
+
+**Done when**:
+
+- [x] Unit tests (P1-AC24): different tokens with the same site, title and snippet share an id; case and whitespace differences are ignored; a different site, title or snippet gives a different id; with an empty snippet, different URLs give different ids
+- [x] Quick gate passes; test count only grows (baseline: 88)
+
+**Tests**: unit
+**Gate**: quick
+**Commit**: `feat(state): identify redirect results by content`
+
+---
+
+#### T23: Implement the resolve module
+
+**What**: `is_redirect(url)`, `ResolveError` and `resolve(url, source_site)`, which requests `https://search.brave.com<url>` with a timeout and returns the single distinct `http(s)` link on `source_site` or a subdomain.
+**Where**: `src/opportunity_watch/resolve.py`
+**Depends on**: T2
+**Reuses**: request and link-extraction code proven in `.github/workflows/brave-token-test.yml` (run 52187058351)
+**Requirement**: OPW-12
+
+**Tools**:
+
+- MCP: NONE
+- Skill: NONE
+
+**Done when**:
+
+- [x] Unit tests with a fake `requests.get`: the exact Brave URL is requested (P1-AC26); a link on the site or a subdomain is returned with HTML entities decoded; the same link repeated counts as one (P1-AC27)
+- [x] Unit tests: each of these raises `ResolveError` - HTTP 200 expired page without a link, two distinct links on the site, only links to other hosts, lookalike hosts (`evilunila.edu.br`, `unila.edu.br.example.com`), HTTP error status, timeout (P1-AC27, P1-AC30)
+- [x] Quick gate passes; test count only grows (baseline: 88)
+
+**Tests**: unit
+**Gate**: quick
+**Commit**: `feat(resolve): turn brave link tokens into real urls`
+
+---
+
+#### T24: Discard unusable URLs in run_searches
+
+**What**: Keep only results whose URL starts with `http://`, `https://` or `/go/v1/`; record one `FailureRecord(type="search")` per affected query with the number discarded; add the missing module docstring.
+**Where**: `src/opportunity_watch/search.py`
+**Depends on**: T23
+**Reuses**: `resolve.is_redirect` (T23)
+**Requirement**: OPW-12
+
+**Tools**:
+
+- MCP: NONE
+- Skill: NONE
+
+**Done when**:
+
+- [x] Unit tests (P1-AC32): `http`, `https` and `/go/v1/` results are kept; two unusable URLs in one query give one failure naming the query and the count 2; other queries are unaffected; a result missing title or URL is still dropped without a failure (P1-AC3)
+- [x] Build gate passes (end of phase); test count only grows
+
+**Tests**: unit
+**Gate**: build
+**Commit**: `feat(search): report results with unusable urls`
+
+---
+
+### Phase 8: Redirect flow (issue #1)
+
+#### T25: Handle redirect results in the orchestrator
+
+**What**: The "Redirect flow in `run`" diagram of `design.md`: redirect results before direct ones; Jev, then resolve, then Jev again with the real URL; `found_ids` holding stored entry ids; `count_misses` false when a search failed or a redirect result was excluded; every failure of a redirect result carrying its title; add the missing module docstring.
+**Where**: `src/opportunity_watch/run.py`
+**Depends on**: T21, T22, T23, T24
+**Reuses**: `validate.classify` (T12), `SeenStore.find` / `link` (T21), `redirect_id` (T22), `resolve.resolve` (T23)
+**Requirement**: OPW-12
+
+**Tools**:
+
+- MCP: NONE
+- Skill: NONE
+
+**Done when**:
+
+- [ ] Integration tests, new entries: false positive is stored under the redirect id with no Brave call (P1-AC25); genuine is resolved, classified again with the real URL and stored, published and emailed with that URL, redirect id linked (P1-AC26, AC29); a false positive on the second verdict is stored under the real id and not published (P1-AC29)
+- [ ] Integration tests, known entries: a known redirect id calls neither Jev nor Brave, even with a new token, and resets `miss_count` (P1-AC31); a resolved URL already stored is linked, keeps `verdict` and `notified`, and sends no email, for both a genuine and a `false_positive` entry (P1-AC28)
+- [ ] Integration tests, failures: failed resolution, failed first classification and failed second classification each store nothing, count as excluded, name the title in the failure report, add no miss to other entries, and are retried on the next run (P1-AC7, AC21, AC30, P2b-AC1)
+- [ ] Integration tests, same run: one call returned as a direct URL and as two redirect results gives one entry, one email item and one classification of the real URL, also when that classification fails (edge case)
+- [ ] Existing `tests/test_run.py` tests pass unchanged
+- [ ] Full gate passes; test count only grows
+
+**Tests**: integration
+**Gate**: full
+**Commit**: `feat(run): resolve redirect results before publishing`
+
+---
+
+#### T26: Update CLAUDE.md for the redirect flow
+
+**What**: Add `resolve` to the module list, the redirect rules to the run steps and invariants, and the current task status.
+**Where**: `CLAUDE.md`
+**Depends on**: T25
+**Reuses**: `design.md` redirect flow
+**Requirement**: OPW-12
+
+**Tools**:
+
+- MCP: NONE
+- Skill: NONE
+
+**Done when**:
+
+- [ ] The module list, dedupe step and exclusion rule match the code from T20-T25
+- [ ] Build gate passes (end of phase)
+
+**Tests**: none (documentation - no code layer)
+**Gate**: build
+**Commit**: `docs(claude): describe redirect resolution`
+
+---
+
+### Phase 9: Redirect rollout (issue #1)
+
+Starts only after the Verifier passes on Phases 7 and 8. The user runs `git pull --ff-only` first, because the bot commits `seen.json` daily, and pushes T27 together with the code: the old code would add new `/go/v1/` entries.
+
+#### T27: Remove the old redirect entries from seen.json
+
+**What**: Drop every entry whose URL starts with `/go/v1/` with a one-off command (no migration code). Calls that are still open may be emailed once more, with a working link.
+**Where**: `data/seen.json`
+**Depends on**: T25
+**Reuses**: `load_seen`, `SeenStore.save` (T6)
+**Requirement**: OPW-12
+
+**Tools**:
+
+- MCP: NONE
+- Skill: NONE
+
+**Done when**:
+
+- [ ] Before/after counts recorded: no `/go/v1/` entry remains and every other entry is unchanged (831 of 968 entries at `0c9212d`)
+- [ ] Build gate passes
+
+**Tests**: none (data - matrix says build gate only)
+**Gate**: build
+**Commit**: `chore(data): remove unresolvable redirect entries`
+
+---
+
+#### T28: Delete the temporary token test workflow
+
+**What**: Remove the probe workflow; it answered its question in run 52187058351.
+**Where**: `.github/workflows/brave-token-test.yml`
+**Depends on**: T23
+**Reuses**: nothing
+**Requirement**: OPW-12
+
+**Tools**:
+
+- MCP: NONE
+- Skill: NONE
+
+**Done when**:
+
+- [ ] The file is gone and nothing else references it as a live workflow
+- [ ] Build gate passes
+
+**Tests**: none (workflow YAML - matrix says build gate only)
+**Gate**: build
+**Commit**: `ci: remove temporary brave token test`
+
+---
+
+#### T29: Check the fix in a live run
+
+**What**: After the user pushes, and with their go-ahead, trigger `opportunity-watch.yml` and record the run URL and outcome.
+**Where**: `.specs/features/opportunity-watch/validation.md`
+**Depends on**: T27, T28
+**Reuses**: `gh workflow run`, `gh run view --log`
+**Requirement**: OPW-12
+
+**Tools**:
+
+- MCP: NONE
+- Skill: NONE
+
+**Done when**:
+
+- [ ] **Blocked until the user** pushes and approves the run
+- [ ] `README.md` and every genuine entry in `seen.json` have only `http(s)` links, and a sample of them opens
+- [ ] Any unresolved redirect result appears in the run log with its title; the log contains no email address (AD-001)
+- [ ] On the next run, `validated` drops, or the snippet-stability risk in `design.md` is updated with the numbers
+
+**Tests**: e2e (manual)
+**Gate**: manual
+**Commit**: `test(e2e): record live redirect resolution`
+
+---
+
 ## Phase Execution Map
 
 ```
-Phase 1 → Phase 2 → Phase 3 → Phase 4 → Phase 5 → Phase 6
+Phase 1 → Phase 2 → Phase 3 → Phase 4 → Phase 5 → Phase 6 → Phase 7 → Phase 8 → Phase 9
 
 Phase 1:  T1 ──→ T2
 Phase 2:  T3 ──→ T4
@@ -577,6 +855,12 @@ Phase 4:  T9
           T14 ──→ T15
 Phase 5:  T16 ──→ T17 ──→ T18
 Phase 6:  T19
+Phase 7:  T20 ──→ T21
+          T22
+          T23 ──→ T24
+Phase 8:  T25 ──→ T26
+Phase 9:  T27 ──→ T29
+          T28 ──→ T29
 ```
 
 Execution is strictly sequential - a single agent (or batch worker) works one task at a time, in order.
