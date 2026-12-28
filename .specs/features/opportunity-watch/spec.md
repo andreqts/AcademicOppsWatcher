@@ -52,8 +52,12 @@ Every ambiguity is resolved or recorded here - nothing is left silently unclear.
 | False-positive memory | A candidate Jev classifies as a false positive is stored in `seen.json` with a `false_positive` verdict and never re-classified, reported, or notified | No need to spend Jev tokens re-checking the same false positive every day | y |
 | Notification retry | A genuine opportunity is marked `notified` in `seen.json` only after an email containing it was sent successfully; every run's new-opportunity email includes all genuine, open, not-yet-notified opportunities, so a failed or skipped send is retried on the next run | User wants a failed notification re-sent when conditions allow, instead of recipients permanently missing it | y |
 | Maintainer failure alerts | A dedicated GitHub Actions secret (separate from the opportunity-recipient secret) holds a maintainer alert list - one or more newline-separated addresses, same format as the recipient list; one email per run to every address on it, only when that run had a recorded failure/exclusion | User is worried about silently losing an opportunity to an overlooked soft failure, and wants to be able to register more than one maintainer address. GitHub Actions already emails repo admins/watchers for free on a *hard* workflow failure (uncaught crash, non-zero exit) - that's an existing safety net requiring no work here. This feature closes the other gap: a run that succeeds overall but silently excluded a candidate (e.g. Jev + free-fallback both failed for one entry) | y |
+| Redirect results (issue #1) | Classify first, then resolve only the genuine ones through Brave, then classify again with the real URL | Dropping them would lose opportunities: 93 of 104 distinct `/go/v1` titles had no real-URL entry (2026-12-16 data). Resolving all of them would cost about 55 requests per run instead of under 1. Verified 2026-12-27 from a GitHub runner: 3 of 3 fresh tokens resolved, and again 5 minutes later; 4 tokens aged 11-15 days did not | y |
+| Redirect identity | Hash of site + title + snippet | The token changes every run, so hashing it defeats dedup. A changed snippet only causes one more classification. How often snippets change is unmeasured, because `seen.json` does not store them | y |
+| Which link on Brave's page is trusted | Only a single link on the queried site's own domain | Prevents publishing an unrelated link if Brave changes its page | n (agent default, flag if wrong) |
+| Unresolved links and the 3-miss rule | A run that excluded a redirect result does not count as a miss | The excluded result may be an opportunity already in the report. Trade-off: if resolving breaks permanently, stale items stay listed until it is fixed, while the maintainer is emailed each run | n (agent default, flag if wrong) |
 
-**Open questions:** none - all resolved or logged above. Two rows are marked "agent default, flag if wrong" - call these out explicitly if any should be revisited before implementation.
+**Open questions:** none - all resolved or logged above. Four rows are marked "agent default, flag if wrong" - call these out explicitly if any should be revisited before implementation.
 
 ---
 
@@ -74,7 +78,7 @@ Every ambiguity is resolved or recorded here - nothing is left silently unclear.
 5. IF Jev's verdict classifies a candidate as a false positive THEN the system SHALL exclude it from the report and from any notification, and SHALL record its identifier in `data/seen.json` with a `false_positive` verdict so it is never re-classified, reported, or notified.
 6. IF the Jev/OpenRouter call for a candidate fails (error, timeout, alpha-endpoint outage, or invalid response) THEN the system SHALL retry the classification using an OpenRouter model request restricted to free-tier pricing only - the fallback SHALL never invoke a paid model.
 7. IF the free-tier fallback classification also fails, times out, or returns no usable verdict THEN the system SHALL exclude that candidate from the current run's report and notification, log the failure, and SHALL NOT record its identifier in `data/seen.json`, so it is classified again on the next run.
-8. The system SHALL compute a stable identifier for each candidate as the SHA-256 hash of its normalized URL.
+8. The system SHALL compute a stable identifier for each candidate as the SHA-256 hash of its normalized URL, except for redirect results (P1-AC24).
 9. WHEN a genuine, open (non-stale) opportunity is not marked `notified` in `data/seen.json` THEN the system SHALL classify it as new.
 10. WHEN one or more opportunities are classified as new THEN the system SHALL send exactly one email listing only those new opportunities, with every address in the configured recipient list in Bcc and the project's own sending address as the To: address, so no recipient can see another recipient's address.
 11. IF no opportunities are classified as new in a run THEN the system SHALL send no email.
@@ -87,9 +91,18 @@ Every ambiguity is resolved or recorded here - nothing is left silently unclear.
 18. WHEN a run completes THEN the system SHALL log a summary (queries run, candidates found, validated count, new count, errors encountered) to the workflow run log.
 19. WHEN a Jev call fails for a candidate but the subsequent free-tier fallback succeeds THEN the system SHALL still record a failure for that candidate - the candidate itself is not excluded, but the Jev-side failure is not to be silently absorbed; it SHALL still cause the maintainer failure-report email (P2b: Failure-report email alerting) to fire for that run.
 20. The system SHALL ask Jev exactly this question for each candidate, treating an affirmative answer as genuine and a negative one as a false positive: "Esta é uma oportunidade de concurso com vagas para professor efetivo ou temporário (PSS ou Substituto), nas áreas de Computação (Engenharia da Computação ou Ciência da Computação ou afins), Engenharia Elétrica, Engenharia de Energia, para atuação da cidade de Foz do Iguaçu/PR?"
-21. The system SHALL count a run toward the P1-AC13 absence rule only if every configured search query in that run completed without error, so a search-backend outage never removes opportunities from the report.
+21. The system SHALL count a run toward the P1-AC13 absence rule only if every configured search query in that run completed without error and no redirect result was excluded under P1-AC7 or P1-AC30, so neither a search-backend outage nor an unresolved link removes opportunities from the report.
 22. WHEN an opportunity removed from the report under P1-AC13 reappears in search results while its identifier is still retained under P1-AC14 THEN the system SHALL restore it to the report without re-classifying it, and SHALL NOT send a new-opportunity notification for it if it is already marked `notified`.
 23. WHEN the new-opportunity email is sent successfully THEN the system SHALL mark every opportunity it listed as `notified` in `data/seen.json`; IF the send fails or is skipped THEN those opportunities SHALL stay un-notified, so the next run includes them again (P1-AC9).
+24. WHEN a search result's URL starts with `/go/v1/` (a "redirect result": a Brave link token that changes every run) THEN the system SHALL compute its identifier as the SHA-256 hash of its source site, title and snippet, with whitespace collapsed and case ignored, adding the URL itself only when the snippet is empty.
+25. WHEN a redirect result with an unknown identifier is classified as a false positive THEN the system SHALL record that identifier with a `false_positive` verdict and SHALL NOT request its real URL.
+26. WHEN a redirect result with an unknown identifier is classified as genuine THEN the system SHALL request `https://search.brave.com` followed by the result's URL, in the same run, to obtain the real URL.
+27. The system SHALL accept a real URL only when the returned page contains exactly one distinct `http(s)` link whose host is the result's source site or a subdomain of it; any other response, including an HTTP 200 page without such a link, is a resolution failure.
+28. WHEN the resolved URL's identifier (P1-AC8) is already known THEN the system SHALL link the redirect identifier to that opportunity and count the opportunity as found in this run, without classifying it again or changing its verdict or `notified` flag.
+29. WHEN the resolved URL's identifier is not known THEN the system SHALL classify the candidate again with the real URL, and SHALL record that second verdict under the real URL's identifier, with the real URL as its link and the redirect identifier linked to it.
+30. IF resolving a redirect result fails, or its second classification fails under P1-AC7, THEN the system SHALL exclude it from the current run, SHALL record a failure that includes its title, and SHALL NOT record either identifier in `data/seen.json`, so it is tried again when it next appears.
+31. WHEN a redirect result's identifier is already linked to an opportunity THEN the system SHALL count that opportunity as found in this run, without calling Jev or Brave.
+32. IF a search result's URL starts with neither `http://`, `https://` nor `/go/v1/` THEN the system SHALL discard that result and record one search failure per affected query with the number of results discarded.
 
 **Independent Test**: Trigger the workflow manually (`workflow_dispatch`) against a small fixed query list; confirm README updates, `seen.json` updates and commits, and an email arrives only when a genuinely new entry is injected into the fixture data. Separately, force only the Jev call (not the free-tier fallback) to fail for one candidate; confirm that candidate still appears in the report (recovered via fallback) AND a failure-report email still arrives noting the Jev-side failure.
 
@@ -119,7 +132,7 @@ Every ambiguity is resolved or recorded here - nothing is left silently unclear.
 
 **Acceptance Criteria**:
 
-1. WHEN a run completes with one or more recorded failures (a failed search query, a Jev failure recovered by the free-tier fallback per P1-AC19, a candidate excluded because both Jev and its free-tier fallback failed, or a failed new-opportunity email) THEN the system SHALL send one failure-report email to every address in the configured maintainer alert list. A failed git commit/push happens in the workflow after the script exits, so it is covered only by GitHub Actions' own failure notification (see Edge Cases), not by this email.
+1. WHEN a run completes with one or more recorded failures (a failed search query, a query with discarded results per P1-AC32, a redirect result that could not be resolved per P1-AC30, a Jev failure recovered by the free-tier fallback per P1-AC19, a candidate excluded because both Jev and its free-tier fallback failed, or a failed new-opportunity email) THEN the system SHALL send one failure-report email to every address in the configured maintainer alert list. A failed git commit/push happens in the workflow after the script exits, so it is covered only by GitHub Actions' own failure notification (see Edge Cases), not by this email.
 2. IF a run completes with zero recorded failures THEN the system SHALL send no failure-report email.
 3. The failure-report email SHALL list, for each recorded failure, its type, the affected query or candidate URL, and the error message.
 4. The system SHALL read the maintainer alert list - one or more newline-separated addresses - from a GitHub Actions secret dedicated to this purpose, distinct from the interested-recipient secret (P2a-AC2).
@@ -151,6 +164,8 @@ Every ambiguity is resolved or recorded here - nothing is left silently unclear.
 
 - IF a search query returns zero results THEN the system SHALL treat it as zero candidates and continue with the remaining queries (not an error).
 - IF the same opportunity URL is returned by more than one site query THEN the system SHALL deduplicate it to a single entry before validation (same hash).
+- IF the same opportunity is returned in one run both as a direct URL and as one or more redirect results THEN the system SHALL keep a single entry under the real URL's identifier, and SHALL classify that real URL only once.
+- IF `data/seen.json` contains `/go/v1/` entries saved before P1-AC24 existed THEN they never match a new result; they are removed once by hand when the fix ships, and would otherwise expire under P1-AC13 and P1-AC14.
 - IF `data/seen.json` does not exist yet (first-ever run) THEN the system SHALL treat every validated opportunity as new.
 - IF the DuckDuckGo backend errors or rate-limits for a query THEN the system SHALL log it, skip that query, and continue with the remaining queries rather than failing the whole run.
 - IF the recipient-list secret is empty or unset THEN the system SHALL still update the README report but SHALL skip sending any email (log a warning, not an error); the opportunities stay un-notified and are sent once the list is filled (P1-AC23).
@@ -176,12 +191,13 @@ Every ambiguity is resolved or recorded here - nothing is left silently unclear.
 | OPW-09 | P2a: Recipient list from secret | P2a-AC2 | Design | Pending |
 | OPW-10 | P2b: Failure-report email alerting | P2b-AC1 to AC8 | Design | Pending |
 | OPW-11 | P3: Run observability | P3-AC1, AC2 | Design | Pending |
+| OPW-12 | P1: Redirect link resolution (issue #1) | P1-AC24 to AC32 | Design | Pending |
 
 **ID format:** `OPW-[NUMBER]` (Opportunity Watch)
 
 **Status values:** Pending → In Design → In Tasks → Implementing → Verified
 
-**Coverage:** 11 requirement groups total (covering 36 acceptance criteria: P1 23, P2a 3, P2b 8, P3 2), 0 mapped to tasks yet, 11 unmapped ⚠️ (expected until the Tasks phase)
+**Coverage:** 12 requirement groups total (covering 45 acceptance criteria: P1 32, P2a 3, P2b 8, P3 2), OPW-01 to OPW-11 mapped in `tasks.md`, OPW-12 unmapped ⚠️ (expected until its Tasks phase)
 
 ---
 

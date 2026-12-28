@@ -110,6 +110,7 @@ None - this is the first feature in a new repository. Nothing to reuse yet; this
 - **Location**: `src/opportunity_watch/search.py`
 - **Interfaces**:
   - `run_searches(queries: list[str]) -> tuple[list[RawResult], list[FailureRecord]]`
+  - Keeps results whose URL starts with `http://`, `https://` or `/go/v1/`. Any other URL is discarded, with one `FailureRecord(type="search")` per affected query carrying the count (P1-AC32)
 - **Dependencies**: `ddgs`
 - **Reuses**: n/a
 
@@ -119,6 +120,9 @@ None - this is the first feature in a new repository. Nothing to reuse yet; this
 - **Location**: `src/opportunity_watch/state.py`
 - **Interfaces**:
   - `opportunity_id(url: str) -> str` - SHA-256 of the normalized URL
+  - `redirect_id(raw: RawResult) -> str` - SHA-256 of site, title and snippet, whitespace-collapsed and case-folded; includes the URL when the snippet is empty (P1-AC24)
+  - `SeenStore.find(id_: str) -> str | None` - the id of the entry stored under `id_` or linked to it through `redirect_ids`, else `None` (P1-AC28, AC31)
+  - `SeenStore.link(id_: str, redirect_id: str) -> None` - adds a redirect id to a stored entry (P1-AC28)
   - `load_seen(path: str) -> SeenStore`
   - `SeenStore.diff_new(candidate_ids: list[str]) -> list[str]` - ids not present in the store, i.e. the ones that still need classifying (P1-AC4)
   - `SeenStore.pending_notification() -> list[Candidate]` - genuine, open, not-yet-notified entries (P1-AC9)
@@ -137,6 +141,16 @@ None - this is the first feature in a new repository. Nothing to reuse yet; this
   - (internal) `_call_jev(candidate, snippet) -> JevAnswer` - raises `JevCallError` on any failure
   - (internal) `_call_free_fallback(candidate, snippet) -> FallbackAnswer` - raises `ValidationFailed` on any failure
 - **Dependencies**: `requests`, `OPENROUTER_API_KEY`, optional `JEV_MODEL` (default `~typesafe/jev-latest`; set it as a GitHub Actions variable to switch models without a code change)
+- **Reuses**: n/a
+
+### `resolve` (added for issue #1)
+
+- **Purpose**: Turn a Brave `/go/v1/` link token into the real URL. **Isolates the dependency on Brave's page format.**
+- **Location**: `src/opportunity_watch/resolve.py`
+- **Interfaces**:
+  - `is_redirect(url: str) -> bool` - True when the URL starts with `/go/v1/`
+  - `resolve(url: str, source_site: str) -> str` - `GET https://search.brave.com<url>` with a timeout, returns the single distinct `http(s)` link on `source_site` or a subdomain; raises `ResolveError` on a request error, an HTTP error status, or zero or several matching links (P1-AC26, AC27)
+- **Dependencies**: `requests`, `html`, `re`, `urllib.parse`
 - **Reuses**: n/a
 
 ### `report`
@@ -160,6 +174,32 @@ None - this is the first feature in a new repository. Nothing to reuse yet; this
 - **Dependencies**: `smtplib`, `email.mime.text` (stdlib)
 - **Returns**: a `NotifyResult` (see Data Models); a send error is caught and returned as `NotifyResult.failure` (`type="email"`), never raised, so `run.main` can add it to the failure report (P2b-AC1)
 - **Reuses**: shared internal `_send(subject, body, bcc_list)` helper - To: is always `GMAIL_ADDRESS`, every recipient goes in Bcc (spec P1-AC10, P2b-AC8)
+
+### Redirect flow in `run` (issue #1, P1-AC24 to AC32)
+
+Redirect results are handled before direct ones, to keep the time between search and resolve short. Each result's id is `redirect_id` or `opportunity_id`, and duplicates within the run merge on it as today.
+
+```mermaid
+graph TD
+    R[redirect result] --> Known{SeenStore.find knows the redirect id?}
+    Known -->|yes| Found[count that entry as found - no Jev, no Brave]
+    Known -->|no| Jev1[validate.classify with title and snippet]
+    Jev1 -->|failed| Excluded[exclude, nothing stored, run does not count as a miss]
+    Jev1 -->|false positive| StoreFP[store false_positive under the redirect id - no Brave call]
+    Jev1 -->|genuine| Resolve[resolve.resolve]
+    Resolve -->|ResolveError| FailResolve[FailureRecord: resolve, excluded=True, message has the title]
+    FailResolve --> Excluded
+    Resolve -->|real URL| KnownReal{real id already stored, or new in this run?}
+    KnownReal -->|yes| Link[link redirect id, count as found]
+    KnownReal -->|no| Jev2[validate.classify with the real URL]
+    Jev2 -->|failed| Excluded
+    Jev2 -->|genuine or false positive| StoreReal[store under the real id, real URL, redirect id linked]
+```
+
+- `found_ids` passed to `apply_run` holds stored entry ids, never bare redirect ids that are linked to another entry.
+- `count_misses` is True only when there was no search failure and no redirect result was excluded (P1-AC21).
+- A direct result whose id was already added by a redirect in this run is not classified again.
+- `report` and `notify` need no change: every genuine entry they receive has a real URL.
 
 ### `run` (orchestrator)
 
@@ -195,6 +235,7 @@ class Candidate:
     miss_count: int      # consecutive counted runs absent from search results (P1-AC21)
     verdict: Literal["genuine", "false_positive"]
     notified: bool       # True only after a successful new-opportunity email listed it (P1-AC23)
+    redirect_ids: list[str] = field(default_factory=list)  # redirect ids linked to this entry (P1-AC28, AC29); absent in older seen.json entries
 
 @dataclass
 class ValidationResult:
@@ -206,7 +247,7 @@ class ValidationResult:
 
 @dataclass
 class FailureRecord:
-    type: Literal["search", "validation", "email", "config", "unexpected"]  # "unexpected": run.main top-level catch (P2b-AC6), added 2026-10-08
+    type: Literal["search", "validation", "resolve", "email", "config", "unexpected"]  # "unexpected": run.main top-level catch (P2b-AC6), added 2026-10-08
     target: str          # query text or candidate url - never an email address
     message: str
     excluded: bool = False  # validation only: True = candidate dropped this run, False = recovered via fallback
@@ -243,7 +284,8 @@ class NotifyResult:
       "last_seen": "2026-09-22",
       "miss_count": 0,
       "verdict": "genuine",
-      "notified": true
+      "notified": true,
+      "redirect_ids": []
     }
   }
 }
@@ -273,6 +315,8 @@ queries:
 | A search query raises/rate-limits | Caught in `search.run_searches`, logged as a `FailureRecord(type="search")`, remaining queries continue | None visible; surfaces only in the failure-report email if any failure occurred that run |
 | Jev call fails, free-tier fallback succeeds | `validate.classify` retries via `openrouter/free`; a `FailureRecord(type="validation", excluded=False)` is still logged for the Jev-side failure even though the candidate is recovered | Report is unaffected (candidate still appears), but the maintainer failure-report email still fires for that run - a Jev-side problem is visible even when zero opportunities were lost (spec P1-AC19) |
 | Free-tier fallback also fails | Candidate excluded from this run's report/notification, `FailureRecord(type="validation", excluded=True)` logged | That candidate is silently missing from README *this run* - surfaces to the maintainer via the failure-report email, and will be retried next run since it's not marked "seen" |
+| Brave does not resolve a redirect result (expired token, block, changed page) | `resolve.resolve` raises `ResolveError`; `run` records `FailureRecord(type="resolve", excluded=True)` with the title in the message | Not published this run. The maintainer gets the title by email and can search for it; the next run tries again with its new token |
+| A query returns URLs that are neither `http(s)` nor `/go/v1/` | Discarded in `search.run_searches`, one `FailureRecord(type="search")` per query with the count | The maintainer learns that the link format changed, instead of results vanishing silently |
 | Missing required secret (`OPENROUTER_API_KEY`, Gmail creds) | `config.require_env` raises immediately, job fails loudly | GitHub Actions' own built-in failure email (free, no work needed) reaches repo admins |
 | Empty/unset recipient or maintainer list | Treated as valid - `notify` skips that send, no `FailureRecord` (matches spec edge case, not an error) | No email sent for that list this run |
 | Email send fails (either list) | Caught in `notify`, logged as `FailureRecord(type="email")`, run still completes and commits | Report still publishes. A failed new-opportunities email reaches the maintainer via the failure report, which is sent last, and its items stay un-notified, so the next run's email retries them (P1-AC23). A failed failure-report email has no further escalation - see Risks |
@@ -291,7 +335,11 @@ queries:
 | Public-repo workflow logs are visible to any signed-in GitHub user (confirmed via GitHub's own billing/actions docs, 2026-09-22) | `notify.py`, `run.py` summary logging | Printing a raw address anywhere leaks PII into a permanent public log, defeating the whole point of keeping emails out of git history (Q9) | AD-001 in `.specs/STATE.md`: log counts/identifiers only, never raw addresses; `notify.py`'s interfaces return counts, not the input lists, and `run.py`'s summary line never touches the recipient/maintainer lists directly |
 | A failed failure-report email has no further escalation (who alerts the maintainer that the alert itself didn't send?) | `notify.send_failure_report` | In the rare case both a validation failure *and* an email-infra failure happen the same day, the maintainer might not hear about either | Accepted as a low-probability edge case for v1 (no pager/second channel exists); the `FailureRecord(type="email")` for the failed alert is still written to the public job log (counts only) and to this run's summary, so it's discoverable, just not pushed |
 
-> No concerns beyond the four above - this is a new, empty repository with nothing pre-existing to audit for fragility/tech debt.
+| Brave's link page is undocumented and may change, block GitHub runners, or expire tokens sooner. Verified 2026-12-27: works from a runner, tokens last at least 5 minutes; longer is untested | `resolve.py` | Genuine redirect results stop being published | Redirects are processed first; every failure is reported with its title; the code is isolated in one module |
+| The first classification of a redirect result has no real URL, so clues such as a year in the path are missing | `run.py` | A real opportunity with a vague title and snippet could be rejected without its URL being seen | Accepted: resolving everything would cost about 55 requests per run. The second classification covers the opposite error |
+| Snippet stability across runs is unmeasured | `state.redirect_id` | Changing snippets cause repeated Jev calls and extra `seen.json` entries, but no duplicate emails, because genuine items are matched by real URL | Compare `validated` in the run summary before and after the fix |
+
+> The first four concerns date from the original design; the last three were added for issue #1.
 
 ---
 
@@ -304,6 +352,8 @@ queries:
 | Logging mechanism | Plain `print()` to stdout, no logging library | GitHub Actions captures stdout/stderr natively into the job log for free; no framework needed at this scale |
 | Config formats | YAML for `config/queries.yaml` (human-edited, comments allowed), JSON for `data/seen.json` (machine-only, stdlib `json`) | Matches how each file is actually touched - a human edits queries, only code touches seen.json |
 | Dependencies | `ddgs`, `pyyaml`, `requests` - three small, focused libraries, no framework | Each replaces something painful to hand-roll (search scraping, YAML parsing, HTTP+JSON); nothing here is one line of stdlib |
+| Where redirect ids are stored | A `redirect_ids` list on the opportunity itself | Known redirects need no Jev or Brave call, and the ids are purged with their opportunity. A separate map would need its own expiry |
+| Old `/go/v1/` entries in `seen.json` | Removed once by a one-off command when the fix ships, not by application code | They cannot match again and their links are dead; permanent migration code would run once. A call that is still open may be emailed one more time, with a working link |
 
 > **Project-level decision already recorded**: the "never log raw PII" rule is cross-cutting enough to bind future features too - see `AD-001` in `.specs/STATE.md`, not repeated here.
 
