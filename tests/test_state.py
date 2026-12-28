@@ -1,5 +1,6 @@
 """Unit tests for opportunity identity and the seen.json store (state.py)."""
 
+import hashlib
 import json
 from datetime import date, timedelta
 
@@ -277,3 +278,8 @@ def test_redirect_id_includes_the_url_only_when_the_snippet_is_empty(empty):
     first = redirect_id(redirect(body=empty, url="/go/v1/token-1"))
     assert first == redirect_id(redirect(body=empty, url="/go/v1/token-1"))
     assert first != redirect_id(redirect(body=empty, url="/go/v1/token-2"))
+
+
+def test_redirect_id_is_sha256_of_the_normalized_fields_joined_by_line_breaks():
+    text = "unila.edu.br\nedital de abertura\npss professor substituto"
+    assert redirect_id(redirect()) == hashlib.sha256(text.encode()).hexdigest()

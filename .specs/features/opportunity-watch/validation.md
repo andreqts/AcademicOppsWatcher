@@ -1,6 +1,142 @@
 # Opportunity Watch Validation
 
-**Verdict**: PASS ✅ (iteration 2; the fixes were test-only, production code unchanged)
+**Verdict**: FAIL ❌ (OPW-12, 2026-12-28; two code bugs against P1-AC7 and P1-AC30)
+
+| Scope | Diff range | Date | Verdict |
+| --- | --- | --- | --- |
+| OPW-12: P1-AC24 to AC32, amended P1-AC7, AC8, AC21 and P2b-AC1 (T20-T26) | `0c9212d..cd972dc` | 2026-12-28 | FAIL ❌ - see the next section |
+| OPW-01 to OPW-11 (T1-T18) | `f95e0d4..b4aa2b5` | 2026-10-08 | Passed then, on the spec of that date. **Its P1-AC7 result is superseded**: OPW-12 gap 1 was already in that code and was missed |
+
+T19 and T27-T29 (live checks and rollout) are pending and covered by neither verdict.
+
+---
+
+## Validation: OPW-12 - FAIL ❌
+
+**Date**: 2026-12-28
+**Spec**: `.specs/features/opportunity-watch/spec.md`
+**Diff range**: `0c9212d..cd972dc` (`938a449` is an unrelated bot data commit)
+**Verifier**: independent sub-agent (author ≠ verifier)
+
+The redirect flow works on its main paths. The code meets 11 of the 13 in-scope ACs. Two ACs are violated on paths the tests do not cover, and two others are met by the code but have an incomplete test. 9 of 13 are both met and fully asserted.
+
+### Ranked gaps
+
+| # | Kind | AC | Where | Problem |
+| --- | --- | --- | --- | --- |
+| 1 | Code bug (Major, predates this diff) | P1-AC7 | `src/opportunity_watch/validate.py:95-96` | If Jev fails and the free fallback answers with `"content": null`, `content.strip()` raises `AttributeError`, which is not in the `except` list. The whole run aborts instead of excluding one candidate: README and `seen.json` are not updated. Reproduced with a direct and a redirect result. No evidence that it has happened live |
+| 2 | Code bug (Minor) | P1-AC30 | `src/opportunity_watch/run.py:48-49`, `:88-92` | Two redirects with different titles resolve to one real URL, and its classification fails. The second redirect is excluded with no failure record, so its title is never reported. Reproduced: `excluded=2 failures=1`, second title absent from the alert. `tests/test_run.py:501` asserts one record, but its three results share one title, which hides the problem |
+| 3 | Test gap | P1-AC21 | `src/opportunity_watch/run.py:103` | Mutant R02 survives: no test shows that an excluded *direct* result still lets the run count misses. The code is correct (probe passed) |
+| 4 | Test gap | P1-AC24 | `src/opportunity_watch/state.py:39` | Mutant T06 survives: tests compare redirect ids only with each other, so SHA-256 is not asserted |
+| 5 | Spec-precision gap | P1-AC27 | `src/opportunity_watch/resolve.py:37` | "Link" is not defined. The code sees only double-quoted, lowercase `href`. A page with a second site link in single quotes is accepted (reproduced), although it has two links |
+| 6 | Spec-precision gap | P1-AC24 | `src/opportunity_watch/state.py:36-39` | The separator between the hashed fields is not specified, so no exact hash can be derived from the spec alone |
+| 7 | Spec-precision gap | P1-AC21 / AC32 | `src/opportunity_watch/run.py:126` | The spec does not say whether a query with discarded results "completed without error". The code treats it as failed, so the run counts no miss (the cautious reading) |
+
+### Spec-anchored acceptance criteria
+
+| AC | Spec-defined outcome | `file:line` + assertion | Status |
+| --- | --- | --- | --- |
+| P1-AC7 (amended) | Fallback fails, times out or gives no usable verdict: excluded, logged, not stored, retried | `tests/test_run.py:274-278` - `stored(1).id not in world.seen()`, `"type: validation (excluded)"`, `"excluded=1"`; retry `:283`; `tests/test_validate.py` `test_fallback_failures_raise_validation_failed` has no null-content case | ❌ Code bug (gap 1) |
+| P1-AC8 (amended) | SHA-256 of the normalized URL, except redirects | `tests/test_state.py:70-71` - `opportunity_id(...) == sha256(...).hexdigest()`; `tests/test_run.py:371` - redirect stored under `rid(1)` | ✅ |
+| P1-AC21 (amended) | Misses count only without failed queries and without excluded redirects | `tests/test_run.py:228` - `miss_count == 2` (failed query); `:458` - `miss_count == 2` (excluded redirect, three failing steps); `:242` - `miss_count == 3` (clean run) | ⚠️ Code correct, test gap 3 |
+| P1-AC24 | Id = SHA-256 of site, title, snippet; whitespace collapsed, case ignored; URL added only when the snippet is empty | `tests/test_state.py:264` - equal ids for a new token, query, case, whitespace; `:272` - different ids for another site, title, snippet; `:278-279` - empty snippet uses the URL | ⚠️ Code correct, test gap 4, precision gap 6 |
+| P1-AC25 | Redirect false positive stored under its id; no Brave request | `tests/test_run.py:371-372` - `{...} == {rid(1): "false_positive"}`, `world.brave_urls == []` | ✅ |
+| P1-AC26 | Genuine: request `https://search.brave.com` + URL in the same run | `tests/test_run.py:380` - `world.brave_urls == [resolve.BRAVE_URL + TOKEN]`; `tests/test_resolve.py:61` - `url == "https://search.brave.com/go/v1/AbC-123"` | ✅ |
+| P1-AC27 | Exactly one distinct `http(s)` link on the site or a subdomain; else failure | `tests/test_resolve.py:78` - `resolve.resolve(TOKEN, SITE) == expected` (6 cases); `:96-97` - `pytest.raises(resolve.ResolveError)` (7 cases: expired 200, two links, other hosts, lookalikes, 429, timeout) | ✅ with precision gap 5 |
+| P1-AC28 | Known real URL: link, count as found, no second classification, verdict and `notified` kept | `tests/test_run.py:430` - `world.jev_urls == [TOKEN]`; `:433-438` - `(verdict, notified, miss_count, redirect_ids) == (verdict, notified, 0, [rid(1)])` | ✅ |
+| P1-AC29 | Unknown real URL: classified again; second verdict stored under the real id, real URL, redirect id linked | `tests/test_run.py:381-389` - `jev_urls == [TOKEN, url(1)]`, id and `(url, verdict, notified, redirect_ids)`; `:403-407` - second verdict `false_positive` wins | ✅ |
+| P1-AC30 | Resolve or second classification fails: excluded, failure with its title, neither id stored, retried | `tests/test_run.py:457` - only the seeded id stored; `:461-463` - type, `"Edital 1" in alert["body"]`, `"excluded=1 failures=1"`; `:469-470` - retried | ❌ Code bug (gap 2) |
+| P1-AC31 | Known redirect id: counted as found; no Jev or Brave | `tests/test_run.py:418-421` - `([], [], [])`, `miss_count == 0`, `last_seen == TODAY` | ✅ |
+| P1-AC32 | Other URLs discarded; one search failure per affected query with the count | `tests/test_search.py:79-87` - four URLs kept, one failure `("search", bad)`, `message.startswith("2 result(s) discarded")` | ✅ |
+| P2b-AC1 (amended) | One failure report when a query had discards or a redirect was not resolved | `tests/test_run.py:460-461` - `(alert,) = world.emails_to(MAINTAINERS)`, `type: resolve (excluded)`; discards: search failure (`tests/test_search.py:85-87`) uses the path asserted at `tests/test_run.py:230-231`; end-to-end probe passed | ✅ |
+
+### Edge cases about redirect results
+
+- [x] Same opportunity as a direct URL and as redirects: one entry, real URL classified once. `tests/test_run.py:485-490` - `jev_urls == [TOKEN, url(1), NEW_TOKEN]`, both redirect ids linked, `mail["body"].count(url(1)) == 1`; `:498` - `jev_urls.count(url(1)) == 1` when it fails
+- [ ] Old `/go/v1/` entries: removed by hand in T27, not checked here. `data/seen.json` still holds 885, of which 2 are genuine and open, so their dead links stay in the README until T27 or until they expire
+
+### Regression check
+
+| AC | `file:line` + assertion | Status |
+| --- | --- | --- |
+| P1-AC3 | `tests/test_search.py:40` - `[r.title for r in results] == ["Kept"]` | ✅ |
+| P1-AC4 | `tests/test_run.py:210` - `world.jev_urls == []` for a stored id | ✅ |
+| P1-AC5 | `tests/test_run.py:263-265` - `false_positive`, not in README, no email | ✅ |
+| P1-AC9 | `tests/test_state.py:176` - pending is `["new"]` | ✅ |
+| P1-AC10 | `tests/test_run.py:180-182`, `tests/test_notify.py:65-69` - one email, `To == SENDER`, recipients only in the envelope | ✅ |
+| P1-AC13 | `tests/test_state.py:130-131`, `tests/test_run.py:242-243` | ✅ |
+| P1-AC14 | `tests/test_state.py:147-148` - `purged == ["day31"]` | ✅ |
+| P1-AC19 | `tests/test_run.py:252-255` - in README and email, one alert | ✅ |
+| P1-AC22 | `tests/test_state.py:155-156` - `(0, "2026-10-07", True)`, open; probe: also restored through a linked redirect id | ✅ |
+| P1-AC23 | `tests/test_run.py:221`, `:291`, `:346` - `notified` True after a send, False after a failed or skipped one | ✅ |
+| AD-001 | `tests/test_run.py:184`, `:296`, `:313` - `assert_no_address(capsys)`; the diff puts no address list in any output | ✅ |
+
+### Discrimination sensor
+
+Each mutant ran the full suite in its own scratch copy. Isolation was proved twice: the copy's `run.__file__` was the scratch path, and an obviously breaking change (`1 / 0` in the copied `resolve.py`) gave 3 collection errors. The unmutated copy passed 134 tests.
+
+| # | File:line | Mutation | Outcome |
+| --- | --- | --- | --- |
+| R01 | `run.py:126` | Ignore excluded redirects when counting misses | Killed |
+| R02 | `run.py:103` | Any excluded result blocks miss counting | **Survived** - real gap 3 |
+| R03 | `run.py:82` | No title in resolve failures | Killed |
+| R04 | `run.py:63` | No title in validation failures | Killed |
+| R05 | `run.py:91` | Do not link the redirect id | Killed |
+| R06 | `run.py:88` | Second classification keeps the token URL | Killed |
+| R07 | `run.py:65` | Do not remember failed ids | Killed |
+| R08 | `run.py:97` | Direct results before redirects | Killed |
+| R09 | `run.py:67` | Resolve false positives too | Killed |
+| R10 | `run.py:47` | Do not look up entries new in this run | Killed |
+| R11 | `run.py:100` | Count the redirect id as found, not its entry | Killed |
+| R12 | `run.py:84` | Resolve failure not marked excluded | Killed |
+| R13 | `run.py:67-68` | Never resolve | Killed |
+| R14 | `run.py:37` | Redirect id from the URL | Killed |
+| T01 | `state.py:37-38` | Never add the URL for an empty snippet | Killed |
+| T02 | `state.py:37-38` | Always add the URL | Killed |
+| T03 | `state.py:36` | Case-sensitive id | Killed |
+| T04 | `state.py:36` | Inner whitespace not collapsed | Killed |
+| T05 | `state.py:36` | Leave out the site | Killed |
+| T06 | `state.py:39` | MD5 instead of SHA-256 | **Survived** - real gap 4 |
+| T07 | `state.py:62` | `find` ignores linked ids | Killed |
+| T08 | `state.py:66` | `link` adds duplicates | Killed |
+| V01 | `resolve.py:40` | Accept several links | Killed |
+| V02 | `resolve.py:28` | Accept lookalike hosts | Killed |
+| V03 | `resolve.py:28` | Subdomains only | Killed |
+| V04 | `resolve.py:34` | Ignore HTTP error status | Killed |
+| V05 | `resolve.py:37` | Repeated link not merged | Killed |
+| V06 | `resolve.py:37` | HTML entities not decoded | Killed |
+| V07 | `resolve.py:38` | No host check | Killed |
+| V08 | `resolve.py:37` | `https` links only | Killed |
+| Q01 | `search.py:22` | Discard redirects | Killed |
+| Q02 | `search.py:46` | Discards not counted | Killed |
+| Q03 | `search.py:46-47` | Unusable URLs kept | Killed |
+| Q04 | `search.py:58` | Wrong discard count | Killed |
+| Q05 | `search.py:22` | Discard `http://` URLs | Killed |
+
+**Sensor depth**: expanded. 35 injected, 33 killed, 2 survived, 0 equivalent.
+
+### Gate and scope
+
+- **Gate**: `uv run ruff check . && uv run ruff format --check . && uv run pytest -q`: ruff check clean, 18 files formatted, 134 passed, 0 failed, 0 skipped.
+- **Tests**: 88 before (`0c9212d`), 134 after (+46). No assertion was removed or weakened.
+- **Tasks**: all "Done when" boxes of T20-T26 are ticked.
+- **Code quality**: the diff is small, follows the existing style and stays in scope. One stale comment: `run.py:25` says the summary logs only counts, queries and URLs, but it now also logs result titles.
+- **Not checked**: Brave's real page format and token lifetime, OpenRouter, Gmail and the workflow (no live calls). Also read but not tested: `requests.get` follows HTTP redirects, so if Brave ever redirects straight to the real page, `resolve` reads that page's links instead.
+
+### Fix plan
+
+1. **P1-AC7**: treat a non-string `content` as an unusable answer in `_call_free_fallback`. Done when a null-content case raises `ValidationFailed` and a run-level test completes with the candidate excluded.
+2. **P1-AC30**: record a failure with its own title for every redirect excluded because its real URL already failed in this run, still classifying that URL once. Done when two redirects with different titles both appear in the alert. The count at `tests/test_run.py:501` must change with it.
+3. **P1-AC21**: add a run-level test in which an excluded direct result still counts a miss (kills R02).
+4. **P1-AC24**: specify the hashed string, then assert one literal SHA-256 value (kills T06).
+
+---
+
+# OPW-01 to OPW-11 (T1-T18), validated 2026-10-08
+
+The evidence below is unchanged. Its line numbers refer to the files at that time (`b4aa2b5` plus the iteration-2 test changes), and its P1-AC7 result is superseded by OPW-12 gap 1.
+
+**T1-T18 verdict**: PASS ✅ (iteration 2; the fixes were test-only, production code unchanged)
 
 **Date**: 2026-10-08
 **Spec**: `.specs/features/opportunity-watch/spec.md`
@@ -156,7 +292,7 @@ Run in isolated copies under the session scratchpad (`.../scratchpad/verifier/<m
 | M21 | `notify.py:67` | drop the empty-maintainer-list warning | ✅ Killed in iteration 2 (iteration 1: survived) |
 
 **Sensor depth**: expanded (22 mutants; data-integrity and AD-001 paths).
-**Result**: iteration 2: 21 killed, 0 survived, 1 equivalent (M10) → PASS ✅. Iteration 1 was 18 killed, 3 survived.
+**T1-T18 sensor outcome**: iteration 2: 21 killed, 0 survived, 1 equivalent (M10) → PASS ✅. Iteration 1 was 18 killed, 3 survived.
 
 **Real-tree isolation (iteration 2)**: before the sensor, `git status --porcelain` showed `M` on the three fixed test files and `??` on `validation.md` and `latest_session.md`. Afterwards it showed the same entries plus ` M CLAUDE.md`. That `CLAUDE.md` edit was made outside the sensor while it was running. It updates the "Status" and "Spec tooling" docs and applies the iteration-1 finding that `validate_state.py` must run from the repo root. The sensor only writes under the scratchpad. `git status -- src tests config .github README.md pyproject.toml uv.lock` showed only the three fixed test files, so the code under test was unchanged.
 
@@ -229,7 +365,7 @@ All three fixes were applied in iteration 2 and verified (their mutants are now 
 
 ---
 
-## Summary
+## Summary (T1-T18)
 
 **Overall**: ✅ Ready for T19. All code-level checks pass. Live e2e is still pending.
 

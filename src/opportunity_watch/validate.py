@@ -1,3 +1,5 @@
+"""Classify a candidate as genuine or false positive with Jev, falling back to a free model."""
+
 import re
 from dataclasses import dataclass
 
@@ -93,7 +95,15 @@ def _call_free_fallback(candidate: Candidate, snippet: str) -> FallbackAnswer:
     try:
         content = _post(CHAT_URL, payload)["choices"][0]["message"]["content"]
         match = re.match(r"\W*(sim|não|nao)\b", content.strip().lower())
-    except (requests.RequestException, ValueError, KeyError, IndexError, TypeError) as e:
+    # hazard: the API can answer with null content, which has no strip (P1-AC7).
+    except (
+        requests.RequestException,
+        ValueError,
+        KeyError,
+        IndexError,
+        TypeError,
+        AttributeError,
+    ) as e:
         raise ValidationFailed(f"{type(e).__name__}: {e}") from e
     if not match:
         raise ValidationFailed(f"unusable answer: {content[:80]!r}")

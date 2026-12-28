@@ -22,7 +22,7 @@ TIMEZONE = ZoneInfo("America/Sao_Paulo")
 
 
 def _print_summary(summary: RunSummary, partial: bool = False) -> None:
-    # invariant: counts, queries and candidate URLs only, never an address (AD-001).
+    # invariant: counts, queries, candidate URLs and titles only, never an address (AD-001).
     for f in summary.failures:
         print(f"failure: type={f.type} excluded={f.excluded} target={f.target} error={f.message}")
     print(
@@ -42,6 +42,9 @@ def _judge_results(
 ) -> tuple[set[str], list[Candidate], bool]:
     fresh = state.SeenStore({})
     failed_ids = set()
+
+    def exclude(type_: str, target: str, message: str) -> None:
+        summary.failures.append(FailureRecord(type_, target, message, utc_timestamp(), True))
 
     def judge(id_: str, raw: RawResult) -> str | None:
         known_id = store.find(id_) or fresh.find(id_)
@@ -75,17 +78,14 @@ def _judge_results(
         try:
             real_url = resolve.resolve(raw.url, raw.source_site)
         except resolve.ResolveError as e:
-            summary.failures.append(
-                FailureRecord(
-                    type="resolve",
-                    target=raw.url,
-                    message=f"{raw.title}: {e}",
-                    timestamp=utc_timestamp(),
-                    excluded=True,
-                )
-            )
+            exclude("resolve", raw.url, f"{raw.title}: {e}")
             return None
-        entry_id = judge(state.opportunity_id(real_url), replace(raw, url=real_url))
+        real_id = state.opportunity_id(real_url)
+        if real_id in failed_ids:
+            # why: each excluded redirect is reported with its own title (P1-AC30).
+            exclude("validation", real_url, f"{raw.title}: classification already failed this run")
+            return None
+        entry_id = judge(real_id, replace(raw, url=real_url))
         if entry_id:
             owner = store if entry_id in store.opportunities else fresh
             owner.link(entry_id, redirect_id)

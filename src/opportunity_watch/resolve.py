@@ -10,6 +10,7 @@ BRAVE_URL = "https://search.brave.com"
 REDIRECT_PREFIX = "/go/v1/"
 HEADERS = {"User-Agent": "Mozilla/5.0"}
 TIMEOUT_SECONDS = 30
+LINK_PATTERN = re.compile(r"""href=(?P<quote>["'])(?P<url>https?://.+?)(?P=quote)""")
 
 
 class ResolveError(Exception):
@@ -34,7 +35,7 @@ def resolve(url: str, source_site: str) -> str:
         response.raise_for_status()
     except requests.RequestException as e:
         raise ResolveError(f"{type(e).__name__}: {e}") from e
-    links = {html.unescape(u) for u in re.findall(r'href="(https?://[^"]+)"', response.text)}
+    links = {html.unescape(m["url"]) for m in LINK_PATTERN.finditer(response.text)}
     matches = [u for u in links if _is_on_site(u, source_site)]
     # hazard: Brave answers 200 for expired tokens too; only a single site link counts (P1-AC27).
     if len(matches) != 1:

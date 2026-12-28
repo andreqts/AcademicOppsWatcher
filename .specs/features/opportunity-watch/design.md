@@ -199,6 +199,7 @@ graph TD
 - `found_ids` passed to `apply_run` holds stored entry ids, never bare redirect ids that are linked to another entry.
 - `count_misses` is True only when there was no search failure and no redirect result was excluded (P1-AC21).
 - A direct result whose id was already added by a redirect in this run is not classified again.
+- A real URL whose classification failed is not classified again in the same run; every further redirect that resolves to it gets its own `FailureRecord` with its title.
 - `report` and `notify` need no change: every genuine entry they receive has a real URL.
 
 ### `run` (orchestrator)

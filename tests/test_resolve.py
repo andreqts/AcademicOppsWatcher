@@ -83,15 +83,30 @@ def test_single_link_on_the_source_site_is_returned(brave, links, expected):
     [
         (HTTP_OK, "<p>This link could not be opened. It may have expired</p>"),
         (HTTP_OK, page(REAL_URL, "https://unila.edu.br/other")),
+        (HTTP_OK, page(REAL_URL) + "<a href='https://unila.edu.br/other'>x</a>"),
         (HTTP_OK, page(BRAVE_LINK, "https://ifpr.edu.br/e/1")),
         (HTTP_OK, page("https://evilunila.edu.br/e/1")),
         (HTTP_OK, page("https://unila.edu.br.example.com/e/1")),
         (HTTP_TOO_MANY_REQUESTS, page(REAL_URL)),
         requests.Timeout("timed out"),
     ],
-    ids=["expired", "two-links", "other-hosts", "lookalike", "lookalike-suffix", "429", "timeout"],
+    ids=[
+        "expired",
+        "two-links",
+        "two-links-mixed-quotes",
+        "other-hosts",
+        "lookalike",
+        "lookalike-suffix",
+        "429",
+        "timeout",
+    ],
 )
 def test_unusable_answers_raise_resolve_error(brave, outcome):
     brave.outcome = outcome
     with pytest.raises(resolve.ResolveError):
         resolve.resolve(TOKEN, SITE)
+
+
+def test_link_in_single_quotes_is_returned(brave):
+    brave.outcome = (HTTP_OK, f"<a href='{REAL_URL}'>x</a>")
+    assert resolve.resolve(TOKEN, SITE) == REAL_URL

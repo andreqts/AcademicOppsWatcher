@@ -498,4 +498,34 @@ def test_real_url_whose_classification_fails_is_not_classified_again_in_the_run(
     assert world.jev_urls.count(url(1)) == 1
     assert world.seen() == {}
     (alert,) = world.sent
-    assert alert["to"] == MAINTAINERS and alert["body"].count("(excluded)") == 1
+    assert alert["to"] == MAINTAINERS and alert["body"].count("(excluded)") == 2
+
+
+def test_every_redirect_excluded_by_the_same_failed_url_is_reported_with_its_title(world, capsys):
+    world.hits[Q1] = [redirect_hit(1, TOKEN), redirect_hit(2, NEW_TOKEN)]
+    world.links = {TOKEN: url(1), NEW_TOKEN: url(1)}
+    world.jev[url(1)] = FakeResponse(503)
+    world.fallback[url(1)] = FakeResponse(500)
+    assert run.main() == 0
+    assert world.jev_urls.count(url(1)) == 1
+    (alert,) = world.emails_to(MAINTAINERS)
+    assert "Edital 1: " in alert["body"] and "Edital 2: " in alert["body"]
+    assert "excluded=2 failures=2" in capsys.readouterr().out
+
+
+def test_excluded_direct_result_still_counts_misses(world):
+    world.seed(stored(9, notified=True, miss_count=1))
+    world.hits[Q1] = [hit(1)]
+    world.jev[url(1)] = FakeResponse(503)
+    world.fallback[url(1)] = FakeResponse(500)
+    assert run.main() == 0
+    assert world.seen()[stored(9).id]["miss_count"] == 2
+
+
+def test_fallback_answer_without_text_excludes_only_that_candidate(world):
+    world.hits[Q1] = [hit(1), hit(2)]
+    world.jev[url(1)] = FakeResponse(503)
+    world.fallback[url(1)] = None
+    assert run.main() == 0
+    assert list(world.seen()) == [stored(2).id]
+    assert url(2) in world.readme()
