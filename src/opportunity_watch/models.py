@@ -1,4 +1,6 @@
-from dataclasses import dataclass
+"""Data models shared by every step of the daily run (design.md, Data Models)."""
+
+from dataclasses import dataclass, field
 from datetime import UTC, datetime
 from typing import Literal
 
@@ -23,6 +25,7 @@ class Candidate:
     miss_count: int
     verdict: Literal["genuine", "false_positive"]
     notified: bool
+    redirect_ids: list[str] = field(default_factory=list)
 
 
 @dataclass
@@ -38,7 +41,7 @@ class ValidationResult:
 # dataclass field without a default cannot follow one with a default.
 @dataclass
 class FailureRecord:
-    type: Literal["search", "validation", "email", "config", "unexpected"]
+    type: Literal["search", "validation", "resolve", "email", "config", "unexpected"]
     # invariant: never an email address (AD-001).
     target: str
     message: str

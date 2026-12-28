@@ -1,3 +1,5 @@
+"""Unit tests for running the site queries (search.py)."""
+
 from ddgs.exceptions import DDGSException, RatelimitException
 
 from opportunity_watch import search
@@ -52,3 +54,34 @@ def test_zero_results_is_not_a_failure(monkeypatch):
     q = "site:unioeste.br z"
     fake_ddgs(monkeypatch, {q: DDGSException("No results found.")})
     assert search.run_searches([q]) == ([], [])
+
+
+def test_unusable_urls_are_discarded_with_one_failure_per_affected_query(monkeypatch):
+    bad, good = "site:unila.edu.br x", "site:ifpr.edu.br y"
+    urls = [
+        "https://unila.edu.br/1",
+        "/go/v2/abc",
+        "http://unila.edu.br/2",
+        "ftp://unila.edu.br/3",
+        "/go/v1/token",
+    ]
+    fake_ddgs(
+        monkeypatch,
+        {
+            bad: [{"title": "T", "href": u, "body": ""} for u in urls],
+            good: [
+                {"title": "Kept", "href": "https://ifpr.edu.br/k", "body": ""},
+                {"title": "", "href": "https://ifpr.edu.br/no-title", "body": ""},
+            ],
+        },
+    )
+    results, failures = search.run_searches([bad, good])
+    assert [r.url for r in results] == [
+        "https://unila.edu.br/1",
+        "http://unila.edu.br/2",
+        "/go/v1/token",
+        "https://ifpr.edu.br/k",
+    ]
+    ((type_, target, message),) = [(f.type, f.target, f.message) for f in failures]
+    assert (type_, target) == ("search", bad)
+    assert message.startswith("2 result(s) discarded")

@@ -1,7 +1,19 @@
+"""Unit tests for opportunity identity and the seen.json store (state.py)."""
+
+import json
 from datetime import date, timedelta
 
-from opportunity_watch.models import Candidate
-from opportunity_watch.state import SeenStore, load_seen, normalize_url, opportunity_id
+import pytest
+
+from opportunity_watch.models import Candidate, RawResult
+from opportunity_watch.state import (
+    PURGE_AFTER_DAYS,
+    SeenStore,
+    load_seen,
+    normalize_url,
+    opportunity_id,
+    redirect_id,
+)
 
 TODAY = date(2026, 10, 7)
 
@@ -76,8 +88,6 @@ def test_save_load_round_trip_preserves_every_field(tmp_path):
 
 
 def test_save_writes_the_design_json_shape(tmp_path):
-    import json
-
     path = tmp_path / "seen.json"
     store_with(make("a")).save(str(path))
     assert json.loads(path.read_text()) == {
@@ -91,6 +101,7 @@ def test_save_writes_the_design_json_shape(tmp_path):
                 "miss_count": 0,
                 "verdict": "genuine",
                 "notified": False,
+                "redirect_ids": [],
             }
         }
     }
@@ -175,3 +186,94 @@ def test_unmarked_ids_stay_pending_after_reload(tmp_path):
     path = str(tmp_path / "seen.json")
     store_with(make("a"), make("b")).save(path)
     assert [c.id for c in load_seen(path).pending_notification()] == ["a", "b"]
+
+
+# T20: redirect_ids persistence (P1-AC28, AC29)
+
+
+def test_entry_saved_without_redirect_ids_loads_with_an_empty_list(tmp_path):
+    path = tmp_path / "seen.json"
+    store_with(make("a")).save(str(path))
+    data = json.loads(path.read_text())
+    del data["opportunities"]["a"]["redirect_ids"]
+    path.write_text(json.dumps(data))
+    assert load_seen(str(path)).opportunities["a"].redirect_ids == []
+
+
+def test_redirect_ids_survive_save_and_load(tmp_path):
+    path = tmp_path / "seen.json"
+    store = store_with(make("a"))
+    store.opportunities["a"].redirect_ids = ["r1", "r2"]
+    store.save(str(path))
+    assert load_seen(str(path)).opportunities["a"].redirect_ids == ["r1", "r2"]
+
+
+# T21: find and link (P1-AC28, AC31)
+
+
+def test_find_returns_the_entry_stored_under_or_linked_to_an_id():
+    store = store_with(make("a"), make("b", "false_positive"))
+    store.link("b", "r1")
+    assert store.find("a") == "a"
+    assert store.find("r1") == "b"
+    assert store.find("unknown") is None
+
+
+@pytest.mark.parametrize(
+    ("verdict", "notified"), [("genuine", True), ("genuine", False), ("false_positive", False)]
+)
+def test_link_adds_the_redirect_id_once_and_keeps_verdict_and_notified(verdict, notified):
+    store = store_with(make("a", verdict, notified=notified))
+    store.link("a", "r1")
+    store.link("a", "r1")
+    entry = store.opportunities["a"]
+    assert (entry.redirect_ids, entry.verdict, entry.notified) == (["r1"], verdict, notified)
+
+
+def test_redirect_ids_of_a_purged_entry_are_no_longer_found():
+    store = store_with(make("a", last_seen=TODAY - timedelta(days=PURGE_AFTER_DAYS + 1)))
+    store.link("a", "r1")
+    store.apply_run(set(), [], TODAY, True)
+    assert store.find("r1") is None
+
+
+# T22: redirect_id (P1-AC24)
+
+
+def redirect(**changes):
+    fields = {
+        "title": "Edital de Abertura",
+        "url": "/go/v1/token-1",
+        "body": "PSS Professor Substituto",
+        "source_site": "unila.edu.br",
+        "query": "q",
+    }
+    return RawResult(**{**fields, **changes})
+
+
+@pytest.mark.parametrize(
+    "changes",
+    [
+        {"url": "/go/v1/token-2"},
+        {"query": "another query"},
+        {"title": "  EDITAL  de\nabertura "},
+        {"body": "pss\tprofessor   SUBSTITUTO"},
+    ],
+)
+def test_redirect_id_ignores_token_query_case_and_whitespace(changes):
+    assert redirect_id(redirect(**changes)) == redirect_id(redirect())
+
+
+@pytest.mark.parametrize(
+    "changes",
+    [{"source_site": "ifpr.edu.br"}, {"title": "Edital de Resultado"}, {"body": "PSS Técnico"}],
+)
+def test_redirect_id_depends_on_site_title_and_snippet(changes):
+    assert redirect_id(redirect(**changes)) != redirect_id(redirect())
+
+
+@pytest.mark.parametrize("empty", ["", "  \n"])
+def test_redirect_id_includes_the_url_only_when_the_snippet_is_empty(empty):
+    first = redirect_id(redirect(body=empty, url="/go/v1/token-1"))
+    assert first == redirect_id(redirect(body=empty, url="/go/v1/token-1"))
+    assert first != redirect_id(redirect(body=empty, url="/go/v1/token-2"))

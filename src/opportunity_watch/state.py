@@ -1,3 +1,5 @@
+"""Identify opportunities and keep their history in data/seen.json (dedup, staleness, purge)."""
+
 import hashlib
 import json
 import os
@@ -5,7 +7,7 @@ from dataclasses import asdict, dataclass
 from datetime import date
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
-from opportunity_watch.models import Candidate
+from opportunity_watch.models import Candidate, RawResult
 
 STALE_AFTER_MISSES = 3
 PURGE_AFTER_DAYS = 30
@@ -29,6 +31,14 @@ def opportunity_id(url: str) -> str:
     return hashlib.sha256(normalize_url(url).encode()).hexdigest()
 
 
+def redirect_id(raw: RawResult) -> str:
+    # why: a /go/v1/ token changes every run, so the content identifies the result (P1-AC24).
+    parts = [" ".join(p.split()).casefold() for p in (raw.source_site, raw.title, raw.body)]
+    if not parts[-1]:
+        parts.append(raw.url)
+    return hashlib.sha256("\n".join(parts).encode()).hexdigest()
+
+
 @dataclass
 class RunStateResult:
     open: list[Candidate]
@@ -45,6 +55,16 @@ class SeenStore:
 
     def diff_new(self, candidate_ids: list[str]) -> list[str]:
         return [i for i in candidate_ids if i not in self.opportunities]
+
+    def find(self, id_: str) -> str | None:
+        if id_ in self.opportunities:
+            return id_
+        return next((c.id for c in self.opportunities.values() if id_ in c.redirect_ids), None)
+
+    def link(self, id_: str, redirect_id: str) -> None:
+        redirect_ids = self.opportunities[id_].redirect_ids
+        if redirect_id not in redirect_ids:
+            redirect_ids.append(redirect_id)
 
     def apply_run(
         self, found_ids: set[str], new_candidates: list[Candidate], today: date, count_misses: bool
