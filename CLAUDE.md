@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Session start
 
-In every session, check the user's preferences in the mnemosyne memory server once the user's first request arrives and before acting on it. Don't act before that first request: one stored preference says to wait for it. Use `mnemosyne_recall` with `query: "preference"`, `vec_weight: 0`, `fts_weight: 0.5`, `importance_weight: 0.5`, `limit: 10`. hazard: with the default weights, a natural-language query returned 0 results even though preferences were stored. `mnemosyne_persona_list` isn't available on this server.
+In every session, check the user's preferences in the mnemosyne memory server once the user's first request arrives and before acting on it. Agree on the work with the user before doing any of it; only catching up on context (handoff, status docs) needs no permission. A first message that is only a file path (e.g. `claude HANDOFF.md`) means "read it and summarize status and next steps". Use `mnemosyne_recall` with `query: "preference"`, `vec_weight: 0`, `fts_weight: 0.5`, `importance_weight: 0.5`, `limit: 10`. hazard: with the default weights, a natural-language query returned 0 results even though preferences were stored. `mnemosyne_persona_list` isn't available on this server.
 
 ## Status
 
