@@ -726,12 +726,12 @@ T28 → T29
 
 **Done when**:
 
-- [ ] Integration tests, new entries: false positive is stored under the redirect id with no Brave call (P1-AC25); genuine is resolved, classified again with the real URL and stored, published and emailed with that URL, redirect id linked (P1-AC26, AC29); a false positive on the second verdict is stored under the real id and not published (P1-AC29)
-- [ ] Integration tests, known entries: a known redirect id calls neither Jev nor Brave, even with a new token, and resets `miss_count` (P1-AC31); a resolved URL already stored is linked, keeps `verdict` and `notified`, and sends no email, for both a genuine and a `false_positive` entry (P1-AC28)
-- [ ] Integration tests, failures: failed resolution, failed first classification and failed second classification each store nothing, count as excluded, name the title in the failure report, add no miss to other entries, and are retried on the next run (P1-AC7, AC21, AC30, P2b-AC1)
-- [ ] Integration tests, same run: one call returned as a direct URL and as two redirect results gives one entry, one email item and one classification of the real URL, also when that classification fails (edge case)
-- [ ] Existing `tests/test_run.py` tests pass unchanged
-- [ ] Full gate passes; test count only grows
+- [x] Integration tests, new entries: false positive is stored under the redirect id with no Brave call (P1-AC25); genuine is resolved, classified again with the real URL and stored, published and emailed with that URL, redirect id linked (P1-AC26, AC29); a false positive on the second verdict is stored under the real id and not published (P1-AC29)
+- [x] Integration tests, known entries: a known redirect id calls neither Jev nor Brave, even with a new token, and resets `miss_count` (P1-AC31); a resolved URL already stored is linked, keeps `verdict` and `notified`, and sends no email, for both a genuine and a `false_positive` entry (P1-AC28)
+- [x] Integration tests, failures: failed resolution, failed first classification and failed second classification each store nothing, count as excluded, name the title in the failure report, add no miss to other entries, and are retried on the next run (P1-AC7, AC21, AC30, P2b-AC1)
+- [x] Integration tests, same run: one call returned as a direct URL and as two redirect results gives one entry, one email item and one classification of the real URL, also when that classification fails (edge case)
+- [x] Existing `tests/test_run.py` tests pass unchanged
+- [x] Full gate passes; test count only grows
 
 **Tests**: integration
 **Gate**: full
@@ -754,8 +754,8 @@ T28 → T29
 
 **Done when**:
 
-- [ ] The module list, dedupe step and exclusion rule match the code from T20-T25
-- [ ] Build gate passes (end of phase)
+- [x] The module list, dedupe step and exclusion rule match the code from T20-T25
+- [x] Build gate passes (end of phase)
 
 **Tests**: none (documentation - no code layer)
 **Gate**: build

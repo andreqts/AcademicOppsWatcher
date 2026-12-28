@@ -1,3 +1,5 @@
+"""Integration tests for the daily run (run.py): all I/O faked, real files in tmp_path."""
+
 import json
 import os
 import subprocess
@@ -9,8 +11,8 @@ import pytest
 import requests
 from ddgs.exceptions import RatelimitException
 
-from opportunity_watch import config, notify, report, run, search, state, validate
-from opportunity_watch.models import Candidate
+from opportunity_watch import config, notify, report, resolve, run, search, state, validate
+from opportunity_watch.models import Candidate, RawResult
 
 Q1 = 'site:unila.edu.br "professor substituto"'
 Q2 = 'site:ifpr.edu.br "processo seletivo simplificado"'
@@ -30,8 +32,8 @@ def url(n, site="unila.edu.br"):
 
 
 class FakeResponse:
-    def __init__(self, status, body=None):
-        self.status_code, self._body = status, body
+    def __init__(self, status, body=None, text=""):
+        self.status_code, self._body, self.text = status, body, text
 
     def raise_for_status(self):
         if self.status_code >= 400:
@@ -50,6 +52,8 @@ class World:
         self.failing_subjects = []
         self.sent = []
         self.jev_urls = []
+        self.links = {}
+        self.brave_urls = []
         (tmp_path / "config").mkdir()
         (tmp_path / "config" / "queries.yaml").write_text(f"queries:\n  - '{Q1}'\n  - '{Q2}'\n")
         (tmp_path / "README.md").write_text(
@@ -91,6 +95,11 @@ class World:
                 return text
             return FakeResponse(200, {"choices": [{"message": {"content": text}}]})
 
+        def fake_get(target, headers, timeout):
+            world.brave_urls.append(target)
+            real_url = world.links.get(target.removeprefix(resolve.BRAVE_URL))
+            return FakeResponse(200, text=f'<a href="{real_url}">x</a>' if real_url else "expired")
+
         class FakeSMTP:
             def __init__(self, host, port, timeout):
                 pass
@@ -117,6 +126,7 @@ class World:
 
         monkeypatch.setattr(search, "DDGS", FakeDDGS)
         monkeypatch.setattr(validate.requests, "post", fake_post)
+        monkeypatch.setattr(resolve.requests, "get", fake_get)
         monkeypatch.setattr(notify.smtplib, "SMTP_SSL", FakeSMTP)
 
     def seed(self, *candidates):
@@ -336,3 +346,156 @@ def test_empty_recipient_list_updates_readme_and_keeps_items_pending(world, monk
     assert world.seen()[stored(1).id]["notified"] is False
     assert world.sent == []
     assert "warning: recipient list is empty" in capsys.readouterr().out
+
+
+# T25: redirect flow (P1-AC21, AC24 to AC31, P2b-AC1)
+
+TOKEN = "/go/v1/token-1"
+NEW_TOKEN = "/go/v1/token-2"
+REJECTED = 0.1
+
+
+def redirect_hit(n, token=TOKEN, body=None):
+    return {"title": f"Edital {n}", "href": token, "body": body or f"snippet {n}"}
+
+
+def rid(n, body=None):
+    raw = RawResult(f"Edital {n}", TOKEN, body or f"snippet {n}", "unila.edu.br", Q1)
+    return state.redirect_id(raw)
+
+
+def test_redirect_false_positive_is_stored_under_its_redirect_id_without_brave(world):
+    world.hits[Q1] = [redirect_hit(1)]
+    world.jev[TOKEN] = REJECTED
+    assert run.main() == 0
+    assert {id_: e["verdict"] for id_, e in world.seen().items()} == {rid(1): "false_positive"}
+    assert world.brave_urls == []
+    assert world.sent == []
+
+
+def test_genuine_redirect_is_published_and_emailed_with_its_real_url(world, capsys):
+    world.hits[Q1] = [redirect_hit(1)]
+    world.links[TOKEN] = url(1)
+    assert run.main() == 0
+    assert world.brave_urls == [resolve.BRAVE_URL + TOKEN]
+    assert world.jev_urls == [TOKEN, url(1)]
+    ((id_, entry),) = world.seen().items()
+    assert id_ == stored(1).id
+    assert (entry["url"], entry["verdict"], entry["notified"], entry["redirect_ids"]) == (
+        url(1),
+        "genuine",
+        True,
+        [rid(1)],
+    )
+    (mail,) = world.sent
+    assert mail["to"] == RECIPIENTS
+    for text in (mail["body"], world.readme()):
+        assert url(1) in text and "/go/v1/" not in text
+    assert "validated=1 new=1 excluded=0 failures=0" in capsys.readouterr().out
+
+
+def test_second_verdict_with_the_real_url_wins(world):
+    world.hits[Q1] = [redirect_hit(1)]
+    world.links[TOKEN] = url(1)
+    world.jev[url(1)] = REJECTED
+    assert run.main() == 0
+    ((id_, entry),) = world.seen().items()
+    assert (id_, entry["verdict"], entry["redirect_ids"]) == (
+        stored(1).id,
+        "false_positive",
+        [rid(1)],
+    )
+    assert url(1) not in world.readme()
+    assert world.sent == []
+
+
+def test_known_redirect_with_a_new_token_calls_neither_jev_nor_brave(world):
+    entry = stored(1, notified=True, miss_count=2)
+    entry.redirect_ids = [rid(1)]
+    world.seed(entry)
+    world.hits[Q1] = [redirect_hit(1, NEW_TOKEN)]
+    assert run.main() == 0
+    assert (world.jev_urls, world.brave_urls, world.sent) == ([], [], [])
+    assert list(world.seen()) == [entry.id]
+    assert world.seen()[entry.id]["miss_count"] == 0
+    assert world.seen()[entry.id]["last_seen"] == TODAY.isoformat()
+
+
+@pytest.mark.parametrize(("verdict", "notified"), [("genuine", True), ("false_positive", False)])
+def test_redirect_resolving_to_a_known_url_is_linked_without_a_new_email(world, verdict, notified):
+    world.seed(stored(1, verdict, notified=notified, miss_count=1))
+    world.hits[Q1] = [redirect_hit(1)]
+    world.links[TOKEN] = url(1)
+    assert run.main() == 0
+    assert world.jev_urls == [TOKEN]
+    ((id_, entry),) = world.seen().items()
+    assert id_ == stored(1).id
+    assert (entry["verdict"], entry["notified"], entry["miss_count"], entry["redirect_ids"]) == (
+        verdict,
+        notified,
+        0,
+        [rid(1)],
+    )
+    assert world.sent == []
+
+
+@pytest.mark.parametrize(
+    ("failing_step", "failure_type"),
+    [("first", "validation"), ("resolve", "resolve"), ("second", "validation")],
+)
+def test_failed_redirect_is_excluded_reported_and_retried(
+    world, capsys, failing_step, failure_type
+):
+    world.seed(stored(9, notified=True, miss_count=2))
+    world.hits[Q1] = [redirect_hit(1)]
+    failing_url = {"first": TOKEN, "second": url(1)}.get(failing_step)
+    if failing_step != "resolve":
+        world.links[TOKEN] = url(1)
+        world.jev[failing_url] = FakeResponse(503)
+        world.fallback[failing_url] = FakeResponse(500)
+    assert run.main() == 0
+    assert list(world.seen()) == [stored(9).id]
+    assert world.seen()[stored(9).id]["miss_count"] == 2
+    assert world.emails_to(RECIPIENTS) == []
+    (alert,) = world.emails_to(MAINTAINERS)
+    assert f"type: {failure_type} (excluded)" in alert["body"]
+    assert "Edital 1" in alert["body"]
+    assert "excluded=1 failures=1" in capsys.readouterr().out
+
+    world.links[TOKEN] = url(1)
+    world.jev.clear()
+    world.sent.clear()
+    assert run.main() == 0
+    assert world.seen()[stored(1).id]["verdict"] == "genuine"
+    assert url(1) in world.emails_to(RECIPIENTS)[0]["body"]
+
+
+def same_call_three_ways(world):
+    world.hits[Q1] = [
+        hit(1),
+        redirect_hit(1, TOKEN, "one snippet"),
+        redirect_hit(1, NEW_TOKEN, "another snippet"),
+    ]
+    world.links = {TOKEN: url(1), NEW_TOKEN: url(1)}
+
+
+def test_same_call_as_direct_and_redirect_results_is_one_entry(world):
+    same_call_three_ways(world)
+    assert run.main() == 0
+    assert world.jev_urls == [TOKEN, url(1), NEW_TOKEN]
+    ((id_, entry),) = world.seen().items()
+    assert id_ == stored(1).id
+    assert entry["redirect_ids"] == [rid(1, "one snippet"), rid(1, "another snippet")]
+    (mail,) = world.sent
+    assert mail["body"].count(url(1)) == 1
+
+
+def test_real_url_whose_classification_fails_is_not_classified_again_in_the_run(world):
+    same_call_three_ways(world)
+    world.jev[url(1)] = FakeResponse(503)
+    world.fallback[url(1)] = FakeResponse(500)
+    assert run.main() == 0
+    assert world.jev_urls.count(url(1)) == 1
+    assert world.seen() == {}
+    (alert,) = world.sent
+    assert alert["to"] == MAINTAINERS and alert["body"].count("(excluded)") == 1

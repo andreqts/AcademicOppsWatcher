@@ -1,8 +1,17 @@
-from datetime import datetime
+"""Orchestrate the daily run: search, classify, publish, notify and save the state."""
+
+from dataclasses import replace
+from datetime import date, datetime
 from zoneinfo import ZoneInfo
 
-from opportunity_watch import config, notify, report, search, state, validate
-from opportunity_watch.models import Candidate, FailureRecord, RunSummary, utc_timestamp
+from opportunity_watch import config, notify, report, resolve, search, state, validate
+from opportunity_watch.models import (
+    Candidate,
+    FailureRecord,
+    RawResult,
+    RunSummary,
+    utc_timestamp,
+)
 
 QUERIES_PATH = "config/queries.yaml"
 SEEN_PATH = "data/seen.json"
@@ -24,22 +33,20 @@ def _print_summary(summary: RunSummary, partial: bool = False) -> None:
     )
 
 
-def _run(summary: RunSummary, recipients: list[str], maintainers: list[str]) -> None:
-    queries = config.load_queries(QUERIES_PATH)
-    summary.queries_run = len(queries)
-    raw_results, search_failures = search.run_searches(queries)
-    summary.failures.extend(search_failures)
+def _result_id(raw: RawResult) -> str:
+    return state.redirect_id(raw) if resolve.is_redirect(raw.url) else state.opportunity_id(raw.url)
 
-    first_result = {}
-    for raw in raw_results:
-        first_result.setdefault(state.opportunity_id(raw.url), raw)
-    summary.candidates_found = len(first_result)
 
-    store = state.load_seen(SEEN_PATH)
-    today = datetime.now(TIMEZONE).date()
-    new_candidates = []
-    for id_ in store.diff_new(list(first_result)):
-        raw = first_result[id_]
+def _judge_results(
+    results: dict[str, RawResult], store: state.SeenStore, today: date, summary: RunSummary
+) -> tuple[set[str], list[Candidate], bool]:
+    fresh = state.SeenStore({})
+    failed_ids = set()
+
+    def judge(id_: str, raw: RawResult) -> str | None:
+        known_id = store.find(id_) or fresh.find(id_)
+        if known_id or id_ in failed_ids:
+            return known_id
         candidate = Candidate(
             id=id_,
             title=raw.title,
@@ -52,16 +59,72 @@ def _run(summary: RunSummary, recipients: list[str], maintainers: list[str]) -> 
             notified=False,
         )
         result, failures = validate.classify(candidate, raw.body)
-        summary.failures.extend(failures)
+        # why: a redirect token is a dead link by the time the report is read; the title is not.
+        summary.failures.extend(replace(f, message=f"{raw.title}: {f.message}") for f in failures)
         if result.verdict == "failed":
-            summary.excluded_count += 1
-            continue
+            failed_ids.add(id_)
+            return None
+        if result.verdict == "genuine" and resolve.is_redirect(raw.url):
+            return judge_resolved(id_, raw)
         summary.validated_count += 1
         candidate.verdict = result.verdict
-        new_candidates.append(candidate)
+        fresh.opportunities[id_] = candidate
+        return id_
 
-    # why: a run with a failed query must not count toward the 3-miss rule (P1-AC21).
-    run_state = store.apply_run(set(first_result), new_candidates, today, not search_failures)
+    def judge_resolved(redirect_id: str, raw: RawResult) -> str | None:
+        try:
+            real_url = resolve.resolve(raw.url, raw.source_site)
+        except resolve.ResolveError as e:
+            summary.failures.append(
+                FailureRecord(
+                    type="resolve",
+                    target=raw.url,
+                    message=f"{raw.title}: {e}",
+                    timestamp=utc_timestamp(),
+                    excluded=True,
+                )
+            )
+            return None
+        entry_id = judge(state.opportunity_id(real_url), replace(raw, url=real_url))
+        if entry_id:
+            owner = store if entry_id in store.opportunities else fresh
+            owner.link(entry_id, redirect_id)
+        return entry_id
+
+    found_ids = set()
+    redirect_excluded = False
+    # why: redirects first, because their tokens expire (design.md, Redirect flow).
+    for id_, raw in sorted(results.items(), key=lambda r: not resolve.is_redirect(r[1].url)):
+        entry_id = judge(id_, raw)
+        if entry_id:
+            found_ids.add(entry_id)
+        else:
+            summary.excluded_count += 1
+            redirect_excluded = redirect_excluded or resolve.is_redirect(raw.url)
+    return found_ids, list(fresh.opportunities.values()), redirect_excluded
+
+
+def _run(summary: RunSummary, recipients: list[str], maintainers: list[str]) -> None:
+    queries = config.load_queries(QUERIES_PATH)
+    summary.queries_run = len(queries)
+    raw_results, search_failures = search.run_searches(queries)
+    summary.failures.extend(search_failures)
+
+    first_result = {}
+    for raw in raw_results:
+        first_result.setdefault(_result_id(raw), raw)
+    summary.candidates_found = len(first_result)
+
+    store = state.load_seen(SEEN_PATH)
+    today = datetime.now(TIMEZONE).date()
+    found_ids, new_candidates, redirect_excluded = _judge_results(
+        first_result, store, today, summary
+    )
+
+    # why: a run with a failed query or an unresolved link must not count toward the
+    # 3-miss rule (P1-AC21).
+    count_misses = not search_failures and not redirect_excluded
+    run_state = store.apply_run(found_ids, new_candidates, today, count_misses)
     report.update_readme(README_PATH, report.render_section(run_state.open))
 
     pending = store.pending_notification()

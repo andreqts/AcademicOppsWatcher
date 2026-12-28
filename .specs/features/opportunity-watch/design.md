@@ -1,7 +1,7 @@
 # Opportunity Watch Design
 
 **Spec**: `.specs/features/opportunity-watch/spec.md`
-**Status**: Draft
+**Status**: Implemented (T1-T18 and T20-T26; live checks and rollout pending in `tasks.md`)
 
 ---
 
@@ -20,7 +20,7 @@ graph TD
         LoadQueries[config: load queries.yaml and address lists] --> RunSearches[search.run_searches]
         RunSearches -->|per-query failure| FailureSearch[FailureRecord: search]
         RunSearches --> DedupeInRun[state: drop results missing title or URL, hash URLs, merge duplicates within this run]
-        DedupeInRun --> DiffNew[state.SeenStore.diff_new: split unseen ids - need classifying - from already-seen ids]
+        DedupeInRun --> DiffNew[state.SeenStore.find: split unseen ids - need classifying - from already-seen ids]
         DiffNew -->|already-seen ids, genuine or false_positive - never re-classified| ApplyRunState
         DiffNew -->|new ids| TryJev[validate.classify: try Jev]
 
@@ -124,7 +124,7 @@ None - this is the first feature in a new repository. Nothing to reuse yet; this
   - `SeenStore.find(id_: str) -> str | None` - the id of the entry stored under `id_` or linked to it through `redirect_ids`, else `None` (P1-AC28, AC31)
   - `SeenStore.link(id_: str, redirect_id: str) -> None` - adds a redirect id to a stored entry (P1-AC28)
   - `load_seen(path: str) -> SeenStore`
-  - `SeenStore.diff_new(candidate_ids: list[str]) -> list[str]` - ids not present in the store, i.e. the ones that still need classifying (P1-AC4)
+  - `SeenStore.diff_new(candidate_ids: list[str]) -> list[str]` - ids not present in the store (P1-AC4). Not used by `run` since T25, which looks up each result with `find`
   - `SeenStore.pending_notification() -> list[Candidate]` - genuine, open, not-yet-notified entries (P1-AC9)
   - `SeenStore.mark_notified(ids: list[str]) -> None` - called only after a successful new-opportunity send (P1-AC23)
   - `SeenStore.apply_run(found_ids: set[str], new_candidates: list[Candidate], today: date, count_misses: bool) -> RunStateResult` - `found_ids` is every id in this run's deduped search results (new or already seen); `new_candidates` are only the freshly classified entries to insert. Already-seen ids get `last_seen`/`miss_count` updated from the store and their stored `verdict` and `notified` are never overwritten. Returns the current open (non-stale, genuine) set and any newly-purged ids. `count_misses` is False whenever any search query failed this run, so a search outage never increments `miss_count` (P1-AC21). A reappearing id resets `miss_count` to 0 and returns to the open set; its `notified` flag is kept, so an already-notified item is not emailed again (P1-AC22)
@@ -269,7 +269,7 @@ class NotifyResult:
     failure: FailureRecord | None  # set when the send failed; run.main appends it to the run's failures
 ```
 
-**Relationships**: `RawResult` → deduped/hashed into `Candidate` → each *new* `Candidate` (per `state.SeenStore.diff_new`) gets exactly one `ValidationResult`; already-seen ids were validated on the run that first saw them and are not re-validated → genuine + non-stale candidates are what `report.py` renders and what `report.py` renders; `notify.send_new_opportunities` gets the genuine, open, not-yet-notified subset via `state.SeenStore.pending_notification`, and only a successful send marks them `notified`. Any `FailureRecord` collected anywhere in the pipeline feeds `notify.send_failure_report` and the `RunSummary` log line.
+**Relationships**: `RawResult` → deduped/hashed into `Candidate` → each *new* `Candidate` (unknown to `state.SeenStore.find`) gets one `ValidationResult`, except a genuine redirect result, which is classified again with its real URL when that URL is not yet known (P1-AC29); already-seen ids were validated on the run that first saw them and are not re-validated → genuine + non-stale candidates are what `report.py` renders; `notify.send_new_opportunities` gets the genuine, open, not-yet-notified subset via `state.SeenStore.pending_notification`, and only a successful send marks them `notified`. Any `FailureRecord` collected anywhere in the pipeline feeds `notify.send_failure_report` and the `RunSummary` log line.
 
 **`data/seen.json` shape** (persisted `SeenStore`):
 
