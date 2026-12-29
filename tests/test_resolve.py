@@ -91,6 +91,7 @@ def test_single_link_on_the_source_site_is_returned(brave, links, expected):
         (HTTP_OK, page("https://unila.edu.br.example.com/e/1")),
         (HTTP_TOO_MANY_REQUESTS, page(REAL_URL)),
         requests.Timeout("timed out"),
+        requests.ConnectionError("refused"),
     ],
     ids=[
         "expired",
@@ -102,6 +103,7 @@ def test_single_link_on_the_source_site_is_returned(brave, links, expected):
         "lookalike-suffix",
         "429",
         "timeout",
+        "connection-refused",
     ],
 )
 def test_unusable_answers_raise_resolve_error(brave, outcome):

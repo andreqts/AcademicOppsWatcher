@@ -522,6 +522,24 @@ def test_excluded_direct_result_still_counts_misses(world):
     assert world.seen()[stored(9).id]["miss_count"] == 2
 
 
+def test_excluded_redirect_counts_no_miss_even_with_an_excluded_direct_result(world):
+    world.seed(stored(9, notified=True, miss_count=2))
+    world.hits[Q1] = [redirect_hit(1), hit(2)]
+    world.jev[url(2)] = FakeResponse(503)
+    world.fallback[url(2)] = FakeResponse(500)
+    assert run.main() == 0
+    assert world.seen()[stored(9).id]["miss_count"] == 2
+
+
+def test_redirect_to_another_site_is_excluded(world):
+    world.hits[Q1] = [redirect_hit(1)]
+    world.links[TOKEN] = url(1, "ifpr.edu.br")
+    assert run.main() == 0
+    assert world.seen() == {}
+    (alert,) = world.sent
+    assert alert["to"] == MAINTAINERS and "type: resolve (excluded)" in alert["body"]
+
+
 def test_run_with_only_a_discarded_result_counts_no_miss(world):
     world.seed(stored(9, notified=True, miss_count=2))
     world.hits[Q1] = [redirect_hit(1, "/go/v2/unusable")]

@@ -283,3 +283,9 @@ def test_redirect_id_includes_the_url_only_when_the_snippet_is_empty(empty):
 def test_redirect_id_is_sha256_of_the_normalized_fields_joined_by_line_breaks():
     text = "unila.edu.br\nedital de abertura\npss professor substituto"
     assert redirect_id(redirect()) == hashlib.sha256(text.encode()).hexdigest()
+
+
+def test_redirect_id_with_an_empty_snippet_hashes_site_title_and_url():
+    raw = redirect(body="", url="/go/v1/token-1")
+    text = "unila.edu.br\nedital de abertura\n\n/go/v1/token-1"
+    assert redirect_id(raw) == hashlib.sha256(text.encode()).hexdigest()

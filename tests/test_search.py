@@ -63,6 +63,7 @@ def test_unusable_urls_are_discarded_with_one_failure_per_affected_query(monkeyp
         "/go/v2/abc",
         "http://unila.edu.br/2",
         "ftp://unila.edu.br/3",
+        "httpx://unila.edu.br/4",
         "/go/v1/token",
     ]
     fake_ddgs(
@@ -84,4 +85,4 @@ def test_unusable_urls_are_discarded_with_one_failure_per_affected_query(monkeyp
     ]
     ((type_, target, message),) = [(f.type, f.target, f.message) for f in failures]
     assert (type_, target) == ("search", bad)
-    assert message.startswith("2 result(s) discarded")
+    assert message.startswith("3 result(s) discarded")
