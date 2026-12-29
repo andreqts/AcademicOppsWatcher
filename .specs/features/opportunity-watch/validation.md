@@ -1,17 +1,76 @@
 # Opportunity Watch Validation
 
-**Verdict**: FAIL ❌ (OPW-12 iteration 3, 2026-12-28; the code meets the spec and the iteration 2 gaps are closed, but five new mutants that break the spec survive: tests only)
+**Verdict**: PASS ✅ (OPW-12 code, T20-T26, 2026-12-28; given by a limited extra check that the user approved after the 3-iteration limit, not by a fourth full review)
 
 | Scope | Diff range | Date | Verdict |
 | --- | --- | --- | --- |
-| OPW-12: P1-AC24 to AC32, amended P1-AC7, AC8, AC21 and P2b-AC1 (T20-T26) | `0c9212d..1c75ac5` | 2026-12-28 | FAIL ❌ (iteration 3) - see the next section. Iterations 1 (`0c9212d..cd972dc`) and 2 (`0c9212d..705adf1`) also failed |
+| OPW-12: P1-AC24 to AC32, amended P1-AC7, AC8, AC21 and P2b-AC1 (T20-T26) | `0c9212d..f38ade1` | 2026-12-28 | PASS ✅ (limited extra check) - see the next section. Full iterations 1 (`0c9212d..cd972dc`), 2 (`0c9212d..705adf1`) and 3 (`0c9212d..1c75ac5`) all failed |
 | OPW-01 to OPW-11 (T1-T18) | `f95e0d4..b4aa2b5` | 2026-10-08 | Passed then, on the spec of that date. **Its P1-AC7 result is superseded**: OPW-12 iteration 1 gap 1 was already in that code and was missed (fixed in `705adf1`) |
 
 T19 and T27-T29 (live checks and rollout) are pending and covered by neither verdict.
 
 ---
 
-## Validation: OPW-12 - FAIL ❌
+## Validation: OPW-12 - PASS ✅
+
+**Check**: limited extra check after iteration 3 of 3, approved by the user
+**Date**: 2026-12-28
+**Spec**: `.specs/features/opportunity-watch/spec.md`
+**Diff range**: `0c9212d..f38ade1`; new in this check: `f38ade1`
+**Verifier**: independent sub-agent (author ≠ verifier)
+
+All three full iterations failed. After that limit, the user approved one more check, limited to iteration 3 gaps 1 to 5. Those five gaps are closed, no earlier kill was lost and the gate passes.
+
+**What this verdict rests on**: `git diff 1c75ac5 f38ade1` has no change under `src/` or `config/`, so iteration 3's findings about the code still hold and were not derived again. No new mutants were designed. Iterations 2 and 3 each found new test gaps with new mutants, so another full round could find more.
+
+### Status of iteration 3 gaps 1 to 5
+
+Each mutant is killed by exactly one test, and the other 147 pass.
+
+| # | AC | Test: `file:line` + assertion | Why the mutant fails | Status |
+| --- | --- | --- | --- | --- |
+| 1 | P1-AC21 | `tests/test_run.py:531` - `miss_count == 2` (unchanged) with an excluded redirect and an excluded direct result | N10: `3 == 2`, the run counted a miss | ✅ Closed |
+| 2 | P1-AC30 | `tests/test_resolve.py:94`, asserted at `:111-112` - a refused connection raises `ResolveError` | N01: the raw `ConnectionError` escapes from `resolve`. `run.py:80` turns only `ResolveError` into an exclusion (N27 covers that part) | ✅ Closed |
+| 3 | P1-AC27 | `tests/test_run.py:538-540` - nothing stored, and the only email is a `resolve (excluded)` alert | N18: the link on the other site was stored and emailed | ✅ Closed |
+| 4 | P1-AC24 | `tests/test_state.py:291` - literal SHA-256 of site, title, empty snippet and URL, joined by line breaks | N40: a different hash | ✅ Closed |
+| 5 | P1-AC32 | `tests/test_search.py:66`, asserted at `:80-88` - the `httpx://` result is dropped and counted | N33: `httpx://unila.edu.br/4` was kept | ✅ Closed |
+
+**Changed count in `tests/test_search.py:88`**: 2 became 3 because the input gained one URL. `/go/v2/`, `ftp://` and `httpx://` all start with none of the three prefixes that P1-AC32 allows. The exact list of kept URLs is still asserted, so nothing was weakened. `f38ade1` changes no other existing assertion.
+
+With these tests, the ⚠️ marks for P1-AC21, AC24, AC30 and AC32 in the iteration 3 table are resolved. P1-AC27 keeps only the two format limits below.
+
+### Discrimination sensor
+
+The iteration 3 mutants ran again with the new tests, each in its own copy and with the import path checked. The unmutated copy passed 148 tests.
+
+| Set | Injected | Killed | Survived |
+| --- | --- | --- | --- |
+| Iteration 3 set, counted as before | 79 | 77 (72 before, plus N01, N10, N18, N33 and N40) | 2: F10 and F11 |
+
+F10 and F11 (`src/opportunity_watch/run.py:86`) change the type or the target URL of a repeated failure. The spec defines neither value, so they do not block. Not counted, as before: two equivalent mutants (D03 and N19, which survive) and one duplicate.
+
+### Gate and scope
+
+- **Gate**: `uv run ruff check . && uv run ruff format --check . && uv run pytest -q`: ruff check clean, 18 files formatted, 148 passed, 0 failed, 0 skipped. Iteration 3 had 144.
+- **Isolation**: `git status --porcelain` was empty before and after the sensor, before this report was written.
+
+### Known limits and open items
+
+| Item | Where | Status |
+| --- | --- | --- |
+| A malformed direct URL, such as `https://[broken`, aborts the whole run | `src/opportunity_watch/run.py:115` | **Known open bug**. It predates OPW-12 and is deferred to its own issue |
+| A single link with a line break inside it is published with the break | `src/opportunity_watch/resolve.py:44` | Iteration 3 gap 6 (Low); not in the spec |
+| `HREF="..."` and `href = "..."` are not seen as links | `src/opportunity_watch/resolve.py:13` | Iteration 3 gap 7 (Low); the spec does not say whether they count |
+| F10 and F11 | `src/opportunity_watch/run.py:86` | Values not in the spec |
+| T27, T28, T29 (phase 9) and T19 | `tasks.md` | Open. This PASS covers the code of T20-T26, not the rollout |
+
+**Not checked**: new mutants, a new review of the code or of the other ACs, Brave's real page format and token lifetime, OpenRouter, Gmail and the workflow (no live calls).
+
+---
+
+## OPW-12 iteration 3 (history, superseded by the limited extra check)
+
+The findings below are unchanged. Their line numbers refer to `1c75ac5`, and the verdict then was FAIL. Gaps 1 to 5 are now closed.
 
 **Iteration**: 3 of 3 (gaps remain, so the next step is the user's decision)
 **Date**: 2026-12-28
