@@ -10,7 +10,7 @@ BRAVE_URL = "https://search.brave.com"
 REDIRECT_PREFIX = "/go/v1/"
 HEADERS = {"User-Agent": "Mozilla/5.0"}
 TIMEOUT_SECONDS = 30
-LINK_PATTERN = re.compile(r"""href=(?P<quote>["'])(?P<url>https?://.+?)(?P=quote)""")
+LINK_PATTERN = re.compile(r"""href=(?P<quote>["'])(?P<url>https?://.+?)(?P=quote)""", re.DOTALL)
 
 
 class ResolveError(Exception):

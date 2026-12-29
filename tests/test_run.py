@@ -522,6 +522,25 @@ def test_excluded_direct_result_still_counts_misses(world):
     assert world.seen()[stored(9).id]["miss_count"] == 2
 
 
+def test_run_with_only_a_discarded_result_counts_no_miss(world):
+    world.seed(stored(9, notified=True, miss_count=2))
+    world.hits[Q1] = [redirect_hit(1, "/go/v2/unusable")]
+    assert run.main() == 0
+    assert world.seen()[stored(9).id]["miss_count"] == 2
+    (alert,) = world.sent
+    assert alert["to"] == MAINTAINERS and "1 result(s) discarded" in alert["body"]
+
+
+def test_failed_redirect_does_not_exclude_another_one_with_a_different_url(world):
+    world.hits[Q1] = [redirect_hit(1, TOKEN), redirect_hit(2, NEW_TOKEN)]
+    world.links = {TOKEN: url(1), NEW_TOKEN: url(2)}
+    world.jev[url(1)] = FakeResponse(503)
+    world.fallback[url(1)] = FakeResponse(500)
+    assert run.main() == 0
+    assert list(world.seen()) == [stored(2).id]
+    assert url(2) in world.readme()
+
+
 def test_fallback_answer_without_text_excludes_only_that_candidate(world):
     world.hits[Q1] = [hit(1), hit(2)]
     world.jev[url(1)] = FakeResponse(503)

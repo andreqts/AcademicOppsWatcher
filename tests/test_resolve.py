@@ -71,6 +71,7 @@ def test_token_is_requested_from_brave_with_a_timeout(brave):
         ([REAL_URL, REAL_URL], REAL_URL),
         (["https://unila.edu.br/e?a=1&amp;b=2"], "https://unila.edu.br/e?a=1&b=2"),
         (["https://[broken", REAL_URL], REAL_URL),
+        (["https://unila.edu.br/l'aviso"], "https://unila.edu.br/l'aviso"),
     ],
 )
 def test_single_link_on_the_source_site_is_returned(brave, links, expected):
@@ -84,6 +85,7 @@ def test_single_link_on_the_source_site_is_returned(brave, links, expected):
         (HTTP_OK, "<p>This link could not be opened. It may have expired</p>"),
         (HTTP_OK, page(REAL_URL, "https://unila.edu.br/other")),
         (HTTP_OK, page(REAL_URL) + "<a href='https://unila.edu.br/other'>x</a>"),
+        (HTTP_OK, page(REAL_URL, "https://unila.edu.br/\nother")),
         (HTTP_OK, page(BRAVE_LINK, "https://ifpr.edu.br/e/1")),
         (HTTP_OK, page("https://evilunila.edu.br/e/1")),
         (HTTP_OK, page("https://unila.edu.br.example.com/e/1")),
@@ -94,6 +96,7 @@ def test_single_link_on_the_source_site_is_returned(brave, links, expected):
         "expired",
         "two-links",
         "two-links-mixed-quotes",
+        "two-links-line-break",
         "other-hosts",
         "lookalike",
         "lookalike-suffix",
