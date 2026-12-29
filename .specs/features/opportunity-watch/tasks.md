@@ -782,8 +782,8 @@ Starts only after the Verifier passes on Phases 7 and 8. The user runs `git pull
 
 **Done when**:
 
-- [ ] Before/after counts recorded: no `/go/v1/` entry remains and every other entry is unchanged (831 of 968 entries at `0c9212d`)
-- [ ] Build gate passes
+- [x] Before/after counts recorded: no `/go/v1/` entry remains and every other entry is unchanged except for the new empty `redirect_ids` field (2026-12-28: 989 entries, 885 removed, 104 kept)
+- [x] Build gate passes
 
 **Tests**: none (data - matrix says build gate only)
 **Gate**: build
@@ -806,8 +806,8 @@ Starts only after the Verifier passes on Phases 7 and 8. The user runs `git pull
 
 **Done when**:
 
-- [ ] The file is gone and nothing else references it as a live workflow
-- [ ] Build gate passes
+- [x] The file is gone and nothing else references it as a live workflow
+- [x] Build gate passes
 
 **Tests**: none (workflow YAML - matrix says build gate only)
 **Gate**: build
