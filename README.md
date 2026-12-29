@@ -9,5 +9,5 @@ As buscas ficam em [`config/queries.yaml`](config/queries.yaml).
 ## Oportunidades abertas
 
 <!-- OPPORTUNITIES:START -->
-_Nenhuma oportunidade aberta no momento._
+- [Processo Seletivo Simplificado - Professor (a) Substituto ...](https://portal.unila.edu.br/concursos/informes-concursos/processo-seletivo-simplificado-professor-a-substituto-area-ciencia-da-computacao-subarea-metodologia-e-tecnicas-da-computacao-1) - unila.edu.br, visto desde 2026-12-12
 <!-- OPPORTUNITIES:END -->
