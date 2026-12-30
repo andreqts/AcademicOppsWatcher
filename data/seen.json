@@ -62,7 +62,7 @@
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-29",
       "miss_count": 0,
-      "verdict": "genuine",
+      "verdict": "false_positive",
       "notified": true,
       "redirect_ids": []
     },
