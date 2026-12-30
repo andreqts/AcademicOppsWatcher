@@ -10,7 +10,7 @@ Implement these tasks with the `tlc-spec-driven` skill: **activate it by name an
 
 **Spec**: `.specs/features/opportunity-watch/spec.md`
 **Design**: `.specs/features/opportunity-watch/design.md`
-**Status**: T1-T19 Approved (2026-09-30); T20-T29 (OPW-12, issue #1) Approved (2026-12-28). T30-T32 (OPW-13, issue #2) Approved (2026-12-30). The user commits manually after each phase
+**Status**: T1-T19 Approved (2026-09-30); T20-T29 (OPW-12, issue #1) Approved (2026-12-28). T30-T32 (OPW-13, issue #2) Approved (2026-12-30); T33 (Verifier fixes) Approved (2026-12-30). The user commits manually after each phase
 
 **Layout (decided 2026-09-22)**: every module lives in `src/opportunity_watch/` (`design.md` component locations match); tests live in `tests/test_<module>.py`; dependencies and tool config live in `pyproject.toml`, managed with `uv`.
 
@@ -114,6 +114,7 @@ T28 → T29
 
 ```
 T30 → T31 → T32
+T31 → T33
 ```
 
 ---
@@ -914,12 +915,37 @@ Starts only after the Verifier passes on Phases 7 and 8. The user runs `git pull
 
 **Done when**:
 
-- [ ] **Blocked until the user** approves the API calls
-- [ ] The 2023 example is dropped by the year filter, and Jev without the year in the URL answers below 0.5; the current call answers 0.5 or more, or the result is recorded as a known gap
+- [x] The user approved the API calls (2026-12-30)
+- [x] The 2023 example is dropped by the year filter, and Jev without the year in the URL answers below 0.5; the current call answers 0.5 or more, or the result is recorded as a known gap (recorded as a known gap)
 
 **Tests**: e2e (manual)
 **Gate**: manual
 **Commit**: `test(e2e): record jev probe for expired calls`
+
+---
+
+#### T33: Close the Verifier gaps in the year filter
+
+**What**: Fix the four gaps from the first OPW-13 verification (`validation.md`): test a digit on only one side of a year, the 2000 lower bound, and title and URL judged together (P1-AC33 now says so); leave a redirect result's URL out of the year filter, because its random token can contain a past year.
+**Where**: `src/opportunity_watch/validate.py`, `tests/test_validate.py`, `.specs/features/opportunity-watch/spec.md`
+**Depends on**: T31
+**Reuses**: `_has_past_year` (T30), `resolve.is_redirect` (T23)
+**Requirement**: OPW-13
+
+**Tools**:
+
+- MCP: NONE
+- Skill: NONE
+
+**Done when**:
+
+- [x] "Goes to Jev" cases for `.../12023`, `.../edital-20231`, `Edital PSS 1999`, title 2026 with `/2019/` in the URL, and a `/go/v1/` token containing `2019`
+- [x] P1-AC33 says the latest year is taken across title and URL together, without a redirect result's URL; `validate_spec.py` passes
+- [x] Build gate passes; test count only grows
+
+**Tests**: unit
+**Gate**: build
+**Commit**: `fix(validate): ignore redirect tokens in the year filter`
 
 ---
 
@@ -944,6 +970,7 @@ Phase 8:  T25 ──→ T26
 Phase 9:  T27 ──→ T29
           T28 ──→ T29
 Phase 10: T30 ──→ T31 ──→ T32
+                 T31 ──→ T33
 ```
 
 Execution is strictly sequential - a single agent (or batch worker) works one task at a time, in order.

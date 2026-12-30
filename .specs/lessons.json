@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "promote_threshold": 2,
+  "window_days": 45,
+  "quarantine_threshold": 2,
+  "next_id": 3,
+  "lessons": [
+    {
+      "id": "L-001",
+      "key": "surviving_mutant::to pin a not adjacent to a digit rule test a digit on each side separately a number with digits on both sides lets either lookaround alone pass",
+      "text": "To pin a 'not adjacent to a digit' rule, test a digit on each side separately; a number with digits on both sides lets either lookaround alone pass.",
+      "signal": "surviving_mutant",
+      "scope": "tests",
+      "status": "candidate",
+      "features": [
+        "opportunity-watch"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "tests/test_validate.py:248 (M07/M08) (tests)"
+      ],
+      "created": "2026-12-30T14:20:25Z",
+      "last_seen": "2026-12-30T14:20:25Z"
+    },
+    {
+      "id": "L-002",
+      "key": "spec_precision_gap::when a rule reads x or y whose state whether x and y are judged together or separately and test a case where the two readings differ",
+      "text": "When a rule reads 'X or Y whose ...', state whether X and Y are judged together or separately, and test a case where the two readings differ.",
+      "signal": "spec_precision_gap",
+      "scope": "spec",
+      "status": "candidate",
+      "features": [
+        "opportunity-watch"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "P1-AC33 (M12) (spec)"
+      ],
+      "created": "2026-12-30T14:20:25Z",
+      "last_seen": "2026-12-30T14:20:25Z"
+    }
+  ]
+}

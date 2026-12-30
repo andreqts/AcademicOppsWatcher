@@ -6,7 +6,7 @@ from datetime import date, timedelta
 
 import requests
 
-from opportunity_watch import config
+from opportunity_watch import config, resolve
 from opportunity_watch.models import Candidate, FailureRecord, ValidationResult, utc_timestamp
 
 # why: the Decisions API sits outside /api/v1 (verified 2026-10-08, see design.md Risks).
@@ -124,7 +124,9 @@ def _verdict(genuine: bool) -> str:
 
 
 def _has_past_year(candidate: Candidate, today: date) -> bool:
-    years = [int(year) for year in YEAR_PATTERN.findall(f"{candidate.title} {candidate.url}")]
+    # why: a redirect token is random text that can contain a past year by chance (P1-AC33).
+    url = "" if resolve.is_redirect(candidate.url) else candidate.url
+    years = [int(year) for year in YEAR_PATTERN.findall(f"{candidate.title} {url}")]
     return bool(years) and max(years) < (today - timedelta(days=YEAR_GRACE_DAYS)).year
 
 

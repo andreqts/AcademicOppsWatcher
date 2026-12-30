@@ -103,7 +103,7 @@ Every ambiguity is resolved or recorded here - nothing is left silently unclear.
 30. IF resolving a redirect result fails, or its second classification fails under P1-AC7, THEN the system SHALL exclude it from the current run, SHALL record a failure that includes its title, and SHALL NOT record either identifier in `data/seen.json`, so it is tried again when it next appears.
 31. WHEN a redirect result's identifier is already linked to an opportunity THEN the system SHALL count that opportunity as found in this run, without calling Jev or Brave.
 32. IF a search result's URL starts with neither `http://`, `https://` nor `/go/v1/` THEN the system SHALL discard that result and record one search failure per affected query with the number of results discarded.
-33. WHEN a candidate with an unknown identifier has a title or URL whose most recent year (a four-digit number from 2000 to 2099 not adjacent to another digit) is earlier than the year of the date 90 days before the run date THEN the system SHALL record it as a false positive under P1-AC5 without calling Jev or the free-tier fallback, and SHALL NOT request the real URL of such a redirect result (issue #2).
+33. WHEN a candidate with an unknown identifier has a most recent year, taken across its title and URL together (a four-digit number from 2000 to 2099 not adjacent to another digit; a redirect result's URL is left out, because its token is random), that is earlier than the year of the date 90 days before the run date THEN the system SHALL record it as a false positive under P1-AC5 without calling Jev or the free-tier fallback, and SHALL NOT request the real URL of such a redirect result (issue #2).
 
 **Independent Test**: Trigger the workflow manually (`workflow_dispatch`) against a small fixed query list; confirm README updates, `seen.json` updates and commits, and an email arrives only when a genuinely new entry is injected into the fixture data. Separately, force only the Jev call (not the free-tier fallback) to fail for one candidate; confirm that candidate still appears in the report (recovered via fallback) AND a failure-report email still arrives noting the Jev-side failure.
 
@@ -193,7 +193,7 @@ Every ambiguity is resolved or recorded here - nothing is left silently unclear.
 | OPW-10 | P2b: Failure-report email alerting | P2b-AC1 to AC8 | Design | Pending |
 | OPW-11 | P3: Run observability | P3-AC1, AC2 | Design | Pending |
 | OPW-12 | P1: Redirect link resolution (issue #1) | P1-AC24 to AC32 | Execute | Implementing |
-| OPW-13 | P1: Expired calls (issue #2) | P1-AC20, AC33 | Execute | Implementing |
+| OPW-13 | P1: Expired calls (issue #2) | P1-AC20, AC33 | Execute | Verified |
 
 **ID format:** `OPW-[NUMBER]` (Opportunity Watch)
 

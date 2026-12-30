@@ -247,8 +247,25 @@ def test_past_year_is_false_positive_without_any_call(posts, candidate):
         (replace(CANDIDATE, title="Edital PSS 2025/2026"), TODAY),
         (replace(CANDIDATE, url="https://unila.edu.br/editais/120231"), TODAY),
         (replace(CANDIDATE, title="Edital PSS 2026"), LAST_DAY_IN_GRACE),
+        (replace(CANDIDATE, url="https://unila.edu.br/editais/12023"), TODAY),
+        (replace(CANDIDATE, url="https://unila.edu.br/edital-20231"), TODAY),
+        (replace(CANDIDATE, title="Edital PSS 1999"), TODAY),
+        (
+            replace(CANDIDATE, title="Edital PSS 2026", url="https://unila.edu.br/2019/edital"),
+            TODAY,
+        ),
+        (replace(CANDIDATE, url="/go/v1/aB2019cD"), TODAY),
     ],
-    ids=["most-recent-year-decides", "digit-adjacent-number", "last-year-within-grace"],
+    ids=[
+        "most-recent-year-decides",
+        "digit-adjacent-number",
+        "last-year-within-grace",
+        "digit-before-only",
+        "digit-after-only",
+        "before-2000",
+        "title-and-url-together",
+        "redirect-token-ignored",
+    ],
 )
 def test_candidate_without_a_past_year_goes_to_jev(posts, candidate, today):
     posts[1][validate.DECISIONS_URL] = jev_reply(0.8)

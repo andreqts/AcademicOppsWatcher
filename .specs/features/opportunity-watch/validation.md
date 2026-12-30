@@ -1,13 +1,128 @@
 # Opportunity Watch Validation
 
-**Verdict**: PASS ✅ (OPW-12 code, T20-T26, 2026-12-28; given by a limited extra check that the user approved after the 3-iteration limit, not by a fourth full review)
+**Verdict**: PASS ✅ (OPW-13 code, T30, T31, T33, 2026-12-30, round 2; OPW-12 code, T20-T26, 2026-12-28, given by a limited extra check that the user approved after the 3-iteration limit, not by a fourth full review)
 
 | Scope | Diff range | Date | Verdict |
 | --- | --- | --- | --- |
+| OPW-13 (issue #2): P1-AC33, amended P1-AC20 and P1-AC4 (T30, T31, T33) | `3dcf2ff..a6fda8e` + uncommitted T33 working tree | 2026-12-30 | PASS ✅ (round 2 of 3; round 1 failed with 4 surviving mutants, closed by T33) - see the next section |
 | OPW-12: P1-AC24 to AC32, amended P1-AC7, AC8, AC21 and P2b-AC1 (T20-T26) | `0c9212d..f38ade1` | 2026-12-28 | PASS ✅ (limited extra check) - see the next section. Full iterations 1 (`0c9212d..cd972dc`), 2 (`0c9212d..705adf1`) and 3 (`0c9212d..1c75ac5`) all failed |
 | OPW-01 to OPW-11 (T1-T18) | `f95e0d4..b4aa2b5` | 2026-10-08 | Passed then, on the spec of that date. **Its P1-AC7 result is superseded**: OPW-12 iteration 1 gap 1 was already in that code and was missed (fixed in `705adf1`) |
 
-T19 and T27-T29 (live checks and rollout) are pending and covered by neither verdict.
+T19 and T27-T29 (live checks and rollout) are pending and covered by no verdict. T32 (live Jev probe) ran on 2026-12-30 and left a known gap, see "Live Jev probe (T32)" below.
+
+---
+
+## Validation: OPW-13 - PASS ✅
+
+**Check**: round 2 of 3 (re-verification after T33)
+**Date**: 2026-12-30
+**Spec**: `.specs/features/opportunity-watch/spec.md` (OPW-13: P1-AC33 with the clarified wording, amended P1-AC20, P1-AC4 exception)
+**Diff range**: `3dcf2ff..a6fda8e` (T30 + T31, committed) plus the uncommitted working tree for T33 (`src/opportunity_watch/validate.py`, `tests/test_validate.py`, `spec.md`, `design.md`, `tasks.md`). Line numbers below refer to that working tree. `README.md` and `data/seen.json` changes are a manual data edit, out of scope
+**Verifier**: independent sub-agent (author ≠ verifier), coverage derived again from the spec and the diff
+
+All four round-1 gaps are closed. The code gives the spec-defined outcome on every in-scope AC, every AC has a `file:line` assertion that targets that outcome, the gate passes, and 26 of 27 mutants are killed. The one survivor (N05) is equivalent: it cannot change behaviour, see the sensor table.
+
+### Task completion
+
+| Task | Status | Notes |
+| --- | --- | --- |
+| T30 | ✅ Done (`a6fda8e`) | Year filter in `classify`, `year_filter` method, run date from `run.py` |
+| T31 | ✅ Done (`a6fda8e`) | Question with run date in Jev and fallback |
+| T33 | ✅ Done (uncommitted) | Redirect token left out of the filter; 5 new "goes to Jev" cases; P1-AC33 wording clarified. Commit pending, by the user |
+| T32 | ✅ Done, with a known gap | Live Jev probe, run by the author. Not covered by this verdict |
+
+### Spec-anchored acceptance criteria
+
+| Criterion | Spec-defined outcome | `file:line` + assertion | Result |
+| --- | --- | --- | --- |
+| P1-AC33, past year in title | `false_positive`, method `year_filter`, no Jev or fallback call | `tests/test_validate.py:227,232-241` - `(verdict, confidence, method, error) == ("false_positive", None, "year_filter", None)`, `failures == []`, `posts[0] == []` | ✅ PASS |
+| P1-AC33, past year in URL only | same | `tests/test_validate.py:228,232-241` - same assertions; `CANDIDATE.title` (`:14`) has no year | ✅ PASS |
+| P1-AC33, latest year across title and URL together | `Edital PSS 2026` with `/2019/` in the URL goes to Jev; `2025/2026` goes to Jev | `tests/test_validate.py:247,253-256,270-274` - `("genuine", "jev", [])` and exactly one call to `DECISIONS_URL` | ✅ PASS (kills M12) |
+| P1-AC33, not adjacent to another digit | `120231`, `12023`, `20231` are not years | `tests/test_validate.py:248,250,251,270-274` - same | ✅ PASS (kills M06, M07, M08) |
+| P1-AC33, range 2000-2099 | `1999` is not a year | `tests/test_validate.py:252,270-274` - same | ✅ PASS (kills M11) |
+| P1-AC33, redirect result's URL left out | `/go/v1/aB2019cD` goes to Jev | `tests/test_validate.py:257,270-274` - same; code `src/opportunity_watch/validate.py:127-129` | ✅ PASS (kills N01, N02, N04) |
+| P1-AC33, redirect result's title still counts; no Brave request; stored under P1-AC5 | `seen.json` holds the redirect id with `false_positive`; no Jev, no Brave, no email | `tests/test_run.py:376-380` - `{rid(2023): "false_positive"}`, `(jev_urls, brave_urls, sent) == ([], [], [])`; title `Edital 2023` (`:359`) | ✅ PASS (kills N03, M13) |
+| P1-AC33, 90-day grace boundary | 2026 kept on 2027-03-31, dropped on 2027-04-01 | `tests/test_validate.py:220-221,249,270-274` kept; `:277-281` - `("false_positive", "year_filter")`, `posts[0] == []` | ✅ PASS (kills M01-M04) |
+| P1-AC33, no year | goes to Jev | `tests/test_validate.py:14` (`CANDIDATE` has no year) used by the Jev tests, e.g. `test_classify_jev_genuine` | ✅ PASS (kills N06) |
+| P1-AC20, exact question with run date, Jev | `instructions` equals the spec text ending `A data de hoje é 2026-12-30.` | `tests/test_validate.py:28-34,89` - `question["instructions"] == P1_AC20_QUESTION` | ✅ PASS |
+| P1-AC20, same question in the free fallback | prompt contains the exact text | `tests/test_validate.py:142` - `P1_AC20_QUESTION in ...["content"]` | ✅ PASS |
+| P1-AC20, run date is the Brasília date of the run | `run.py` passes its `today` | `src/opportunity_watch/run.py:119,64`; killed by M21 via `tests/test_run.py:376-380` | ✅ PASS |
+| P1-AC4 exception | a year-filtered candidate is not sent to Jev; an already-seen id is not classified again | `tests/test_validate.py:241,281` (`posts[0] == []`); filter runs only for unknown ids: `src/opportunity_watch/run.py:50-52` before `:64` | ✅ PASS |
+
+Implementation: `src/opportunity_watch/validate.py:20-21` (`YEAR_GRACE_DAYS = 90`, `(?<!\d)20\d{2}(?!\d)`), `:126-130` (`_has_past_year`, redirect URL left out via `resolve.is_redirect`), `:136-137` (filter before any call), `:28,71-72,82,100` (question).
+
+**Edge cases**: a genuine redirect whose resolved real URL holds a past year is judged by the filter on the second classification (`run.py:88` → `classify`), which fits "the second verdict counts". Traced, not tested; the spec does not name this case.
+
+### Discrimination sensor
+
+Scratch copy outside the repo (`rsync` without `.git`/`.venv`, `/tmp/claude-1000/s/272837452502/scratchpad/verifier2`), one mutant at a time, `uv run pytest -q -x`. Unmutated copy: 160 passed. Scratch deleted afterwards; `git status --porcelain` of the real tree equals its pre-sensor baseline.
+
+| # | Where | Mutation | Killed? |
+| --- | --- | --- | --- |
+| M01 | `validate.py:130` | `<` → `<=` | ✅ |
+| M02 | `validate.py:130` | grace dropped (`today.year`) | ✅ |
+| M03 | `validate.py:20` | grace 89 days | ✅ |
+| M04 | `validate.py:20` | grace 91 days | ✅ |
+| M05 | `validate.py:130` | `min` instead of `max` | ✅ |
+| M06 | `validate.py:21` | both lookarounds dropped | ✅ |
+| M07 | `validate.py:21` | lookbehind dropped (survived in round 1) | ✅ |
+| M08 | `validate.py:21` | lookahead dropped (survived in round 1) | ✅ |
+| M09 | `validate.py:129` | title only | ✅ |
+| M10 | `validate.py:129` | URL only | ✅ |
+| M11 | `validate.py:21` | also matches `19\d{2}` (survived in round 1) | ✅ |
+| M12 | `validate.py:129-130` | each field judged on its own (survived in round 1) | ✅ |
+| M13 | `validate.py:136` | filter skipped for `/go/v1/` results | ✅ |
+| M14 | `validate.py:136` | filter removed | ✅ |
+| M15 | `validate.py:137` | filter returns `genuine` | ✅ |
+| M16 | `validate.py:137` | filter method `jev` | ✅ |
+| M17 | `validate.py:28` | date dropped from the question | ✅ |
+| M18 | `validate.py:100` | fallback prompt without date | ✅ |
+| M19 | `validate.py:82` | Jev instructions without date | ✅ |
+| M20 | `validate.py:72` | date one day off | ✅ |
+| M21 | `run.py:64` | `classify` gets `today.replace(year=2020)` | ✅ |
+| N01 | `validate.py:128` | redirect URL not left out (T33 reverted) | ✅ |
+| N02 | `validate.py:128` | `is_redirect` check inverted | ✅ |
+| N03 | `validate.py:129` | redirect title also left out | ✅ |
+| N04 | `validate.py:128` | redirect detection broken (never matches) | ✅ |
+| N05 | `validate.py:129` | space between title and URL removed | ❌ Survived, **equivalent**: a URL always starts with `http` or `/go/v1/` (P1-AC32) and a redirect URL is replaced by `""`, so no digit can join the title's last digit |
+| N06 | `validate.py:130` | `bool(years) and` → `or` | ✅ |
+
+**Sensor depth**: lightweight+ (27 mutants). **Sensor outcome**: 26/27 killed, 1 equivalent survivor - PASS ✅.
+
+### Gate
+
+- `uv run ruff check . && uv run ruff format --check . && uv run pytest -q`: clean, 18 files formatted, **160 passed**, 0 failed, 0 skipped.
+- Test count: 148 before (`3dcf2ff`) → 155 (`a6fda8e`) → 160 (+5 T33 cases in `tests/test_validate.py:250-257`). No test removed or weakened.
+- Spec: `validate_spec.py` 0 errors, 0 warnings.
+
+### Code quality
+
+T33 is two lines plus one `why:` comment, reusing `resolve.is_redirect`. Tests map to P1-AC33 clauses. No address logged (AD-001 untouched). ✅
+
+### Gaps (none blocking)
+
+1. **Low, note only** - the resolved-URL edge case above is traced, not tested.
+2. **Known gap** - no call known to be open has been judged with the new question (T32 below).
+3. **Pending** - the T33 commit, by the user.
+
+### Live Jev probe (T32)
+
+Run locally by the author on 2026-12-30 with the user's approval, through `validate._call_jev` with an empty snippet (the original snippets are not stored). Genuine means 0.5 or more.
+
+| Input | Question | Probability | Verdict |
+| --- | --- | --- | --- |
+| 2023 example, real URL `.../234-2023` (year filter bypassed) | new | 0.01 | false positive |
+| 2023 example, `-2023` removed from the URL | new | 0.08 | false positive |
+| UNILA Ciência da Computação call listed in the README | new | 0.11 | false positive |
+| Same UNILA call | old | 0.31 | false positive |
+
+- `_has_past_year` returned `True` for the 2023 example, so a real run drops it before any call.
+- The UNILA call turned out to be closed (user, 2026-12-30), so rejecting it was right, but it cannot serve as the open-call example the task wanted.
+- **Known gap**: with no snippet, the old question rejected the UNILA call too, so these numbers do not predict live verdicts. The new question scored it lower (0.31 to 0.11). An open call with no date evidence may be rejected, and a rejection is permanent. Check the new `false_positive` entries of the next runs.
+
+### Round 1 (history, superseded)
+
+`3dcf2ff..a6fda8e`, 2026-12-30: not passed. 17/21 mutants killed; survivors M07, M08 (one-sided digit adjacency), M11 (1999 matched) and M12 (fields judged one by one, then a spec-precision gap), plus a note that a random `/go/v1/` token could hold a past year. All five closed by T33.
 
 ---
 
