@@ -74,7 +74,7 @@ Every ambiguity is resolved or recorded here - nothing is left silently unclear.
 1. WHEN the GitHub Actions workflow triggers, on its daily 11:00 UTC schedule or manually via `workflow_dispatch`, THEN the system SHALL run every configured site search query.
 2. WHEN a search query returns results THEN the system SHALL extract, for each result, at minimum a title, a URL, and the source site.
 3. IF a search result is missing a title or a URL THEN the system SHALL discard that result and continue processing the rest.
-4. WHEN a candidate opportunity is extracted and its identifier is not already present in `data/seen.json` THEN the system SHALL classify it via OpenRouter's Jev decision model (using the question in P1-AC20) before it can appear in the report or a notification; a candidate already present in `data/seen.json` SHALL NOT be re-classified.
+4. WHEN a candidate opportunity is extracted and its identifier is not already present in `data/seen.json` THEN the system SHALL classify it via OpenRouter's Jev decision model (using the question in P1-AC20) before it can appear in the report or a notification, unless P1-AC33 already marks it a false positive; a candidate already present in `data/seen.json` SHALL NOT be re-classified.
 5. IF Jev's verdict classifies a candidate as a false positive THEN the system SHALL exclude it from the report and from any notification, and SHALL record its identifier in `data/seen.json` with a `false_positive` verdict so it is never re-classified, reported, or notified.
 6. IF the Jev/OpenRouter call for a candidate fails (error, timeout, alpha-endpoint outage, or invalid response) THEN the system SHALL retry the classification using an OpenRouter model request restricted to free-tier pricing only - the fallback SHALL never invoke a paid model.
 7. IF the free-tier fallback classification also fails, times out, or returns no usable verdict THEN the system SHALL exclude that candidate from the current run's report and notification, log the failure, and SHALL NOT record its identifier in `data/seen.json`, so it is classified again on the next run.
@@ -90,7 +90,7 @@ Every ambiguity is resolved or recorded here - nothing is left silently unclear.
 17. The system SHALL prevent overlapping runs via a GitHub Actions concurrency group on the workflow.
 18. WHEN a run completes THEN the system SHALL log a summary (queries run, candidates found, validated count, new count, errors encountered) to the workflow run log.
 19. WHEN a Jev call fails for a candidate but the subsequent free-tier fallback succeeds THEN the system SHALL still record a failure for that candidate - the candidate itself is not excluded, but the Jev-side failure is not to be silently absorbed; it SHALL still cause the maintainer failure-report email (P2b: Failure-report email alerting) to fire for that run.
-20. The system SHALL ask Jev exactly this question for each candidate, treating an affirmative answer as genuine and a negative one as a false positive: "Esta é uma oportunidade de concurso com vagas para professor efetivo ou temporário (PSS ou Substituto), nas áreas de Computação (Engenharia da Computação ou Ciência da Computação ou afins), Engenharia Elétrica, Engenharia de Energia, para atuação da cidade de Foz do Iguaçu/PR?"
+20. The system SHALL ask Jev exactly this question for each candidate, treating an affirmative answer as genuine and a negative one as a false positive: "Esta é uma oportunidade de concurso com vagas para professor efetivo ou temporário (PSS ou Substituto), nas áreas de Computação (Engenharia da Computação ou Ciência da Computação ou afins), Engenharia Elétrica, Engenharia de Energia, para atuação da cidade de Foz do Iguaçu/PR, com inscrições ainda abertas ou edital do ano corrente? A data de hoje é AAAA-MM-DD.", where AAAA-MM-DD is the run date (issue #2)
 21. The system SHALL count a run toward the P1-AC13 absence rule only if every configured search query in that run completed without error (a query with discarded results per P1-AC32 counts as an error) and no redirect result was excluded under P1-AC7 or P1-AC30, so neither a search-backend outage nor an unresolved link removes opportunities from the report.
 22. WHEN an opportunity removed from the report under P1-AC13 reappears in search results while its identifier is still retained under P1-AC14 THEN the system SHALL restore it to the report without re-classifying it, and SHALL NOT send a new-opportunity notification for it if it is already marked `notified`.
 23. WHEN the new-opportunity email is sent successfully THEN the system SHALL mark every opportunity it listed as `notified` in `data/seen.json`; IF the send fails or is skipped THEN those opportunities SHALL stay un-notified, so the next run includes them again (P1-AC9).
@@ -103,6 +103,7 @@ Every ambiguity is resolved or recorded here - nothing is left silently unclear.
 30. IF resolving a redirect result fails, or its second classification fails under P1-AC7, THEN the system SHALL exclude it from the current run, SHALL record a failure that includes its title, and SHALL NOT record either identifier in `data/seen.json`, so it is tried again when it next appears.
 31. WHEN a redirect result's identifier is already linked to an opportunity THEN the system SHALL count that opportunity as found in this run, without calling Jev or Brave.
 32. IF a search result's URL starts with neither `http://`, `https://` nor `/go/v1/` THEN the system SHALL discard that result and record one search failure per affected query with the number of results discarded.
+33. WHEN a candidate with an unknown identifier has a title or URL whose most recent year (a four-digit number from 2000 to 2099 not adjacent to another digit) is earlier than the year of the date 90 days before the run date THEN the system SHALL record it as a false positive under P1-AC5 without calling Jev or the free-tier fallback, and SHALL NOT request the real URL of such a redirect result (issue #2).
 
 **Independent Test**: Trigger the workflow manually (`workflow_dispatch`) against a small fixed query list; confirm README updates, `seen.json` updates and commits, and an email arrives only when a genuinely new entry is injected into the fixture data. Separately, force only the Jev call (not the free-tier fallback) to fail for one candidate; confirm that candidate still appears in the report (recovered via fallback) AND a failure-report email still arrives noting the Jev-side failure.
 
@@ -192,12 +193,13 @@ Every ambiguity is resolved or recorded here - nothing is left silently unclear.
 | OPW-10 | P2b: Failure-report email alerting | P2b-AC1 to AC8 | Design | Pending |
 | OPW-11 | P3: Run observability | P3-AC1, AC2 | Design | Pending |
 | OPW-12 | P1: Redirect link resolution (issue #1) | P1-AC24 to AC32 | Execute | Implementing |
+| OPW-13 | P1: Expired calls (issue #2) | P1-AC20, AC33 | Execute | Implementing |
 
 **ID format:** `OPW-[NUMBER]` (Opportunity Watch)
 
 **Status values:** Pending → In Design → In Tasks → Implementing → Verified
 
-**Coverage:** 12 requirement groups total (covering 45 acceptance criteria: P1 32, P2a 3, P2b 8, P3 2), all mapped in `tasks.md`
+**Coverage:** 13 requirement groups total (covering 46 acceptance criteria: P1 33, P2a 3, P2b 8, P3 2), all mapped in `tasks.md`
 
 ---
 

@@ -1,3 +1,8 @@
+"""Unit tests for candidate classification (validate.py): Jev, free fallback and year filter."""
+
+from dataclasses import replace
+from datetime import date
+
 import pytest
 import requests
 
@@ -16,13 +21,16 @@ CANDIDATE = Candidate(
     notified=False,
 )
 
+TODAY = date(2026, 12, 30)
+
 SNIPPET = "Processo seletivo para professor substituto em Engenharia Elétrica, Foz do Iguaçu."
 
 P1_AC20_QUESTION = (
     "Esta é uma oportunidade de concurso com vagas para professor efetivo ou temporário "
     "(PSS ou Substituto), nas áreas de Computação (Engenharia da Computação ou Ciência da "
     "Computação ou afins), Engenharia Elétrica, Engenharia de Energia, para atuação da cidade "
-    "de Foz do Iguaçu/PR?"
+    "de Foz do Iguaçu/PR, com inscrições ainda abertas ou edital do ano corrente? "
+    "A data de hoje é 2026-12-30."
 )
 
 
@@ -71,7 +79,7 @@ def test_jev_request_uses_verified_endpoint_question_and_configured_model(posts,
     calls, replies = posts
     monkeypatch.setenv("JEV_MODEL", "typesafe/jev-override-test")
     replies[validate.DECISIONS_URL] = jev_reply(0.9)
-    validate._call_jev(CANDIDATE, SNIPPET)
+    validate._call_jev(CANDIDATE, SNIPPET, TODAY)
     (call,) = calls
     assert call["url"] == "https://openrouter.ai/api/alpha/decisions"
     assert call["headers"]["Authorization"] == "Bearer sk-test"
@@ -86,21 +94,21 @@ def test_jev_request_uses_verified_endpoint_question_and_configured_model(posts,
 
 def test_jev_probability_above_threshold_is_genuine(posts):
     posts[1][validate.DECISIONS_URL] = jev_reply(0.51)
-    assert validate._call_jev(CANDIDATE, SNIPPET) == validate.JevAnswer(
+    assert validate._call_jev(CANDIDATE, SNIPPET, TODAY) == validate.JevAnswer(
         genuine=True, probability=0.51
     )
 
 
 def test_jev_probability_exactly_at_threshold_is_genuine(posts):
     posts[1][validate.DECISIONS_URL] = jev_reply(0.5)
-    assert validate._call_jev(CANDIDATE, SNIPPET) == validate.JevAnswer(
+    assert validate._call_jev(CANDIDATE, SNIPPET, TODAY) == validate.JevAnswer(
         genuine=True, probability=0.5
     )
 
 
 def test_jev_probability_below_threshold_is_false_positive(posts):
     posts[1][validate.DECISIONS_URL] = jev_reply(0.49)
-    assert validate._call_jev(CANDIDATE, SNIPPET) == validate.JevAnswer(
+    assert validate._call_jev(CANDIDATE, SNIPPET, TODAY) == validate.JevAnswer(
         genuine=False, probability=0.49
     )
 
@@ -118,7 +126,7 @@ def test_jev_probability_below_threshold_is_false_positive(posts):
 def test_jev_failures_raise_jev_call_error(posts, reply):
     posts[1][validate.DECISIONS_URL] = reply
     with pytest.raises(validate.JevCallError):
-        validate._call_jev(CANDIDATE, SNIPPET)
+        validate._call_jev(CANDIDATE, SNIPPET, TODAY)
 
 
 # T11: _call_free_fallback
@@ -127,7 +135,7 @@ def test_jev_failures_raise_jev_call_error(posts, reply):
 def test_fallback_uses_exactly_openrouter_free(posts):
     calls, replies = posts
     replies[validate.CHAT_URL] = chat_reply("Sim.")
-    validate._call_free_fallback(CANDIDATE, SNIPPET)
+    validate._call_free_fallback(CANDIDATE, SNIPPET, TODAY)
     (call,) = calls
     assert call["url"] == "https://openrouter.ai/api/v1/chat/completions"
     assert call["json"]["model"] == "openrouter/free"
@@ -140,7 +148,7 @@ def test_fallback_uses_exactly_openrouter_free(posts):
 )
 def test_fallback_parses_yes_no(posts, text, genuine):
     posts[1][validate.CHAT_URL] = chat_reply(text)
-    assert validate._call_free_fallback(CANDIDATE, SNIPPET) == validate.FallbackAnswer(
+    assert validate._call_free_fallback(CANDIDATE, SNIPPET, TODAY) == validate.FallbackAnswer(
         genuine=genuine
     )
 
@@ -159,7 +167,7 @@ def test_fallback_parses_yes_no(posts, text, genuine):
 def test_fallback_failures_raise_validation_failed(posts, reply):
     posts[1][validate.CHAT_URL] = reply
     with pytest.raises(validate.ValidationFailed):
-        validate._call_free_fallback(CANDIDATE, SNIPPET)
+        validate._call_free_fallback(CANDIDATE, SNIPPET, TODAY)
 
 
 # T12: classify
@@ -167,7 +175,7 @@ def test_fallback_failures_raise_validation_failed(posts, reply):
 
 def test_classify_jev_genuine(posts):
     posts[1][validate.DECISIONS_URL] = jev_reply(0.8)
-    result, failures = validate.classify(CANDIDATE, SNIPPET)
+    result, failures = validate.classify(CANDIDATE, SNIPPET, TODAY)
     assert (result.candidate_id, result.verdict, result.confidence, result.method) == (
         "abc",
         "genuine",
@@ -179,7 +187,7 @@ def test_classify_jev_genuine(posts):
 
 def test_classify_jev_false_positive(posts):
     posts[1][validate.DECISIONS_URL] = jev_reply(0.1)
-    result, failures = validate.classify(CANDIDATE, SNIPPET)
+    result, failures = validate.classify(CANDIDATE, SNIPPET, TODAY)
     assert (result.verdict, result.method, failures) == ("false_positive", "jev", [])
 
 
@@ -188,7 +196,7 @@ def test_classify_jev_fails_fallback_answers_and_degraded_failure_is_recorded(po
     _, replies = posts
     replies[validate.DECISIONS_URL] = FakeResponse(status=502)
     replies[validate.CHAT_URL] = chat_reply(text)
-    result, failures = validate.classify(CANDIDATE, SNIPPET)
+    result, failures = validate.classify(CANDIDATE, SNIPPET, TODAY)
     assert (result.verdict, result.method) == (verdict, "free_fallback")
     assert [(f.type, f.target, f.excluded) for f in failures] == [
         ("validation", CANDIDATE.url, False)
@@ -200,8 +208,57 @@ def test_classify_both_fail_is_excluded(posts):
     replies = posts[1]
     replies[validate.DECISIONS_URL] = requests.Timeout("jev timeout")
     replies[validate.CHAT_URL] = FakeResponse(status=500)
-    result, failures = validate.classify(CANDIDATE, SNIPPET)
+    result, failures = validate.classify(CANDIDATE, SNIPPET, TODAY)
     assert (result.verdict, result.method) == ("failed", "free_fallback")
     assert [(f.type, f.target, f.excluded) for f in failures] == [
         ("validation", CANDIDATE.url, True)
     ]
+
+
+# T30: year filter (P1-AC33)
+
+LAST_DAY_IN_GRACE = date(2027, 3, 31)
+FIRST_DAY_AFTER_GRACE = date(2027, 4, 1)
+
+
+@pytest.mark.parametrize(
+    "candidate",
+    [
+        replace(CANDIDATE, title="Edital PSS 2023 Ciência da Computação"),
+        replace(CANDIDATE, url="https://documentos.unila.edu.br/concursos/234-2023"),
+    ],
+    ids=["title", "url"],
+)
+def test_past_year_is_false_positive_without_any_call(posts, candidate):
+    result, failures = validate.classify(candidate, SNIPPET, TODAY)
+    assert (result.verdict, result.confidence, result.method, result.error) == (
+        "false_positive",
+        None,
+        "year_filter",
+        None,
+    )
+    assert failures == []
+    assert posts[0] == []
+
+
+@pytest.mark.parametrize(
+    ("candidate", "today"),
+    [
+        (replace(CANDIDATE, title="Edital PSS 2025/2026"), TODAY),
+        (replace(CANDIDATE, url="https://unila.edu.br/editais/120231"), TODAY),
+        (replace(CANDIDATE, title="Edital PSS 2026"), LAST_DAY_IN_GRACE),
+    ],
+    ids=["most-recent-year-decides", "digit-adjacent-number", "last-year-within-grace"],
+)
+def test_candidate_without_a_past_year_goes_to_jev(posts, candidate, today):
+    posts[1][validate.DECISIONS_URL] = jev_reply(0.8)
+    result, failures = validate.classify(candidate, SNIPPET, today)
+    assert (result.verdict, result.method, failures) == ("genuine", "jev", [])
+    assert [call["url"] for call in posts[0]] == [validate.DECISIONS_URL]
+
+
+def test_last_year_is_dropped_after_the_grace_period(posts):
+    candidate = replace(CANDIDATE, title="Edital PSS 2026")
+    result, _ = validate.classify(candidate, SNIPPET, FIRST_DAY_AFTER_GRACE)
+    assert (result.verdict, result.method) == ("false_positive", "year_filter")
+    assert posts[0] == []

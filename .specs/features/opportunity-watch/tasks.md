@@ -10,7 +10,7 @@ Implement these tasks with the `tlc-spec-driven` skill: **activate it by name an
 
 **Spec**: `.specs/features/opportunity-watch/spec.md`
 **Design**: `.specs/features/opportunity-watch/design.md`
-**Status**: T1-T19 Approved (2026-09-30); T20-T29 (OPW-12, issue #1) Approved (2026-12-28). The user commits manually after each phase
+**Status**: T1-T19 Approved (2026-09-30); T20-T29 (OPW-12, issue #1) Approved (2026-12-28). T30-T32 (OPW-13, issue #2) Approved (2026-12-30). The user commits manually after each phase
 
 **Layout (decided 2026-09-22)**: every module lives in `src/opportunity_watch/` (`design.md` component locations match); tests live in `tests/test_<module>.py`; dependencies and tool config live in `pyproject.toml`, managed with `uv`.
 
@@ -108,6 +108,12 @@ T25 → T26
 ```
 T27 → T29
 T28 → T29
+```
+
+### Phase 10: Expired calls (issue #2)
+
+```
+T30 → T31 → T32
 ```
 
 ---
@@ -841,10 +847,86 @@ Starts only after the Verifier passes on Phases 7 and 8. The user runs `git pull
 
 ---
 
+### Phase 10: Expired calls (issue #2)
+
+#### T30: Drop candidates with a past year before calling Jev
+
+**What**: Add `today: date` to `classify`. In `classify`, before any API call, return verdict `false_positive`, `method="year_filter"` and no failures when the most recent year (2000-2099, not adjacent to another digit) in the title or URL is older than the year of `today - YEAR_GRACE_DAYS` (90). `run.py` passes its run date. Add `"year_filter"` to `ValidationResult.method`.
+**Where**: `src/opportunity_watch/validate.py`, `src/opportunity_watch/models.py`, `src/opportunity_watch/run.py`, `tests/test_validate.py`, `tests/test_run.py`
+**Depends on**: T25
+**Reuses**: `classify` (T12), `_judge_results` (T25)
+**Requirement**: OPW-13
+
+**Tools**:
+
+- MCP: NONE
+- Skill: NONE
+
+**Done when**:
+
+- [x] Unit tests: a past year in the title, and in the URL, gives `false_positive` / `year_filter` with no HTTP call; the most recent of several years decides ("2025/2026" is kept in 2026); no year goes to Jev; a last-year call within the 90 days is kept, and dropped after them; a digit-adjacent number such as `120231` is not a year
+- [x] Integration test: a past-year redirect result is stored as `false_positive` without a Jev call or a Brave request (P1-AC25, P1-AC33)
+- [x] Quick gate passes; test count only grows
+
+**Tests**: unit, integration
+**Gate**: quick
+**Commit**: `feat(validate): drop candidates with a past year`
+
+---
+
+#### T31: Ask Jev whether the call is still open
+
+**What**: Pass `today` to `_call_jev` and `_call_free_fallback`, and replace `QUESTION` with the P1-AC20 text, filling in the run date, in both the Jev `instructions` and the fallback prompt.
+**Where**: `src/opportunity_watch/validate.py`, `tests/test_validate.py`, `CLAUDE.md`
+**Depends on**: T30
+**Reuses**: `_call_jev` (T10), `_call_free_fallback` (T11)
+**Requirement**: OPW-13
+
+**Tools**:
+
+- MCP: NONE
+- Skill: NONE
+
+**Done when**:
+
+- [x] The Jev and fallback request tests assert the exact P1-AC20 text with the run date
+- [x] `CLAUDE.md` mentions the year filter in "What is being built"
+- [x] Build gate passes
+
+**Tests**: unit
+**Gate**: build
+**Commit**: `feat(validate): ask jev whether the call is still open`
+
+---
+
+#### T32: Probe Jev with the 2023 example
+
+**What**: With the user's go-ahead, ask Jev the new question for the issue's example (`https://documentos.unila.edu.br/concursos/234-2023`, with its title) and for the current UNILA Ciência da Computação call; record both probabilities.
+**Where**: `.specs/features/opportunity-watch/validation.md`
+**Depends on**: T31
+**Reuses**: `validate._call_jev`
+**Requirement**: OPW-13
+
+**Tools**:
+
+- MCP: NONE
+- Skill: NONE
+
+**Done when**:
+
+- [ ] **Blocked until the user** approves the API calls
+- [ ] The 2023 example is dropped by the year filter, and Jev without the year in the URL answers below 0.5; the current call answers 0.5 or more, or the result is recorded as a known gap
+
+**Tests**: e2e (manual)
+**Gate**: manual
+**Commit**: `test(e2e): record jev probe for expired calls`
+
+---
+
 ## Phase Execution Map
 
 ```
-Phase 1 → Phase 2 → Phase 3 → Phase 4 → Phase 5 → Phase 6 → Phase 7 → Phase 8 → Phase 9
+Phase 1 → Phase 2 → Phase 3 → Phase 4 → Phase 5 → Phase 6 → Phase 7 → Phase 8 → Phase 9 → Phase 10
 
 Phase 1:  T1 ──→ T2
 Phase 2:  T3 ──→ T4
@@ -861,6 +943,7 @@ Phase 7:  T20 ──→ T21
 Phase 8:  T25 ──→ T26
 Phase 9:  T27 ──→ T29
           T28 ──→ T29
+Phase 10: T30 ──→ T31 ──→ T32
 ```
 
 Execution is strictly sequential - a single agent (or batch worker) works one task at a time, in order.

@@ -61,7 +61,7 @@ def _judge_results(
             verdict="genuine",
             notified=False,
         )
-        result, failures = validate.classify(candidate, raw.body)
+        result, failures = validate.classify(candidate, raw.body, today)
         # why: a redirect token is a dead link by the time the report is read; the title is not.
         summary.failures.extend(replace(f, message=f"{raw.title}: {f.message}") for f in failures)
         if result.verdict == "failed":

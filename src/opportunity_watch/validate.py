@@ -2,6 +2,7 @@
 
 import re
 from dataclasses import dataclass
+from datetime import date, timedelta
 
 import requests
 
@@ -15,12 +16,16 @@ CHAT_URL = "https://openrouter.ai/api/v1/chat/completions"
 FALLBACK_MODEL = "openrouter/free"
 GENUINE_THRESHOLD = 0.5
 TIMEOUT_SECONDS = 60
+# why: a call tagged with last year's year may still be open early in the new year (P1-AC33).
+YEAR_GRACE_DAYS = 90
+YEAR_PATTERN = re.compile(r"(?<!\d)20\d{2}(?!\d)")
 
 QUESTION = (
     "Esta é uma oportunidade de concurso com vagas para professor efetivo ou temporário "
     "(PSS ou Substituto), nas áreas de Computação (Engenharia da Computação ou Ciência da "
     "Computação ou afins), Engenharia Elétrica, Engenharia de Energia, para atuação da cidade "
-    "de Foz do Iguaçu/PR?"
+    "de Foz do Iguaçu/PR, com inscrições ainda abertas ou edital do ano corrente? "
+    "A data de hoje é {today}."
 )
 
 
@@ -63,14 +68,18 @@ def _post(url: str, payload: dict) -> dict:
     return response.json()
 
 
-def _call_jev(candidate: Candidate, snippet: str) -> JevAnswer:
+def _question(today: date) -> str:
+    return QUESTION.format(today=today.isoformat())
+
+
+def _call_jev(candidate: Candidate, snippet: str, today: date) -> JevAnswer:
     payload = {
         "model": config.jev_model(),
         "state": _state(candidate, snippet),
         "questions": {
             "genuine": {
                 "type": "noul",
-                "instructions": QUESTION,
+                "instructions": _question(today),
                 "criteria": {
                     "true": "Sim: atende a todos os critérios da pergunta.",
                     "false": "Não: deixa de atender a pelo menos um critério da pergunta.",
@@ -85,10 +94,10 @@ def _call_jev(candidate: Candidate, snippet: str) -> JevAnswer:
     return JevAnswer(genuine=probability >= GENUINE_THRESHOLD, probability=probability)
 
 
-def _call_free_fallback(candidate: Candidate, snippet: str) -> FallbackAnswer:
+def _call_free_fallback(candidate: Candidate, snippet: str, today: date) -> FallbackAnswer:
     state = _state(candidate, snippet)
     prompt = (
-        f"{QUESTION}\n\nTítulo: {state['title']}\nURL: {state['url']}\n"
+        f"{_question(today)}\n\nTítulo: {state['title']}\nURL: {state['url']}\n"
         f"Site: {state['source_site']}\nTrecho: {state['snippet']}\n\nResponda apenas 'sim' ou 'não'."
     )
     payload = {"model": FALLBACK_MODEL, "messages": [{"role": "user", "content": prompt}]}
@@ -114,15 +123,24 @@ def _verdict(genuine: bool) -> str:
     return "genuine" if genuine else "false_positive"
 
 
-def classify(candidate: Candidate, snippet: str) -> tuple[ValidationResult, list[FailureRecord]]:
+def _has_past_year(candidate: Candidate, today: date) -> bool:
+    years = [int(year) for year in YEAR_PATTERN.findall(f"{candidate.title} {candidate.url}")]
+    return bool(years) and max(years) < (today - timedelta(days=YEAR_GRACE_DAYS)).year
+
+
+def classify(
+    candidate: Candidate, snippet: str, today: date
+) -> tuple[ValidationResult, list[FailureRecord]]:
+    if _has_past_year(candidate, today):
+        return ValidationResult(candidate.id, "false_positive", None, "year_filter", None), []
     try:
-        jev = _call_jev(candidate, snippet)
+        jev = _call_jev(candidate, snippet, today)
         result = ValidationResult(candidate.id, _verdict(jev.genuine), jev.probability, "jev", None)
         return result, []
     except JevCallError as jev_error:
         jev_message = f"Jev failed: {jev_error}"
     try:
-        fallback = _call_free_fallback(candidate, snippet)
+        fallback = _call_free_fallback(candidate, snippet, today)
     except ValidationFailed as e:
         message = f"{jev_message}; free fallback failed: {e}"
         result = ValidationResult(candidate.id, "failed", None, "free_fallback", message)

@@ -40,7 +40,7 @@ A daily GitHub Actions job (cron `0 11 * * *` = 08:00 BRT, plus `workflow_dispat
 
 1. Runs `site:` queries from `config/queries.yaml` through DuckDuckGo (`ddgs`).
 2. Dedupes the results against `data/seen.json` by SHA-256 of the normalized URL. Brave `/go/v1/` results ("redirect results") are identified by site, title and snippet instead, because their token changes every run.
-3. Checks each candidate with OpenRouter's **Jev** Decisions API. If Jev fails, it falls back to `openrouter/free` (not `openrouter/auto`, which can bill paid models). A genuine redirect result is then resolved to its real URL and checked again with it; the second verdict counts.
+3. Marks a candidate a false positive without any API call when the latest year in its title or URL is older than the year of 90 days ago (issue #2). Otherwise it checks the candidate with OpenRouter's **Jev** Decisions API, whose question includes the run date and asks whether the call is still open. If Jev fails, it falls back to `openrouter/free` (not `openrouter/auto`, which can bill paid models). A genuine redirect result is then resolved to its real URL and checked again with it; the second verdict counts.
 4. Rewrites the section of `README.md` between `<!-- OPPORTUNITIES:START -->` and `<!-- OPPORTUNITIES:END -->`.
 5. Emails new opportunities to `OPPORTUNITY_RECIPIENTS` and a failure report to `MAINTAINER_ALERTS` over Gmail SMTP.
 

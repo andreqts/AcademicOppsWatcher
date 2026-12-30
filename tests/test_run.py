@@ -193,9 +193,9 @@ def test_snippet_of_first_result_reaches_jev(world, monkeypatch):
     seen_snippets = []
     real_classify = validate.classify
 
-    def spy(candidate, snippet):
+    def spy(candidate, snippet, today):
         seen_snippets.append(snippet)
-        return real_classify(candidate, snippet)
+        return real_classify(candidate, snippet, today)
 
     monkeypatch.setattr(validate, "classify", spy)
     run.main()
@@ -371,6 +371,13 @@ def test_redirect_false_positive_is_stored_under_its_redirect_id_without_brave(w
     assert {id_: e["verdict"] for id_, e in world.seen().items()} == {rid(1): "false_positive"}
     assert world.brave_urls == []
     assert world.sent == []
+
+
+def test_past_year_redirect_is_false_positive_without_jev_or_brave(world):
+    world.hits[Q1] = [redirect_hit(2023)]
+    assert run.main() == 0
+    assert {id_: e["verdict"] for id_, e in world.seen().items()} == {rid(2023): "false_positive"}
+    assert (world.jev_urls, world.brave_urls, world.sent) == ([], [], [])
 
 
 def test_genuine_redirect_is_published_and_emailed_with_its_real_url(world, capsys):

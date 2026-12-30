@@ -33,7 +33,7 @@ class ValidationResult:
     candidate_id: str
     verdict: Literal["genuine", "false_positive", "failed"]
     confidence: float | None
-    method: Literal["jev", "free_fallback"]
+    method: Literal["jev", "free_fallback", "year_filter"]
     error: str | None
 
 
